@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>そうだ、旅に出ようという瞬間　長野県上田市爆水RUN | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2016-09-06-ueda-rapid-river-run/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="突然、「旅に出よう」と支度をはじめてしまうことがたまにある。
+" />
+
+
+<meta name="keywords" content="旅レポ">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2016-09-06-ueda-rapid-river-run/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="そうだ、旅に出ようという瞬間　長野県上田市爆水RUN">
+  <meta property="og:description" content="突然、「旅に出よう」と支度をはじめてしまうことがたまにある。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2016-09-06T12:45:18+09:00">
+    <meta property="article:modified_time" content="2016-09-06T12:45:18+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-c132bc9e2694ea2cdc9e.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-ec55f3b0c33fdbba32e4.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-84ec8e366077009692b9.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-c9446bf261b261231bf8.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-a22088975f033fedd3eb.jpg">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-c132bc9e2694ea2cdc9e.jpg">
+  <meta name="twitter:title" content="そうだ、旅に出ようという瞬間　長野県上田市爆水RUN">
+  <meta name="twitter:description" content="突然、「旅に出よう」と支度をはじめてしまうことがたまにある。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="そうだ、旅に出ようという瞬間　長野県上田市爆水RUN">
+  <meta itemprop="description" content="突然、「旅に出よう」と支度をはじめてしまうことがたまにある。">
+  <meta itemprop="datePublished" content="2016-09-06T12:45:18+09:00">
+  <meta itemprop="dateModified" content="2016-09-06T12:45:18+09:00">
+  <meta itemprop="wordCount" content="47">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-c132bc9e2694ea2cdc9e.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-ec55f3b0c33fdbba32e4.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-84ec8e366077009692b9.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-c9446bf261b261231bf8.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-a22088975f033fedd3eb.jpg">
+  <meta itemprop="keywords" content="旅レポ">
+
+      <header>
+        <h1 itemprop="headline">そうだ、旅に出ようという瞬間　長野県上田市爆水RUN</h1>
+        <div class="text-sm">
+          
+            Tuesday, September 6, 2016
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Tuesday, September 6, 2016
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E3%81%9D%E3%81%86%E3%81%A0%E3%80%81%E6%97%85%E3%81%AB%E5%87%BA%E3%82%88%E3%81%86%E3%81%A8%E3%81%84%E3%81%86%E7%9E%AC%E9%96%93%E3%80%80%E9%95%B7%E9%87%8E%E7%9C%8C%E4%B8%8A%E7%94%B0%E5%B8%82%E7%88%86%E6%B0%B4RUN&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2016-09-06-ueda-rapid-river-run%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2016-09-06-ueda-rapid-river-run%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E3%81%9D%E3%81%86%E3%81%A0%E3%80%81%E6%97%85%E3%81%AB%E5%87%BA%E3%82%88%E3%81%86%E3%81%A8%E3%81%84%E3%81%86%E7%9E%AC%E9%96%93%E3%80%80%E9%95%B7%E9%87%8E%E7%9C%8C%E4%B8%8A%E7%94%B0%E5%B8%82%E7%88%86%E6%B0%B4RUN&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2016-09-06-ueda-rapid-river-run%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>突然、「旅に出よう」と支度をはじめてしまうことがたまにある。</p>
+<p>急な思い付きだからもちろん一人旅になる。</p>
+<p>交通機関とかは家を出てから調べるから、ばたばたするし、出費も多め。</p>
+<p>でもなぜかこの3年ほど、定期的にそれをやってしまう。</p>
+<p>今年は、6月に大阪で知り合った人（東京に住んでると言ってなかった）に「合コンあるんだけど来る？」と誘われ、夜行バスで出発した瞬間に合コンお流れメールが来たので、仕方なく観光して帰った。</p>
+<p>その少し前5月には、最近はまっているでんぱ組.incのTV番組で特集されていた江ノ島水族館に行きたくなり、夜に友人と飲む予定があることも忘れて飛んで行ってしまった。</p>
+<p>去年は「来ないと思うけど一応行先言っておくね」という友人の言葉に乗ってしまい、なぜか富士サファリパークだけを見に行った。（友達は水圧で空を飛ぶとかいろいろやったらしい）</p>
+<p>また、別の日に友人が車で富士まで行くことを聞き、「乗せて」と言って富士から名古屋まで自転車で旅をした。</p>
+<p>一人旅は好きな時に好きなところに寄れて、責任もなにもすべて自分だけにあるのが良い。</p>
+<p>その気軽さに気づいてしまったのは一昨年の8月だった。</p>
+<p>いっぱしの会社に勤務していると、要らないと行っても毎年夏と冬には数日休暇を与えられるので、</p>
+<p>当時出不精だった僕は家でだらだらしていた。</p>
+<p>「夏なので」というだけの理由でサマーウォーズを見ていた。</p>
+<p>映画の中で第二次上田合戦の真田家について語られるシーンがあり、ネットで調べてふむふむとか言っていたら、上田市のイベントカレンダーのページにジャンプした。</p>
+<p>そこで、「爆水RUN」という単語に出会った。</p>
+<p>爆水RUNというのは、上田市を流れる依田川という川をコースに組み込んだマラソンだ。</p>
+<p>さっき知ったが、日本マラソン100選にも選ばれている。</p>
+<p>字から、アスリートたちが川の水をバシャバシャと吹き飛ばしながら疾走する姿が目に浮かんだ。</p>
+<p>見たい、そして写真に撮りたい。</p>
+<p>そして数時間後には会場近くの民宿に前泊していたのだった。</p>
+<p>実家の車がつかえないからわざわざレンタカーを借りたし、</p>
+<p>当日急になので民宿も安いところは見つからなかった。（そりゃそうだ、イベント前日だもん）</p>
+<p>ついでに言うと本当は電車で行けば結構安かったことに、後で気づいた。</p>
+<p>テンションが上がってしまうと、多少のことは「払えばいいんだろ！？（錯乱）」と血走った眼で見過ごすことになる。</p>
+<p>爆水RUN当日の朝、9時に開会式が始まるころ、僕はランナーが最初に川にぶつかる地点で撮影ポイントを選んでいた。</p>
+<p>僕はこういうときだけコミュ力が上がる傾向にあり、ほかのカメラマンさんたちと楽しく時が来るのを待った。</p>
+<p>ピストルの音が鳴り、しばらくすると地面をたくさんの人が蹴る音が響いてきた。</p>
+<p>ついに来る。</p>
+<p>最初のランナーが着水するその瞬間を逃すまいと、カメラマンの皆さんと一緒に緊張の瞬間を迎えた。</p>
+<p>それは、合理的過ぎる瞬間だった。</p>
+<p>よく考えればわかることなのだが、マラソンで上位入賞を目指すのなら、川なんか走らないほうがいいに決まっている。</p>
+<p>水の抵抗で進むのを邪魔されるからだ。</p>
+<p>先頭で現れたランナーを筆頭に、次々に&quot;川岸&quot;を走っていくランナーたち。</p>
+<p>ああ、水をバシャーって…しませんよねぇ。</p>
+<p>深く考えなかった自分を責めつつ、一通り撮影し、次の一団が走り始めるのを待った。</p>
+<p>爆水RUNは三部構成になっていて、結構マジな鉄人コース、川を走るが距離が短いずくだしでGO！コース、レースではなく川のウォーキングを楽しむファミリー・グループコースが時間差で進行する。</p>
+<p><img src="/images/wordpress-c132bc9e2694ea2cdc9e.jpg"></p>
+<p>鉄人コースはマジだったが、ほかのコースなら…と気を取り直して待つと、ずくだしでGO!コースは職場や友人グループで参加している人が多いらしく、積極的に川に入ってくれた。</p>
+<p>ようやく念願の、水バシャー。</p>
+<p>ただ惜しかったのが、和気あいあいすぎて全然必死じゃない。躍動感がなかった。大人が川で遊んでもさほど楽しくなさそうなのである。</p>
+<p>いや多分自分が参加したら超楽しいんだろうけどね。写真にそれが映らなかったのです。</p>
+<p>最後のファミリー・グループコースは、子供が参加することもあり川の勢いが少し弱いところを進むコース。</p>
+<p>これも弱いかなーと思いましたが、子供というのはやはりドラマチックな存在で、周りを気にしないし、水を楽しむし、レースじゃねえっつってんのに急いで進もうとして転んだりする。</p>
+<p>最も心に残ったのは、同じTシャツ（オリジナルでした）を着た3兄弟で、段差が大きいところで弟を引っ張り上げてあげるお姉ちゃんの手。</p>
+<p>子供は身長が低いので、顔の近くに水しぶきが入りやすいのもあり、大鵬薬品よりもファイト一発な写真が撮れたのでした。</p>
+<p><img src="/images/wordpress-ec55f3b0c33fdbba32e4.jpg"></p>
+<p><img src="/images/wordpress-84ec8e366077009692b9.jpg"></p>
+<p><img src="/images/wordpress-c9446bf261b261231bf8.jpg"></p>
+<p>一瞬でこのレースに満足してしまった僕は、車を走らせて信州なのにそばも食べずに（どじょう鍋を食べました）家に帰ったのでした。</p>
+<p>親は何してんだ？と言っていました。</p>
+<p><img src="/images/wordpress-a22088975f033fedd3eb.jpg"></p>
+<p>この突発一泊長野の旅以降、無計画に散財を引き起こす「一人旅癖」がついてしまったのでした。</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

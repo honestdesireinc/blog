@@ -4,7 +4,7 @@ date: 2024-03-16T18:13:58+09:00
 draft: false
 toc: true
 tags: ["ウルトラワイドモニター", "JAPANNEXT", "アンバサダー"]
-cover: images/JAPANNEXT_29inch_ultrawide_monitor.jpg
+cover: /images/JAPANNEXT_29inch_ultrawide_monitor.jpg
 images:
   - "images/JAPANNEXT_29inch_ultrawide_monitor.jpg"
 ---

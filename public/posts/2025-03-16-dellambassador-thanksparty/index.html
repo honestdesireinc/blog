@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja-jp"
   x-data
-  :class="$store.darkMode.isDark() ? 'dark' : 'light'"
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
   :data-theme="$store.darkMode.theme()">
   <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
     <meta charset="UTF-8">
@@ -9,8 +9,13 @@
     <title>デルアンバサダー 春の大感謝祭に行ってきた | 右ねじの法則 -それ、いいね。-</title>
 
     
+    
+
+
 
 <link rel="canonical" href="http://localhost:1313/posts/2025-03-16-dellambassador-thanksparty/" />
+
+
 
 
 
@@ -23,6 +28,8 @@
 
 
 <meta name="generator" content="Hugo 0.158.0">
+
+
 
 
 <meta property="og:url" content="http://localhost:1313/posts/2025-03-16-dellambassador-thanksparty/">
@@ -85,9 +92,10 @@
         const theme = isDark ? window.darkTheme : window.lightTheme
 
         document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
       })()
     </script>
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.15.12/dist/cdn.min.js" integrity="sha256-V7N9fK6aJ9ll/a5K3MhEJF39xAfmVa7oXc//OggDaj8=" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
   </head>
 
   <body x-data="{
@@ -102,16 +110,22 @@
   <div class="container flex justify-between px-4">
   
     <section class="flex items-center gap-2">
-      <div class="avatar cursor-pointer hover:avatar-online" @click="flip = !flip" title="Flip it!">
-        <div class="w-12 h-12 rounded-full select-none">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
           <img src="/logo.png" alt="右ねじの法則" />
-        </div>
-      </div>
+        </span>
+      
+      </button>
+      
 
       
       <div>
         
-        <a href="http://localhost:1313/" class="text-lg font-semibold cursor-pointer">
+        <a href="/" class="text-lg font-semibold cursor-pointer">
           右ねじの法則
         </a>
         
@@ -125,11 +139,28 @@
     
     
 
+    
+
     <div class="dropdown dropdown-end sm:hidden">
-      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="Select an option">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
         <ion-icon name="menu" class="text-2xl"></ion-icon>
       </div>
       <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
         
 
 
@@ -138,10 +169,8 @@
 
 
 
-<li>
-  <div role="link" tabindex="0" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" title="About">
-    <ion-icon name="information-circle"></ion-icon>About</div>
-</li>
+        
+        
 
 
 
@@ -149,24 +178,8 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        
+        
 <li>
   <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
     <ion-icon name="archive"></ion-icon>
@@ -175,8 +188,8 @@
 </li>
 
 
-
-
+        
+        
 <li>
   <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
     <ion-icon name="grid"></ion-icon>
@@ -185,8 +198,8 @@
 </li>
 
 
-
-
+        
+        
 <li>
   <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
     <ion-icon name="pricetags"></ion-icon>
@@ -195,10 +208,7 @@
 </li>
 
 
-
-
-
-
+        
       </ul>
     </div>
     <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
@@ -209,8 +219,7 @@
 
 
 
-
-<div role="link" tabindex="0" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" title="About">About</div>
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
 
 
 
@@ -258,8 +267,6 @@
       
 
       
-
-      
     </section>
   </div>
 </nav>
@@ -267,7 +274,7 @@
 
     <div class="flip-container" :class="{ 'flip-it': flip }">
       <div class="flipper">
-        <div class="front">
+        <div class="front" :inert="flip">
           <div class="container">
             
 <div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
@@ -286,9 +293,9 @@
 
       <header>
         <h1 itemprop="headline">デルアンバサダー 春の大感謝祭に行ってきた</h1>
-        <p class="text-sm">
+        <div class="text-sm">
           
-            Sunday, Mar 16, 2025
+            Sunday, March 16, 2025
           
 
           | <span>0 minute read</span>
@@ -296,14 +303,15 @@
           
             | <span>Updated at
               
-                Sunday, Mar 16, 2025
+                Sunday, March 16, 2025
               
             </span>
           
-        </p>
+        </div>
+        
 
         
-        <div class="flex justify-between">
+        <div class="flex justify-between mt-2">
           
             <div class="flex items-center">
   
@@ -328,21 +336,24 @@
   
   
   
+    
     <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
-      href="https://x.com/intent/post?text=%e3%83%87%e3%83%ab%e3%82%a2%e3%83%b3%e3%83%90%e3%82%b5%e3%83%80%e3%83%bc%20%e6%98%a5%e3%81%ae%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad%e3%81%ab%e8%a1%8c%e3%81%a3%e3%81%a6%e3%81%8d%e3%81%9f&amp;url=http://localhost:1313/posts/2025-03-16-dellambassador-thanksparty/" target="_blank" rel="noopener noreferrer"
-      title="Share on X">
-      <ion-icon class="group-hover:text-primary-content" name="logo-x"></ion-icon>
+      href="https://x.com/intent/post?text=%E3%83%87%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%90%E3%82%B5%E3%83%80%E3%83%BC&#43;%E6%98%A5%E3%81%AE%E5%A4%A7%E6%84%9F%E8%AC%9D%E7%A5%AD%E3%81%AB%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%9F&amp;url=http%3A%2F%2Flocalhost%3A1313%2Fposts%2F2025-03-16-dellambassador-thanksparty%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
     </a>
   
+    
     <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
-      href="https://facebook.com/sharer/sharer.php?u=http://localhost:1313/posts/2025-03-16-dellambassador-thanksparty/" target="_blank" rel="noopener noreferrer"
-      title="Share on Facebook">
+      href="https://facebook.com/sharer/sharer.php?u=http%3A%2F%2Flocalhost%3A1313%2Fposts%2F2025-03-16-dellambassador-thanksparty%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
       <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
     </a>
   
+    
     <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
-      href="https://wa.me/?text=%e3%83%87%e3%83%ab%e3%82%a2%e3%83%b3%e3%83%90%e3%82%b5%e3%83%80%e3%83%bc%20%e6%98%a5%e3%81%ae%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad%e3%81%ab%e8%a1%8c%e3%81%a3%e3%81%a6%e3%81%8d%e3%81%9f%20http://localhost:1313/posts/2025-03-16-dellambassador-thanksparty/" target="_blank" rel="noopener noreferrer"
-      title="Share on WhatsApp">
+      href="https://wa.me/?text=%E3%83%87%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%90%E3%82%B5%E3%83%80%E3%83%BC&#43;%E6%98%A5%E3%81%AE%E5%A4%A7%E6%84%9F%E8%AC%9D%E7%A5%AD%E3%81%AB%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%9F&#43;http%3A%2F%2Flocalhost%3A1313%2Fposts%2F2025-03-16-dellambassador-thanksparty%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
       <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
     </a>
   
@@ -389,21 +400,22 @@
   
 
   
+  
+  
   <p class="text-sm">
     🌱
     <span class="text-base-content/60">
-      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme
-      <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.</span
-    >
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
   </p>
   
 </div>
 
   <div
   x-data="{ icons: [
-    { name: 'sunny', status: 'n' },
-    { name: 'moon', status: 'y' },
-    { name: 'desktop', status: 'auto' }
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
   ] }"
   class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
 >
@@ -411,7 +423,7 @@
     <div
       role="button"
       tabindex="0"
-      :aria-label="'Select ' + icon.name + ' mode'"
+      :aria-label="icon.label"
       class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
       :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
       @click="$store.darkMode.toggle(icon.status)"
@@ -431,8 +443,7 @@
           </div>
         </div>
         
-        <div class="back" data-nosnippet>
-        
+        <div class="back" inert :inert="!flip" data-nosnippet>
           <div class="container">
             
               <div class="dream-grid dream-grid-about">
@@ -534,8 +545,6 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
   
 
   
-
-  
 </div>
 
             
@@ -551,21 +560,22 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
   
 
   
+  
+  
   <p class="text-sm">
     🌱
     <span class="text-base-content/60">
-      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme
-      <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.</span
-    >
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
   </p>
   
 </div>
 
   <div
   x-data="{ icons: [
-    { name: 'sunny', status: 'n' },
-    { name: 'moon', status: 'y' },
-    { name: 'desktop', status: 'auto' }
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
   ] }"
   class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
 >
@@ -573,7 +583,7 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
     <div
       role="button"
       tabindex="0"
-      :aria-label="'Select ' + icon.name + ' mode'"
+      :aria-label="icon.label"
       class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
       :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
       @click="$store.darkMode.toggle(icon.status)"
@@ -592,6 +602,7 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
 
           </div>
         </div>
+        
       </div>
     </div>
 
@@ -632,6 +643,6 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
 
     
 
-    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.0.13/dist/ionicons/ionicons.esm.js" integrity="sha256-46Vf2l/aX0tBSf2YXcaYMxF7JVJl30zn8Y9L9zZNXMA=" crossorigin="anonymous"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
   </body>
 </html>

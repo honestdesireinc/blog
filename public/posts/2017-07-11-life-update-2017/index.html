@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>経験値上昇中（今は2017年です） | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2017-07-11-life-update-2017/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="右ねじです。
+" />
+
+
+<meta name="keywords" content="">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2017-07-11-life-update-2017/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="経験値上昇中（今は2017年です）">
+  <meta property="og:description" content="右ねじです。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2017-07-11T00:19:57+09:00">
+    <meta property="article:modified_time" content="2017-07-11T00:19:57+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-4f967fff4139a78586bf.png">
+    <meta property="og:image" content="http://amt-cafe.com/images/apple-touch-icon.png">
+    <meta property="og:image" content="http://www.town.biratori.hokkaido.jp/biratori/nibutani/juyo_yukei_minzoku/design/logo_top_nibutani.jpg">
+    <meta property="og:image" content="https://www.thesharehotels.com/hakoba/img/common/pic_ogp.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-27956b9dd7663d21f0f6.jpg">
+    <meta property="og:image" content="https://www.takasagoshuzo.com/images/common/takasago-rogo.gif">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-4f967fff4139a78586bf.png">
+  <meta name="twitter:title" content="経験値上昇中（今は2017年です）">
+  <meta name="twitter:description" content="右ねじです。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="経験値上昇中（今は2017年です）">
+  <meta itemprop="description" content="右ねじです。">
+  <meta itemprop="datePublished" content="2017-07-11T00:19:57+09:00">
+  <meta itemprop="dateModified" content="2017-07-11T00:19:57+09:00">
+  <meta itemprop="wordCount" content="302">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-4f967fff4139a78586bf.png">
+  <meta itemprop="image" content="http://amt-cafe.com/images/apple-touch-icon.png">
+  <meta itemprop="image" content="http://www.town.biratori.hokkaido.jp/biratori/nibutani/juyo_yukei_minzoku/design/logo_top_nibutani.jpg">
+  <meta itemprop="image" content="https://www.thesharehotels.com/hakoba/img/common/pic_ogp.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-27956b9dd7663d21f0f6.jpg">
+  <meta itemprop="image" content="https://www.takasagoshuzo.com/images/common/takasago-rogo.gif">
+
+      <header>
+        <h1 itemprop="headline">経験値上昇中（今は2017年です）</h1>
+        <div class="text-sm">
+          
+            Tuesday, July 11, 2017
+          
+
+          | <span>2 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Tuesday, July 11, 2017
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E7%B5%8C%E9%A8%93%E5%80%A4%E4%B8%8A%E6%98%87%E4%B8%AD%EF%BC%88%E4%BB%8A%E3%81%AF2017%E5%B9%B4%E3%81%A7%E3%81%99%EF%BC%89&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2017-07-11-life-update-2017%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2017-07-11-life-update-2017%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E7%B5%8C%E9%A8%93%E5%80%A4%E4%B8%8A%E6%98%87%E4%B8%AD%EF%BC%88%E4%BB%8A%E3%81%AF2017%E5%B9%B4%E3%81%A7%E3%81%99%EF%BC%89&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2017-07-11-life-update-2017%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>右ねじです。</p>
+<p>懐かしいどころの騒ぎじゃないですね。調べたら2009年の曲でした。</p>
+<p>最近よくアニオタの友人と「あのアニメ何年前だ？えー！11年前かよ！」という話になりますが(これはハルヒの話で2006年放送)、時間の流れは我々人類から見ると常に未来へと進んでいるわけで、今は過去になり、過去は遠い昔になっていっているわけです。</p>
+<p>その頃から何も変わらず、酒を飲みながらアニメ談義をしている自分たちに半ば呆れはしていますが、変わりたいとも思っていないので、「またね」と言って日常に帰っていくのですね。</p>
+<p>余談でした。</p>
+<p>紙の日記を無くすからWeb上に書いているわけですが、手軽すぎて存在を忘れ、1ヶ月後に思い出したことには記憶を失っている始末です。始末書の送付先はどちらですか、御社ですか？御社御社。</p>
+<p>というわけで今月も前回の続きからです。物の本によると、2017年5月28日以降、記録が跡絶えているようですね…。</p>
+<h3 id="つけ置き料理の存在を知る"><strong>つけ置き料理の存在を知る</strong></h3>
+<p><a href="https://www.instagram.com/p/BUrVSnLnQBa/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>昨日漬け込んでおいた煮卵とチャーシュー</strong>昨日漬け込んでおいた煮卵とチャーシューwww.instagram.com</a></p>
+<p>当然、全く知らなかったわけではないです。初めて作ってみたという話です。</p>
+<p>使わない記憶は脳のずっと奥底にしまわれているみたいで、全くもって存在を忘れていました。</p>
+<p>何だったっけ、生姜とネギと醤油・砂糖・日本酒で作ったタレの中に一晩つけていたら完成しました。</p>
+<p>卵は賞味期限を3日ほど過ぎていたのですが、Google先生曰くフレッシュじゃないだけで食えなくはないとのことだったので、茹でてから付けたら美味でした。ありがとうGoogle先生。おかげで食材を無駄にせずに済みました。</p>
+<h3 id="じゃがいもが育ってた"><strong>じゃがいもが育ってた</strong></h3>
+<p>その通り。</p>
+<p><a href="https://www.instagram.com/p/BUsXsB-HGUD/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>じゃがいもめっちゃ育ってる</strong>じゃがいもめっちゃ育ってるwww.instagram.com</a></p>
+<p><a href="https://www.instagram.com/p/BU3Pro3jYW2/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>間隔が狭すぎたので植え替えと、追肥と芽かきをしました #じゃがいも #農家はじめました</strong>間隔が狭すぎたので植え替えと、追肥と芽かきをしました #じゃがいも #農家はじめましたwww.instagram.com</a></p>
+<p>プランターが余っていたし思ったより育ってきたので2つに分けました。結局土は野菜用の14kg×2を使っています。</p>
+<p>最近、葉が枯れてきました。どうやらそろそろ収穫の時期だそうです。時が過ぎるのは早いねぇ。</p>
+<h3 id="フクロウカフェへ行きました"><strong>フクロウカフェへ行きました</strong></h3>
+<p><a href="https://www.instagram.com/p/BU4HXQajE-8/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>おじぎをするのだ、ポッター #フクロウカフェ</strong>おじぎをするのだ、ポッター #フクロウカフェwww.instagram.com</a></p>
+<p>秋葉原にあるフクロウカフェ、アウルの森へ行きました。</p>
+<p><a href="/images/wordpress-4f967fff4139a78586bf.png"><img src="/images/wordpress-4f967fff4139a78586bf.png"><strong>【アウルの森 公式サイト】ここは不思議の森のどうぶつカフェ OWL CAFE</strong>アウルの森 「不思議の森のどうぶつカフェ」 アウルの森は、ふくろうをはじめてとして様々な動物が自由に暮らしている不思議の森のどうぶつカフェです。浅草、秋葉原に3店舗展開中！2960.tokyo</a></p>
+<p>でんぱ組.incの古川未鈴さんが行っていたらしい（未鈴推し談）です。</p>
+<p>とても不思議な動物で、他の種族って結構、種族全体的に忙しなかったり落ち着いていたりするイメージなのですが、フクロウに関してはどちらも程々のバランスで存在していて、</p>
+<p>なんだか人間味を感じました。</p>
+<p>窓際で町並みを眺めていた2羽のフクロウが一番好きでした。</p>
+<h3 id="american-milk-toast-cafe大宮"><strong>American Milk Toast Cafe＠大宮</strong></h3>
+<p><a href="https://www.instagram.com/p/BU8yB_oDoA5/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>大宮に行ったのでAmerican Milk Toast CAFEへいきました #モカ #ドリンクつけても900円 #大宮のカフェ安い</strong>大宮に行ったのでAmerican Milk Toast CAFEへいきました #モカ #ドリンクつけても900円 #大宮のカフェ安いwww.instagram.com</a></p>
+<p>以前、ヨドバシAkibaのFTF（French Toast Factory）に行って「フレンチトーストめちゃうま」だと知ったので、友人とのランチに利用してみました。</p>
+<p><a href="http://amt-cafe.com/menu.html" target="_blank"><img src="http://amt-cafe.com/images/apple-touch-icon.png"><strong>フレンチトースト専門店 AMT CAFE</strong>表面は カリッと、中は しっとり長さ 30cm のフレンチトースト専門店。AMT CAFEamt-cafe.com</a></p>
+<p>いや、嬉しいんですけど、なぜ大宮なのか？というのは疑問です。</p>
+<p>他に甘いもののお店が少ない（最近、自営業っぽいおしゃれカフェが撤退してしまいました）東口だからか？</p>
+<p>ともあれ味は素晴らしく、また価格も安めなので自信を持っておすすめできるお店です。</p>
+<h3 id="66"><strong>6/6~6/11、5泊6日の北海道旅行がありました。</strong></h3>
+<p>一人旅です。</p>
+<p>旅の主軸は、6/8の地獄谷鬼花火。鬼神が地獄からやってきて、人々の無病息災を祈って踊り、花火を上げるというもの。</p>
+<p>そのついでに、道南の気になっていたところに行ってみようという感じでした。ハッシュタグは昨年と同じく、 #はやめの夏休み にしました。</p>
+<p>行程は札幌(1泊)→余市→小樽(1泊)→札幌→登別(1泊)→函館(2泊)です。</p>
+<p>LCCが新千歳だけじゃなく函館からも出ていて助かりました。</p>
+<p>ただ出発地と目的地が異なるので、北海道旅行によくあるレンタカーではなく、電車とバスで回りました。</p>
+<p>Instagramの投稿に殆どの説明が入っていますので、補足が必要な部分を覗いてそのまま行きたいと思います。</p>
+<p><a href="https://www.instagram.com/p/BU_YkTHn_fS/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>今日の宿 カプセルホテルに挑戦します #はやめの夏休み</strong>今日の宿 カプセルホテルに挑戦します #はやめの夏休みwww.instagram.com</a></p>
+<p>周りの人が静か・部屋が涼しかったので快適でした。</p>
+<p><a href="https://www.instagram.com/p/BU_tTOpHSmk/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>飲みたかったファイブスター飲めたしラム肉うまい #ジンギスカン #ケッセルホール #はやめの夏休み</strong>飲みたかったファイブスター飲めたしラム肉うまい #ジンギスカン #ケッセルホール #はやめの夏休みwww.instagram.com</a></p>
+<p>一人じゃいけないなと思っていたけど、なんとなく行ってみたらとっても楽しめちゃったりした。</p>
+<p><a href="https://www.instagram.com/p/BVADXRnnuTO/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>最近すすきのでは〆のパフェを推しているらしい。 #ミルク村 #スプーンに掬ったアイスにリキュールかけて食べる #はやめの夏休み</strong>最近すすきのでは〆のパフェを推しているらしい。 #ミルク村 #スプーンに掬ったアイスにリキュールかけて食べる #はやめの夏休みwww.instagram.com</a></p>
+<p>すすきので会った女の子（意味深）に教えてもらったミルク村。超おいしかった。</p>
+<p><a href="https://www.instagram.com/p/BVBZt-lnJCM/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>ニッカウヰスキーって、ウイスキーより前にジャムとか売ってたから大日本果汁株式会社って名前で、ニッカウイスキーに改名したんだね 無料の試飲でベロンベロンになりますよ #トリビア #はやめの夏休み</strong>ニッカウヰスキーって、ウイスキーより前にジャムとか売ってたから大日本果汁株式会社って名前で、ニッカウイスキーに改名したんだね 無料の試飲でベロンベロンになりますよ #トリビア #はやめの夏休みwww.instagram.com</a></p>
+<p><a href="https://www.instagram.com/p/BVB85vanyzN/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>海鮮丼を食べに。寿司屋だらけで迷ったけど、サーモンと蟹といくらがあった #ひきめ さんで食べました。 #はやめの夏休み</strong>海鮮丼を食べに。寿司屋だらけで迷ったけど、サーモンと蟹といくらがあった #ひきめ さんで食べました。 #はやめの夏休みwww.instagram.com</a></p>
+<p>※余談</p>
+<p>お店の人に撮影許可を頂いたとき、大将が店員さんに「こりゃ気抜いた顔できねぇなぁ！」と粋な冗談を飛ばしていて、江戸かよと思いました。</p>
+<p><a href="https://www.instagram.com/p/BVCWOVPn4RP/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>今日入った居酒屋、当たりです 美味くて安い #はやめの夏休み</strong>今日入った居酒屋、当たりです 美味くて安い #はやめの夏休みwww.instagram.com</a></p>
+<p>食べログで見つけたお店でしたが、お客さん・店員さんとも仲良くなれてとても楽しい時間を過ごせました。</p>
+<p>若いお兄ちゃんが作ってくれる料理がまたうまかった。</p>
+<p><a href="https://www.instagram.com/p/BVD9j6eHXs1/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>アイヌ語クイズわからなすぎて面白かった！触れたのも良い。刺繍体験やりたかったけど、チセの中に刺繍してはるひと居たから見ることは出来た。 気づいたらバスが出る時間になるくらい楽しめた。 #はやめの夏休み</strong>アイヌ語クイズわからなすぎて面白かった！触れたのも良い。刺繍体験やりたかったけど、チセの中に刺繍してはるひと居たから見ることは出来た。 気づいたらバスが出る時間になるくらい楽しめた。 #はやめの夏休み #サッポロピリカコタン #アイヌwww.instagram.com</a></p>
+<p>この旅に出る前日、飛行機の便が早すぎるため眠ることができず、野田サトル先生の「ゴールデンカムイ」を10巻まで読んでから北海道後についた僕は、アイヌ人について知りたくてしょうがなかった。</p>
+<p>アイヌの自然（彼らにとっては神々）との向き合い方は、僕が興味を持っている火山信仰に近しいものがあると思うし、実は祖父が北海道出身で、旭川の自転車屋に生まれたと聞いていた。昭和5年生まれなので祖父はアイヌに会っていたかわからないが、その親たちはきっとアイヌと共存していたのだろうと思う。</p>
+<p>そう言ったつながりで、また新たに興味・好きな文化が増えたのでした。</p>
+<p><a href="https://www.instagram.com/p/BVEvgJynm3c/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>夜の地獄谷鬼花火を前に、昼の地獄谷を見てきました #はやめの夏休み #地獄谷</strong>夜の地獄谷鬼花火を前に、昼の地獄谷を見てきました #はやめの夏休み #地獄谷www.instagram.com</a></p>
+<p>6月8日 20:30 鬼花火スタート</p>
+<p><a href="https://www.instagram.com/p/BVFEDrfn1Iy/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>今回の旅のメイン、地獄の谷の鬼花火を観ました！ あんなに高くまで上がる花火を手持ちで･･･すんごい迫力でした！ これを毎週木金でやってるのもすごい！ #はやめの夏休み #登別地獄谷 #地獄の谷の鬼花</strong>今回の旅のメイン、地獄の谷の鬼花火を観ました！ あんなに高くまで上がる花火を手持ちで･･･すんごい迫力でした！ これを毎週木金でやってるのもすごい！ #はやめの夏休み #登別地獄谷 #地獄の谷の鬼花火www.instagram.com</a></p>
+<p>想像以上に楽しんだ。どれ位かというと、ホテルに帰ってフロントで鍵を受け取るときに「本当にすごかったです！ありがとうございました！（何が？）」とか言っていたぐらい。</p>
+<p>行く前に友人から「しょぼいよ、がっかりするよ」と言われていたけど、きっと裸眼で見るからなのだと思う。</p>
+<p>僕は基本的にファインダーを通して見ているし、見たいところをアップに・明るく見えるし、フォーカスの絞りも思い通りにできているから。</p>
+<p>カメラより自分の目で見ろよ、と思う人もいるかもしれないけど、人それぞれということで。</p>
+<p><a href="https://www.instagram.com/p/BVGmZ0wHDhO/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>#はやめの夏休み 祖父の代までは北海道だったので着てみたかったアイヌ民族衣装のアミプ。 ゴールデンカムイの作者もここユーカラの里に来たと、アイヌのお爺さんが教えてくれました。 メノコイタ欲しかったし売</strong>#はやめの夏休み 祖父の代までは北海道だったので着てみたかったアイヌ民族衣装のアミプ。 ゴールデンカムイの作者もここユーカラの里に来たと、アイヌのお爺さんが教えてくれました。 メノコイタ欲しかったし売ってたけど、重くでかいので諦めた #アイヌ #のぼりべつクマ牧場 #ユーカラの里www.instagram.com</a></p>
+<p>アイヌの民族衣装を着て、アイヌ人のおじいさんとお話することができたのも嬉しかったな。（20分200円で借りれます）</p>
+<p>メノコイタというのは、でまな板・ボウル・食器を兼ねることができるとても便利なアイヌの台所用品。</p>
+<p><a href="http://www.town.biratori.hokkaido.jp/biratori/nibutani/juyo_yukei_minzoku/nah-b-0006.htm" target="_blank"><img src="http://www.town.biratori.hokkaido.jp/biratori/nibutani/juyo_yukei_minzoku/design/logo_top_nibutani.jpg"><strong>平取町立二風谷アイヌ文化博物館 食べる</strong>平取町立二風谷アイヌ文化博物館 食べるwww.town.biratori.hokkaido.jp</a></p>
+<p><a href="https://www.instagram.com/p/BVHfk72n60f/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>函館駅前の飲み屋街で夕食 #国希 #はやめの夏休み</strong>函館駅前の飲み屋街で夕食 #国希 #はやめの夏休みwww.instagram.com</a></p>
+<p>函館に移動して最初の夕食は、駅前の大門横丁に行きました。</p>
+<p>1軒目は賑わっている今風のバルで、隣の席の香港から旅行できたご夫婦と、これはどんな料理だとかどんなところへ行ったとか話していた（はず）。</p>
+<p>混んでいたのでお客さんが席を詰めてくれたんですが、その方が「次わたしこの店に行くので、お兄さんもよかったらぜひ。」と言ってくれたのでそのお店へハシゴ。</p>
+<p>2軒目は常連さんが集まるお店だったけど仲間に加えていただけて、そこに来ていた若い男集団と意気投合したらその後キャバクラへ連れて行ってくれました。</p>
+<p>翌日そのお店の看板を見かけたのは五稜郭の近くで、こんな所まで来ていたのか！と驚きました。</p>
+<p><a href="https://www.instagram.com/p/BVJArYknb_r/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>二日酔いで頭がぼーっとしてましたが起きて函館朝市で海鮮丼 #かに･生うに･いくら丼1900円 #はやめの夏休み #函館朝市</strong>二日酔いで頭がぼーっとしてましたが起きて函館朝市で海鮮丼 #かに･生うに･いくら丼1900円 #はやめの夏休み #函館朝市www.instagram.com</a></p>
+<p><a href="https://www.instagram.com/p/BVJiStgnalD/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>何かを信じるという事は、同時にその何かに見守ってもらうという事でもあるんだなぁ #はやめの夏休み</strong>何かを信じるという事は、同時にその何かに見守ってもらうという事でもあるんだなぁ #はやめの夏休みwww.instagram.com</a></p>
+<p>この日、本当は函館にいる予定ではありませんでした。臼尻漁港の南かやべひろめ舟祭りに行こうと思っていたのですが、個人的目玉の漁火パレードが風雨のため中止となってしまい…泣く泣く宿に不泊（宿代は支払い済み）の連絡をしたのでした。</p>
+<p>そうしたら宿のご主人がまたいい人で…来年また行きますと約束しました。</p>
+<p>北海道でいい人にしか出会ってない。</p>
+<p>そんなこんなで急遽決まった函館2泊目、朝に宿を探していたら良いところがありました。</p>
+<p><a href="https://www.thesharehotels.com/hakoba/" target="_blank"><img src="https://www.thesharehotels.com/hakoba/img/common/pic_ogp.jpg">**函館山を背にしベイエリアに建つホテルHakoBA函館【公式】**2017年5月26日 金曜日グランドオープン。函館山を背にしベイエリアに建つホテルHakoBA函館www.thesharehotels.com</a></p>
+<p>個室もドミトリーもファミリー・グループ向けの部屋もあるという超柔軟なホテルで、美術館と銀行だった建物をつなげてリノベーションしたのだそう。</p>
+<p>僕は一人だけどツインの部屋を予約しました。お風呂はないけどシャワールームがあるのです。今回札幌・小樽とカプセルホテルに泊まってきていたので、そのへんは気にしません。</p>
+<p>個人的に一番良かったのは共用のキッチンがあるんですよ。だから、函館朝市でたっぷりのサーモンと食材を買って、ご飯とサラダだけ買えばこういうこともできる。</p>
+<p><a href="https://www.instagram.com/p/BVKDxyrnHMl/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>ホテルに共用キッチンがあるなんて言われたら鮭づくししかないでしょう #はやめの夏休み #ご飯の上は鮭と麹</strong>ホテルに共用キッチンがあるなんて言われたら鮭づくししかないでしょう #はやめの夏休み #ご飯の上は鮭と麹www.instagram.com</a></p>
+<p>夜は函館山で夜景鑑賞（ソロ）</p>
+<p><a href="https://www.instagram.com/p/BVKNGUIH26J/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>よく見るやつを、自分で撮ってみた #はやめの夏休み #函館夜景</strong>よく見るやつを、自分で撮ってみた #はやめの夏休み #函館夜景www.instagram.com</a></p>
+<p>一眼じゃないけど設定でここまで写せて、24-200mmってやっぱ旅に持っていくには最高だな、DSC-RX10M2。</p>
+<p><a href="/images/wordpress-27956b9dd7663d21f0f6.jpg"><img src="/images/wordpress-27956b9dd7663d21f0f6.jpg"><strong>DSC-RX10M2 | デジタルスチルカメラ Cyber-shot サイバーショット | ソニー</strong>ソニー デジタルスチルカメラ Cyber-shot サイバーショット 公式ウェブサイト。デジタルスチルカメラ Cyber-shot サイバーショットDSC-RX10M2の商品ページです。www.sony.jp</a></p>
+<p>翌朝、お土産を仕入れ、バスで湯の川温泉へ行き、ゆっくりしすぎて空港へ駆け込み、なんとか東京へ帰りました。</p>
+<p>こうして長い夏の一人旅が今年も終わりました。</p>
+<h3 id="旅行から帰ってきた日にピザを焼いた">旅行から帰ってきた日にピザを焼いた</h3>
+<p><a href="https://www.instagram.com/p/BVQ9OtAnD0R/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>旅行から帰ってきてすぐ、ピザ焼いて食べました</strong>旅行から帰ってきてすぐ、ピザ焼いて食べましたwww.instagram.com</a></p>
+<p>帰ってきた日、チキンステーキが夕飯を食べたいというので、前からやりたかった自家製ピザをやりました。</p>
+<p>圧倒的に安い！けど最初難しかった！笑</p>
+<p>最後の方は転職を考えるくらいピザ焼くのが楽しかった。たくさん焼きすぎて食べるのが大変でしたね。</p>
+<h3 id="夢眠ネムグルーブコースター-ドリームパーティーに行った"><strong>夢眠ネム×グルーブコースター ドリームパーティーに行った</strong></h3>
+<p>池袋西口駅前に新しくできたゲーセンの上にあるSTORIAというイベントスペースで、VOCALOID夢眠ネム×グルコスのイベントでした。</p>
+<p>とても近い会場ででんぱ組.incの古川未鈴さんと夢眠ねむさんのグルコストークを聞けました。</p>
+<p>この時の夢眠さんのボトムスが最高だったのだけど（全体的に夢眠ネムコスっぽくて超可愛かった）悲しいかなもう忘れてしまって思い出せない。ただ最高だった。</p>
+<p>黒田亜津先生とのVOCALOID講座では、未鈴ちゃんをイジったフレーズを作ったり、ご機嫌をとるフレーズを作ったり（「おかえり～」採用いただいてありがとうございました！）、ものづくりって楽しいなって思う時間でした。</p>
+<h3 id="ジュビロに負けた">ジュビロに負けた</h3>
+<p><a href="https://www.instagram.com/p/BVeVtzCnCFW/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>今年初めての埼スタ、やっと入団した菊池のユニ買いました！ 行くしかなーい！ #urawareds</strong>今年初めての埼スタ、やっと入団した菊池のユニ買いました！ 行くしかなーい！ #urawaredswww.instagram.com</a></p>
+<p>今年は菊池にしました。</p>
+<p>こうなる可能性は十分にあった、その時が来たというだけです。</p>
+<p>フットボールは日々研究が進んでいるし、ましてやリーグで強いとされているチームの戦術なんてJ3まで含めたたくさんのチームが研究するだろうから、いつかは攻略されるものだと思う。</p>
+<p>攻略される前に新たな戦い方・武器を手に入れ続けられないと、常勝ではいられないのだと思います（鹿島さんを遠目で見ながら）</p>
+<h3 id="代々木の名前のない寿司屋に行った"><strong>代々木の名前のない寿司屋に行った</strong></h3>
+<p><a href="https://www.instagram.com/p/BVhJdbSnmqh/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>特価ブリ10貫100円、生中480円、うなぎ1貫80円、お通しが約330円で計1,030円でした</strong>特価ブリ10貫100円、生中480円、うなぎ1貫80円、お通しが約330円で計1,030円でしたwww.instagram.com</a></p>
+<p>せんべろ好き界隈でにわかに人気だったので行ってみました。</p>
+<p>本当に安いし、次回は頼み方とかわかったからもうちょっとゆっくり楽しもうと思います。</p>
+<h3 id="もちベーコン巻き"><strong>もちベーコン巻き</strong></h3>
+<p><a href="https://www.instagram.com/p/BVmWzaHnXej/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>うまくいった！成功！メニューに追加します！ #もちベーコン巻き #もちべーしょんあがる</strong>うまくいった！成功！メニューに追加します！ #もちベーコン巻き #もちべーしょんあがるwww.instagram.com</a></p>
+<h3 id="シーフードドリア">シーフードドリア</h3>
+<p><a href="https://www.instagram.com/p/BV14rrCnlwU/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>唐突に食べたくなって #シーフードドリア</strong>唐突に食べたくなって #シーフードドリアwww.instagram.com</a></p>
+<h3 id="たこパ">たこパ</h3>
+<p><a href="https://www.instagram.com/p/BV-6PwgHkgv/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>ワカお帰りを主題とした宅飲みにて、たこ焼き器がデビューしました</strong>ワカお帰りを主題とした宅飲みにて、たこ焼き器がデビューしましたwww.instagram.com</a></p>
+<h3 id="カービィカフェ">カービィカフェ</h3>
+<p><a href="https://www.instagram.com/p/BWCiRG-nkfe/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>#星のカービィ のアイスを食べてきました(ˊo̶̶̷ᴗo̶̶̷`) 欲しかった柄のチャームゲット出来たー</strong>#星のカービィ のアイスを食べてきました(ˊo̶̶̷ᴗo̶̶̷`) 欲しかった柄のチャームゲット出来たーwww.instagram.com</a></p>
+<p>出た、コラボ大好きおじさん！</p>
+<h3 id="ソーメンラーメン">ソーメンラーメン</h3>
+<p><a href="https://www.instagram.com/p/BWKSwFSHuwX/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>鶏も焦げた笑 焦がしねぎのソーメンラーメン</strong>鶏も焦げた笑 焦がしねぎのソーメンラーメンwww.instagram.com</a></p>
+<p>素麺ってすぐ茹で上がるしおいしいし最高じゃない？</p>
+<h3 id="蕎麦">蕎麦</h3>
+<p><a href="https://www.instagram.com/p/BWRRja8HuEs/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>素麺がなかったから蕎麦。 豚せいろそば的な。 #蕎麦</strong>素麺がなかったから蕎麦。 豚せいろそば的な。 #蕎麦www.instagram.com</a></p>
+<p>蕎麦もかんたんだった。</p>
+<h3 id="高砂酒造ずzooっと旭山セット">高砂酒造「ずZOOっと旭山セット」</h3>
+<p><a href="https://www.instagram.com/p/BWUiNPgHRgf/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>昨日あけた高砂酒造の ワンカップ日本酒｢ずZOOっと旭山セット｣のカップ可愛いすぎない？ 食べれないけどジャムとか作りたくなる #高砂酒造 #ずzooっと旭山</strong>昨日あけた高砂酒造の ワンカップ日本酒｢ずZOOっと旭山セット｣のカップ可愛いすぎない？ 食べれないけどジャムとか作りたくなる #高砂酒造 #ずzooっと旭山www.instagram.com</a></p>
+<p>美味しいワンカップを探していて一目惚れ。今乾かしていて、乾いたらペン立て・歯ブラシ立て・箸立てにしようと思っている。</p>
+<p>通販できます。</p>
+<p><a href="https://www.takasagoshuzo.com/meiji/shop-2.html" target="_blank"><img src="https://www.takasagoshuzo.com/images/common/takasago-rogo.gif"><strong>高砂酒造株式会社</strong>高砂酒造株式会社www.takasagoshuzo.com</a></p>
+<p><a href="https://www.instagram.com/p/BWXblIZnt5D/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>鶏肉を塩と油で炒めた残り油で素麺を炒めてみたビーフン的なもの</strong>鶏肉を塩と油で炒めた残り油で素麺を炒めてみたビーフン的なものwww.instagram.com</a></p>
+<p>3日連続で酒を飲み、今日は朝から晩までずっと時のオカリナやってた。まだ水の洞窟、先は長い。自分としては珍しいことに、この期間（5/28~7/10)は色んな人と飲み語らうことができて、いろいろな悩みや考え方を聞きました。</p>
+<p>もしこの26歳の夏がこの調子で刺激的になるのだとすると、なんだか7月はあっという間に過ぎていってしまいそうで、暑いのでそうなって欲しいと思う気持ちもあるけど、一旦ここでまとめておきます。</p>
+<p>冒頭にも書きましたが、未来はすぐやってきて、過去になり、昔になってしまう。ただその中にセーブポイントというか、「僕はこの時のことは覚えているから、他のものはその前（後）だ」と思えるようにしておきたいのです。</p>
+<p>それではまた次回、僕が僕であると認識したときにでも。</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

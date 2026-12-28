@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>「新しいPCほしいからオススメ教えて」って言うときになにを教えてほしいか、言われた僕が何を考えているかを解説します | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2019-08-05-how-to-choose-a-new-pc/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="どうも右ねじです。
+" />
+
+
+<meta name="keywords" content="パソコン,デルアンバサダー,DELL,IT,思考">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2019-08-05-how-to-choose-a-new-pc/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="「新しいPCほしいからオススメ教えて」って言うときになにを教えてほしいか、言われた僕が何を考えているかを解説します">
+  <meta property="og:description" content="どうも右ねじです。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2019-08-05T13:03:34+09:00">
+    <meta property="article:modified_time" content="2019-08-05T13:03:34+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-c038839c667f4a24410c.png">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-44b46a8cfca478b02f60.png">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-fb4d79062856af1e9b11.png">
+    <meta property="og:image" content="https://www.dell.com/ja-jp/shop/%E3%83%87%E3%83%AB%E3%81%AE%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3/new-inspiron-15-3000-amd/spd/inspiron-15-3585-laptop/sites/csimages/App-Merchandizing_Images/all/cons_w3_smm_slot2.png">
+    <meta property="og:image" content="https://www.amazon.co.jp/Dell-%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3-Inspiron-5575-19Q32S/dp/B07G498X9T/1/batch/1/OP/A1VC38T7YXB528:358-0031461-6901364:35TJNJ8YMRK0P5Y71ZNP$uedata=s:/Dell-%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%25E3%2583%2591%25E3%2582%25BD%25E3%2582%25B3%25E3%2583%25B3-Inspiron-5575-19Q32S/dp/B07G498X9T/uedata/unsticky/358-0031461-6901364/NoPageType/ntpoffrw%3Fstaticb&amp;id=35TJNJ8YMRK0P5Y71ZNP&amp;pty=Detail&amp;spty=Images&amp;pti=B000OLFY5Q:1000">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-c038839c667f4a24410c.png">
+  <meta name="twitter:title" content="「新しいPCほしいからオススメ教えて」って言うときになにを教えてほしいか、言われた僕が何を考えているかを解説します">
+  <meta name="twitter:description" content="どうも右ねじです。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="「新しいPCほしいからオススメ教えて」って言うときになにを教えてほしいか、言われた僕が何を考えているかを解説します">
+  <meta itemprop="description" content="どうも右ねじです。">
+  <meta itemprop="datePublished" content="2019-08-05T13:03:34+09:00">
+  <meta itemprop="dateModified" content="2019-08-05T13:03:34+09:00">
+  <meta itemprop="wordCount" content="189">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-c038839c667f4a24410c.png">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-44b46a8cfca478b02f60.png">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-fb4d79062856af1e9b11.png">
+  <meta itemprop="image" content="https://www.dell.com/ja-jp/shop/%E3%83%87%E3%83%AB%E3%81%AE%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3/new-inspiron-15-3000-amd/spd/inspiron-15-3585-laptop/sites/csimages/App-Merchandizing_Images/all/cons_w3_smm_slot2.png">
+  <meta itemprop="image" content="https://www.amazon.co.jp/Dell-%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3-Inspiron-5575-19Q32S/dp/B07G498X9T/1/batch/1/OP/A1VC38T7YXB528:358-0031461-6901364:35TJNJ8YMRK0P5Y71ZNP$uedata=s:/Dell-%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%25E3%2583%2591%25E3%2582%25BD%25E3%2582%25B3%25E3%2583%25B3-Inspiron-5575-19Q32S/dp/B07G498X9T/uedata/unsticky/358-0031461-6901364/NoPageType/ntpoffrw%3Fstaticb&amp;id=35TJNJ8YMRK0P5Y71ZNP&amp;pty=Detail&amp;spty=Images&amp;pti=B000OLFY5Q:1000">
+  <meta itemprop="keywords" content="パソコン,デルアンバサダー,DELL,IT,思考">
+
+      <header>
+        <h1 itemprop="headline">「新しいPCほしいからオススメ教えて」って言うときになにを教えてほしいか、言われた僕が何を考えているかを解説します</h1>
+        <div class="text-sm">
+          
+            Monday, August 5, 2019
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Monday, August 5, 2019
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E3%80%8C%E6%96%B0%E3%81%97%E3%81%84PC%E3%81%BB%E3%81%97%E3%81%84%E3%81%8B%E3%82%89%E3%82%AA%E3%82%B9%E3%82%B9%E3%83%A1%E6%95%99%E3%81%88%E3%81%A6%E3%80%8D%E3%81%A3%E3%81%A6%E8%A8%80%E3%81%86%E3%81%A8%E3%81%8D%E3%81%AB%E3%81%AA%E3%81%AB%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E3%81%8B%E3%80%81%E8%A8%80%E3%82%8F%E3%82%8C%E3%81%9F%E5%83%95%E3%81%8C%E4%BD%95%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%82%8B%E3%81%8B%E3%82%92%E8%A7%A3%E8%AA%AC%E3%81%97%E3%81%BE%E3%81%99&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-08-05-how-to-choose-a-new-pc%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-08-05-how-to-choose-a-new-pc%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E3%80%8C%E6%96%B0%E3%81%97%E3%81%84PC%E3%81%BB%E3%81%97%E3%81%84%E3%81%8B%E3%82%89%E3%82%AA%E3%82%B9%E3%82%B9%E3%83%A1%E6%95%99%E3%81%88%E3%81%A6%E3%80%8D%E3%81%A3%E3%81%A6%E8%A8%80%E3%81%86%E3%81%A8%E3%81%8D%E3%81%AB%E3%81%AA%E3%81%AB%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E3%81%8B%E3%80%81%E8%A8%80%E3%82%8F%E3%82%8C%E3%81%9F%E5%83%95%E3%81%8C%E4%BD%95%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%82%8B%E3%81%8B%E3%82%92%E8%A7%A3%E8%AA%AC%E3%81%97%E3%81%BE%E3%81%99&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-08-05-how-to-choose-a-new-pc%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>どうも右ねじです。</p>
+<p>パソコン大先生であるわたくしは、時折生徒さんからこの依頼を受けることがあります。</p>
+<p><strong>「新しいPCほしいからオススメ教えて」</strong></p>
+<p>よしきた、いいパソコンをコーディネートしてあげよう！と思うのですが、実はパソコンのおすすめってスマホのように「今はこれが一番いいよ」って感じですすめるのは難しいのです。</p>
+<p>その人が何のために使っているのか、どこが不満で買い換えたいのか、理想はどんなものがいいのか。</p>
+<p>それらをヒアリングして最適なものを探します。</p>
+<p>で、今まではそれを聞かれるたびに思いついた順番に、サイズは？とか予算は？って聞いてました。相手にとってもだいぶ手間だったと思います。</p>
+<p>そこで、ちょうどいいから記事にまとめて、**「すすめるために何****を教えてほしいのか」<strong>を整理し、それと同時に、</strong>「どんな選択肢があるからそれを聞いているのか(=もし選択肢の中にこだわりがあったら言ってね)」**を皆様にお伝えしようと思います。</p>
+<h3 id="ヒアリングシート解答例"><strong>ヒアリングシート&amp;解答例</strong></h3>
+<ol>
+<li><strong>予算はいくら?アバウトなら2万円刻みで</strong></li>
+<li><strong>ノートPC?持ち運ぶ?デスクならモニターは持ってる?Windowsタブレット?</strong></li>
+<li><strong>サイズはどのくらい?何インチ?今使ってるの何?それより大きいor小さいの希望は?</strong></li>
+<li><strong>Office必要?</strong></li>
+<li><strong>動画編集/ゲームする?</strong></li>
+<li><strong>絶対に必要な端子(HDMI、VGA、有線LAN等)は?</strong></li>
+<li><strong>いつまでに欲しい?</strong></li>
+<li><strong>今使ってるPCのキーボード面の写真か、機種教えて?</strong></li>
+</ol>
+<p>今後右ねじにPCおすすめ依頼が来たら、これを送ることにします。</p>
+<p>(解答例)</p>
+
+
+
+  <blockquote>
+    <p>1.8万以下、行って10万</p>
+<p>2.ノートPC、持ち運ぶ</p>
+<p>3.13インチ以下/会社のパソコンと同じくらい</p>
+<p>4.Office必要/不要</p>
+<p>5.ゲームする、PUBGとか</p>
+<p>6.有線LANは要る</p>
+<p>7.すぐ欲しい</p>
+<p>8.今はDELLの11インチ/写真を送る</p>
+
+  </blockquote>
+
+<h3 id="解説編"><strong>解説編</strong></h3>
+<p>ここからは2019年8月時点での情報のため、この記事を見た時には古くなっている可能性があります。その点はご了承ください(誰に向かって言ってるの？)。</p>
+<p>長いので興味ないひとは読まなくていいです。↑のヒアリングシートの回答だけください。</p>
+<p><strong>1.予算はいくら?アバウトなら2万円刻みで</strong></p>
+<p>だいたいでいいです。2万刻みなのは、それくらいで提案するPCの性能が変わってくるから。</p>
+<p>予算というのはだいたいこれぐらいまでで買えれば良いな、という<strong>目安</strong>だと思っているので、他の要望とあわせたら絶対にそれ以下で提案できるとは限らないです。</p>
+<p>もし絶対にこれ以上出せない、というボーダーが存在するなら、それはハッキリ言っておいてもらった方がいい。場合によっては要望のランクダウンで、合うものが提案できるかもしれない。</p>
+<p>また価格と性能は基本的に比例します。価格帯によってCPUやメモリやHDD・グラフィックはある程度固定されます。</p>
+<p>今あげた中で<strong>CPU・グラフィック</strong>は変えることができません。またPCを買った後で<strong>メモリ・HDD</strong>の性能向上させるのは<strong>普通の人は無理です</strong>。だから価格と一緒にそのへんも熟慮する必要があります。</p>
+<p>(いま、え～あんなの簡単だろとか思った人は**「普通の人は製品のネジを外しちゃいけないと信じてる」**ことを知ってください。勧めたあとで揉めたくなかったらね。)</p>
+<p>以下ざっくりの目安</p>
+<p>＜外資系＞</p>
+<p>~4万 格安ノートPC。動けばいい、ネットサーフィン、Youtube見るくらい</p>
+<p><del>6万 標準ノートPC。14</del>17インチの大きめサイズ。↑+簡単な写真・動画編集</p>
+<p>~8万 軽量ノートPC。軽くて持ち運びやすい13インチ以下が多い。仕事にもバンバン使える</p>
+<p>~10万 標準or軽量ノートの性能アップモデル</p>
+<p>12万~ クリエイター・ゲーム用。青天井。</p>
+<p>＜国産＞</p>
+<p>~4万 格安ノートPC。動けばいい、ネットサーフィン、Youtube見るくらい</p>
+<p>~6万 格安ノートPC。動けばいい、ネットサーフィン、Youtube見るくらい</p>
+<p>~8万 格安ノートPC。動けばいい、ネットサーフィン、Youtube見るくらい</p>
+<p><del>10万 標準ノートPC。14</del>17インチの大きめサイズ。↑+簡単な写真・動画編集</p>
+<p>~12万 軽量ノートPC。軽くて持ち運びやすい13インチ以下が多い。仕事にも使える</p>
+<p>~16万 標準or軽量ノートの性能アップモデル</p>
+<p>18万~ クリエイター用。VAIOくらいしかない</p>
+<p>あれ？ノートPCだけ？と気になった方、ご説明します。</p>
+<p><strong>2.ノートPC?持ち運ぶ?デスクならモニターは持ってる?Windowsタブレット?</strong></p>
+<p>いやあの、<strong>意地悪言ってるわけじゃないんです。</strong></p>
+<p>今この世で売られてるPCはほとんどノートPCで、他にはタブレットPCと、ノートにもタブレットにもなる2-in-1というスタイルがあります。</p>
+<p>デスクトップPCって今、ほとんど無いんですよね…かろうじて生き残ってるのが外資のゲーム用と、外資・国産のビジネス用。あとはソフマップなどのパソコンパーツ屋が組み立てるBTOモデルもか。デスクが欲しいと言われたらBTOモデルかゲーム用の中から提案します。</p>
+<p>ここでの質問が何につながるかと言うと、こうなります</p>
+<p><img src="/images/wordpress-c038839c667f4a24410c.png"></p>
+<p>質問への回答から、このどれにあたるかな～というのを想像しています。</p>
+<p>だいたいがノートPCで、持ち運ぶと言われることが多いので、軽量ノートPC(だいたい1.3kg以下)で提案することが多いです。</p>
+<p>あと、「ゲームやる&amp;デスクトップ」というパターンがありますが、その時はグラフィック性能的に一体型は候補から外れます。タワー型のデスクトップPCと、ゲーム用モニタのセットをBTOメーカーから探して提案します。</p>
+<p>僕はPCで速さが重要なゲームはやらないけど、ファミ通で連載している<a href="https://amzn.to/2yCvqEj" target="_blank"><strong>山本さほ先生</strong></a>が「ゲーム用モニタは重要だ」と熱弁してたんで、普通の業務用モニタじゃないほうが良いんだと思います。</p>
+<p><strong>3.サイズはどのくらい?何インチ?今使ってるの何?それより大きいor小さいの希望は?</strong></p>
+<p>面倒だと思ってるわけじゃありません笑(言われたことある)。</p>
+<p>ノートPCには大きさの単位としてよく「インチ」が使われます。このインチ、というのは画面の大きさの単位なので、全体のサイズのことというわけではありません。</p>
+<p>人によって今使っているものが違いますし、持ち運ぶから小さくて軽いのがいい、という人もいれば持ち歩かないけど画面が大きいのがいい、という人もいます。</p>
+<p>そのため、希望サイズが出てこない人向けに「今使ってるのが何か」を聞いています。それを基に、サイズに要望があるかを聞き出したいのです。</p>
+<p>こう聞くことで、もし「今のは何インチ？」と読み取られても「今使ってる機種はどれ？」と読み取られても欲しい情報を得られます。「わからない」って言われたらしょうがないですが。</p>
+<p>先日おすすめした方は「A4サイズで」と答えてくれました。ノートPCはだいたい2サイズで表現されます。</p>
+<p>B5…182×257mm</p>
+<p>A4…210×297mm</p>
+<p>このサイズにおさまる、「PC全体、外側、筐体サイズ」ということです。</p>
+<p>13インチでも画面の枠が太い/細いによって、B5ノートという事もA4ノートという事もあります。</p>
+<p>使い方ごとの目安としては、</p>
+<p>ちょっとネットで調べものしたり、Excelとかで作業したりが中心の使い方なら、13インチ以下のものでいいと思います。</p>
+<p>例えばNetflixのような動画配信サービスで映画を見たい、DAZNでスポーツを見るよという場合は、15インチ以上の方が迫力があって、見やすいかもしれません。</p>
+<p>あとは細かい字が見えづらい、という方も15インチ以上の方が良いかも。</p>
+<p>画面が大きいものは基本的にその分重いです。 一部、画面が大きくても軽いという機種もありますが、外資系のゲーム用のほんの一部です。20万以上は覚悟しておいた方がいいでしょう。</p>
+<p><strong>4.Office必要?</strong></p>
+<p>これはただPCの使い方を聞いているわけではありません。**Microsoft Officeは高いんです。**Officeのパッケージ版を単体で買うとPersonal(Word/Excel/Outlook)で3万円強、Home &amp; Bussiness(Word/Excel/PowerPoint/Outlook)で4万円近くします。</p>
+<p>しかし、PCを買うときにOffice付きのものを購入すると、その分PC料金に乗りますがそれよりは割安で手に入れることができます。</p>
+<p>Officeのパッケージ版を持っていれば、買い替えたPCにインストールして使うことができますが、それを持っていない場合にPCと別で購入すると<strong>4万円くらいするから、「必要？」と聞いています。</strong></p>
+<p>たいていの人はこれに対して「使わない」「使う」で回答しますので、使うと言われたらOffice付きを提案します。「持ってるから大丈夫」って言ってくれると、こちらとしては絶対不要になるので安心できます。</p>
+<p><strong>5.動画編集/ゲームする?</strong></p>
+<p>今は動画編集やゲームを行うとき、ソフトやゲーム側からもそれ相応の性能が求められるようになりました。</p>
+<p>使いたいソフト名でぐぐると必須要件と推奨要件というのが出てくると思います。必須要件は**「それ以上のPCじゃないとそもそも動かないよ」<strong>推奨要件は</strong>「これ以上のPCだと快適に使えるよ」**です。</p>
+<p>もしおすすめ依頼された時に「このソフト/ゲームを快適に使いたいんだけど」という情報も一緒にくれれば、アバウトにはなりますが提案の一助になるので教えてほしいです。</p>
+<p>選ぶ側の注意点としては、「動画編集/ゲームする」と言われたら、Intel HD Graphicsは無いと思っておいた方がいい。GeForceかRadeonの、各種ゲームでのベンチスコアを見て提案すること。</p>
+<p><strong>6.絶対に必要な端子(HDMI、VGA、有線LAN等)は?</strong></p>
+<p>これは、なるべくPC本体だけで必要な端子をカバーしたいだろうと思うので、聞いています。</p>
+<p>最近はVGA端子・有線LANポートは姿を消しつつあります。ですが、探せば一応まだあります。</p>
+<p>これらの情報がないと、「性能はいいんだけどうちのモニタに端子が合わないんだよね」とかになりかねません。</p>
+<p>ただ安心してください。私たちパソコン大先生は、**「足りない端子があってもUSBがあればだいたい増設できる」**ことを知っています。昔はPCカード、今はUSBで端子は増やせる時代です。</p>
+<p>価格や現行モデルにない端子も、もしかしたら別途パーツを買えば解決するかもしれません。希望があれば何でも言っておいてください。</p>
+<p><strong>7.いつまでに欲しい?</strong></p>
+<p>すぐ欲しい→量販店の店頭モデルか、パソコン屋(ツクモとかTWO TOPみたいな)の店頭行くか、ネットで買うなら即納モデル。</p>
+<p>1週間~2週間待てる→DELLやHPなどの外資系の公式サイトのショップで買う</p>
+<p>業務都合や、毎日PCでYouTubeみてる等の理由ですぐ欲しい場合は、正直<strong>店頭で探した方が速い</strong>。</p>
+<p>DELLなら公式サイトのショップに出てる商品に、「即納モデル」と書かれているものがあり、それはだいたいすぐ(と言っても配送の関係で2~4日かかると思うけど)届く。</p>
+<p>DELL製品で最速で欲しい、種類は限られてもいい！という場合は、<strong>AmazonでDELLで検索すると翌日届くものもある。</strong></p>
+<p>公式サイト見るとたくさん種類があるのに、店頭に行くと全然種類がない、ってことがよくあると思います。理由はどうあれそれは今の時代そうするしかなくて、DELLなんかは展示品はあるけど店舗には在庫無くて、最短でも2週間くらいかかる。受注生産にして絞らないといけないところまでPCは来てる。</p>
+<p>だから「これがおすすめ」って言いたいけど店頭にあるか微妙…だったら店頭行って探して、合ったやつをおすすめするのもアリかなと。</p>
+<p>今は基本的にみんなスマホ持ってて、PCは年賀状作るとかの、何か作業するときにしか使わないと思うので、余裕があるならネットショップで注文したほうが、種類もあるし個々にセールやってるから安いこともあるよ。</p>
+<p><strong>でも急ぎ必要ならすぐ手に入る中から提案するよ</strong>、そういうことです。</p>
+<p><strong>8.今使ってるPCのキーボード面の写真か、機種教えて?</strong></p>
+<p>これは以前New XPSのモニターをやった時に気づいたんですが、使い慣れてるPCとキー配列が違うと効率めちゃ落ちる。</p>
+<p>ショートカットキー多用する人はめっちゃ気にしたほうがいい。特にCtrlとFnとAltキー。</p>
+<p><img src="/images/wordpress-44b46a8cfca478b02f60.png"></p>
+<p><a href="/images/wordpress-fb4d79062856af1e9b11.png"><img src="/images/wordpress-fb4d79062856af1e9b11.png"><strong>「デル New XPSをかりてみて」 右ねじ #デルアンバサダー</strong>「デル New XPSをかりてみて」 右ねじ わたしは、でるのぱそこんがすきで、でるあんばさだーになりました。 でるあんばさだーは、www.honestdesireinc.com</a></p>
+<p><em>より</em></p>
+<p><strong>戯言</strong></p>
+<p>よくわかんないパソコンのことを根掘り葉掘り聞いてごめんね。すべては君に最適なパソコンを提案するためなんだ。わかってください…</p>
+<p>パソコンが大好きだから、君にもパソコンを大好きになってほしいんだ…</p>
+<p>あと、僕に相談するととりあえずDELLから探し始めます。 #デルアンバサダー (DELL製品を人に勧めよう！という人)なので。</p>
+<p>今回提案したのはこれでした。サマーキャンペーンで6万円以下で手に入るだと…？俺も欲しいだけど。</p>
+<p><a href="https://www.dell.com/ja-jp/shop/%E3%83%87%E3%83%AB%E3%81%AE%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3/new-inspiron-15-3000-amd/spd/inspiron-15-3585-laptop" target="_blank"><img src="https://www.dell.com/ja-jp/shop/%E3%83%87%E3%83%AB%E3%81%AE%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3/new-inspiron-15-3000-amd/spd/inspiron-15-3585-laptop/sites/csimages/App-Merchandizing_Images/all/cons_w3_smm_slot2.png"><strong>最新のプロセッサーを搭載したInspiron 15インチ3000ノートパソコン | Dell 日本</strong>洗練されたコンパクトなデザインで、お客様の日々のニーズすべてに対応する15インチ ノートパソコン。AMDプロセッサー搭載。多彩なポートを装備。www.dell.com</a></p>
+<p>Amazonだと種類は少ないけどPrime配送も使えてすぐ届きます</p>
+<p><a href="https://www.amazon.co.jp/Dell-%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3-Inspiron-5575-19Q32S/dp/B07G498X9T" target="_blank"><img src="https://www.amazon.co.jp/Dell-%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3-Inspiron-5575-19Q32S/dp/B07G498X9T/1/batch/1/OP/A1VC38T7YXB528:358-0031461-6901364:35TJNJ8YMRK0P5Y71ZNP$uedata=s:/Dell-%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%25E3%2583%2591%25E3%2582%25BD%25E3%2582%25B3%25E3%2583%25B3-Inspiron-5575-19Q32S/dp/B07G498X9T/uedata/unsticky/358-0031461-6901364/NoPageType/ntpoffrw%3Fstaticb&amp;id=35TJNJ8YMRK0P5Y71ZNP&amp;pty=Detail&amp;spty=Images&amp;pti=B000OLFY5Q:1000"><strong>Amazon | Dell ノートパソコン Inspiron 5575 Ryzen 5 シルバー 19Q32S/Windows 10/15.6 FHD/8GB/1TB HDD | Dell | ノート</strong>Dell ノートパソコン Inspiron 5575 Ryzen 5 シルバー 19Q32S/Windows 10/15.6 FHD/8GB/1TB HDDがノートパソコンストアでいつでもお買い得。当日お急ぎ便対象商品は、当日お届け可能です。アマゾン配送商品は、通常配送無料（一部除く）。www.amazon.co.jp</a></p>
+<p>それでは、快適なPCライフを！</p>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">「新しいPCほしいからオススメ教えて」って言うときになにを教えてほしいか、言われた僕が何を考えているかを解説します <a href="https://t.co/kfeiFQ361j">https://t.co/kfeiFQ361j</a> <a href="https://x.com/hashtag/%E3%83%87%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%90%E3%82%B5%E3%83%80%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw">#デルアンバサダー</a></p>&mdash; 右ねじ (@Rightscrew) <a href="https://x.com/Rightscrew/status/1158283337087086593?ref_src=twsrc%5Etfw">August 5, 2019</a></blockquote>
+
+<script defer src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

@@ -7,18 +7,32 @@ caution = "Uzmanību"
 
 home = "Sākums"
 backToHome = "Atpakaļ uz sākumu"
+pageNotFound = "Lapa nav atrasta"
+pageNotFoundDescription = "Iespējams, adrese ir nepareiza vai lapa ir pārvietota vai dzēsta."
 flip = "Apgriezt!"
 about = "Par"
 search = "Meklēt"
 prevPage = "Iepriekšējā lapa"
 nextPage = "Nākamā lapa"
+moreNavigationOptions = "Citas navigācijas iespējas"
+breadcrumb = "Navigācijas ceļš"
 
 archives = "Arhīvs"
 allCategories = "Visas kategorijas"
 allTags = "Visi tagi"
+categories = "Kategorijas"
+tags = "Tagi"
 
 updatedAt = "Atjaunināts"
 socialLinks = "Sociālo tīklu saites"
+email = "E-pasts"
+shareOn = "Kopīgot platformā {{ .Platform }}"
+resetDiagramZoom = "Atiestatīt diagrammas tālummaiņu"
+resetZoom = "Atiestatīt tālummaiņu"
+footerPoweredBy = "Vietne veidota ar {{ .Hugo }}, izmantojot tēmu {{ .Dream }}."
+selectLightMode = "Izmantot gaišo režīmu"
+selectDarkMode = "Izmantot tumšo režīmu"
+selectSystemMode = "Izmantot sistēmas iestatījumus"
 
 [minuteRead]
 zero = " minūšu lasīšanai"
@@ -27,15 +41,15 @@ other = " minūtes lasīšanai"
 
 [article]
 zero = "{{ .Count }} rakstu"
-one = "1 raksts"
+one = "{{ .Count }} raksts"
 other = "{{ .Count }} raksti"
 
 [category]
 zero = "{{ .Count }} kategoriju"
-one = "1 kategorija"
+one = "{{ .Count }} kategorija"
 other = "{{ .Count }} kategorijas"
 
 [tag]
 zero = "{{ .Count }} tagu"
-one = "1 tags"
+one = "{{ .Count }} tags"
 other = "{{ .Count }} tagi"

@@ -4,7 +4,7 @@ date: 2024-01-28T11:10:42+09:00
 draft: false
 toc: true
 tags: ["熱川温泉","ワーケーション","Otell","アンバサダー"]
-cover: "images/Otell_AtagawaOceanResort.jpg"
+cover: "/images/Otell_AtagawaOceanResort.jpg"
 images:
   - "images/Otell_AtagawaOceanResort.jpg"
 ---

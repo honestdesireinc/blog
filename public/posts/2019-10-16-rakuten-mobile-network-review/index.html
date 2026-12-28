@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>『あなたが想像するより繋がらない』 #楽天モバイル無料サポータープログラム | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2019-10-16-rakuten-mobile-network-review/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="
+" />
+
+
+<meta name="keywords" content="楽天モバイル,IT,レポ">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2019-10-16-rakuten-mobile-network-review/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="『あなたが想像するより繋がらない』 #楽天モバイル無料サポータープログラム">
+  <meta property="og:description" content="">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2019-10-16T11:28:55+09:00">
+    <meta property="article:modified_time" content="2019-10-16T11:28:55+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-a42abdbeef03bc0736d9.png">
+    <meta property="og:image" content="https://nordot-res.cloudinary.com/t_ogimage2/ch/images/559324098108408929/origin_1.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-8d3037a8cc196401b28b.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-2a7fddabfc2bb8e180d7.png">
+    <meta property="og:image" content="https://www.caa.go.jp/policies/policy/representation/fair_labeling/shared/img/logo_header01.png">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-475752be14d1c465bbb7.png">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-a42abdbeef03bc0736d9.png">
+  <meta name="twitter:title" content="『あなたが想像するより繋がらない』 #楽天モバイル無料サポータープログラム">
+  <meta name="twitter:description" content="">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="『あなたが想像するより繋がらない』 #楽天モバイル無料サポータープログラム">
+  <meta itemprop="description" content="">
+  <meta itemprop="datePublished" content="2019-10-16T11:28:55+09:00">
+  <meta itemprop="dateModified" content="2019-10-16T11:28:55+09:00">
+  <meta itemprop="wordCount" content="118">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-a42abdbeef03bc0736d9.png">
+  <meta itemprop="image" content="https://nordot-res.cloudinary.com/t_ogimage2/ch/images/559324098108408929/origin_1.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-8d3037a8cc196401b28b.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-2a7fddabfc2bb8e180d7.png">
+  <meta itemprop="image" content="https://www.caa.go.jp/policies/policy/representation/fair_labeling/shared/img/logo_header01.png">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-475752be14d1c465bbb7.png">
+  <meta itemprop="keywords" content="楽天モバイル,IT,レポ">
+
+      <header>
+        <h1 itemprop="headline">『あなたが想像するより繋がらない』 #楽天モバイル無料サポータープログラム</h1>
+        <div class="text-sm">
+          
+            Wednesday, October 16, 2019
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Wednesday, October 16, 2019
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E3%80%8E%E3%81%82%E3%81%AA%E3%81%9F%E3%81%8C%E6%83%B3%E5%83%8F%E3%81%99%E3%82%8B%E3%82%88%E3%82%8A%E7%B9%8B%E3%81%8C%E3%82%89%E3%81%AA%E3%81%84%E3%80%8F&#43;%23%E6%A5%BD%E5%A4%A9%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E7%84%A1%E6%96%99%E3%82%B5%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-10-16-rakuten-mobile-network-review%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-10-16-rakuten-mobile-network-review%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E3%80%8E%E3%81%82%E3%81%AA%E3%81%9F%E3%81%8C%E6%83%B3%E5%83%8F%E3%81%99%E3%82%8B%E3%82%88%E3%82%8A%E7%B9%8B%E3%81%8C%E3%82%89%E3%81%AA%E3%81%84%E3%80%8F&#43;%23%E6%A5%BD%E5%A4%A9%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E7%84%A1%E6%96%99%E3%82%B5%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-10-16-rakuten-mobile-network-review%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p><a href="/images/wordpress-a42abdbeef03bc0736d9.png"><img src="/images/wordpress-a42abdbeef03bc0736d9.png"></a></p>
+<p>楽天モバイルの「無料サポータープログラム」というものに応募してみたところ、当選し参加しています。</p>
+<p>楽天モバイルは、docomo・au・SoftBankに続く第四の「キャリア」として、本来は2019年10月に携帯通信事業に参入する予定でした。</p>
+<p>基地局の整備が間に合わず正式サービス開始は2020年4月に延期しましたが、東京・大阪・名古屋の5000人限定で「無料で回線テストに協力できます」というサポーターを募集しており、それが「無料サポータープログラム」です。</p>
+<p>これが、「10月サービスインできなかったことを火消しつつ、無料につられたサポーターをうまく利用して、サービスや通信品質の良さを拡散させよう」という取り組みなのですが、**まぁことごとく裏目に出てる。**仕込んだ策が全部悪い面ばかりカイジでも負けたら死ぬだけで終わりなのに、**負け残り方式のカイジを見ているみたい。**あれだ、閻魔大王に地獄に送られた罪人が様々な地獄で苦しめられて死ぬと、生き返らされて永遠の苦痛を味あわされるやつ。</p>
+<p>実際問題、「楽天モバイルって他の回線より速くて快適だね！」って言わせたかったんだろうけど、**「繋がらない」と総務省に相談が寄せられる始末。**お粗末な顛末。</p>
+<p><a href="https://this.kiji.is/559294341575640161" target="_blank"><img src="https://nordot-res.cloudinary.com/t_ogimage2/ch/images/559324098108408929/origin_1.jpg"><strong>楽天携帯、接続できず相談相次ぐ 利用者から、総務省が対応へ ｜ 共同通信</strong>楽天が10月に開始した無料の携帯電話サービスで、利用者が通信にうまく接続できない問題が起こり、同社へ&hellip;this.kiji.is</a></p>
+<h3 id="別府温泉もびっくり-楽天モバイル地獄めぐり">別府温泉もびっくり 楽天モバイル地獄めぐり</h3>
+<p>ほんと、こんなつもりじゃなかったと思いますけどね…</p>
+<h4 id="地獄1建物の中でつながらない">地獄1.建物の中でつながらない</h4>
+<p>僕は東京都渋谷区に住み港区へ通勤しています。楽天モバイルの回線だと、<del>屋外ではだいたい問題ない</del>ですが屋内だとつながらないです。名古屋にも行きましたがビル内ではアンテナ1でしたね。</p>
+<p><del>かと思うと新幹線に乗って横浜・静岡を通過するときは全然問題ない。屋外に近いからかな。</del></p>
+<p>※au回線だった可能性があるため取消しました</p>
+<p>純粋な楽天モバイルの回線で測定した結果</p>
+<p><img src="/images/wordpress-8d3037a8cc196401b28b.jpg"></p>
+<p><strong>(2019.10.23追記)</strong></p>
+<p><strong>屋外では繋がると思ってましたが、屋外でも楽天の回線(440-11)に繋がっている時間はほぼ無く、ほとんどauのLTE回線でした。2026年まではauの回線を借用しているため、強制的にそちらに振り分けているようです。</strong></p>
+<p>auの回線を使ってても「Rakuten」で表示してるので気づけないですけどね、、楽天モバイル繋がるし速いじゃんと勘違いしてしまいそう。</p>
+<p>繋がってるときは早いんですけどね…そこを売りにしたかったんだと思いますけど、<strong>そもそも使われている数が段違いに少ない</strong>ですから、auやdocomoと比較するのは前提があってなさすぎる。</p>
+<p>だって東名阪に限定されたうえで、全体で5000人しか当選しないうえ、さらに手元に端末とSIMが届いてる人がどれだけいるのか。</p>
+<p>マメな人が「当選した」とつぶやいたひとをリストにまとめてくれてますが、それによると<strong>現時点で233人らしいです。全国で。</strong></p>
+<p>一定以上の年齢の方なら覚えてると思いますが、昔ソフトバンクも繋がらないと言われてましたよね。その後、<strong>プラチナバンド</strong>を手に入れた！と言ってからかなり改善されています。これは昔、ソフトバンクが使っていた電波の周波数帯に関係しています。</p>
+<p><img src="/images/wordpress-2a7fddabfc2bb8e180d7.png"></p>
+<p>日本でスマホが普及し始めたのが2008年頃、当時1.5GHz帯と2.1GHz帯を使用していました。<strong>周波数は数値が低ければ低いほど遠くまで届く</strong>という特性があるので、800MHz帯を持っているdocomoやauに比べてつながらない、という環境だったのです。</p>
+<p>ソフトバンクはこの状況を不公平だとアピールし続けた結果、その後2012年に900MHz、2015年に700MHzを割り当ててもらえたことで改善されました。</p>
+<p>そんな中、今回楽天モバイルが割り当てられているのは<strong>1.7GHz帯のみ</strong>です。</p>
+<p>ソフトバンクが持っていて繋がりにくいと言われていた1.5GHzと2.1GHzの間ですから、2019年の我々の感覚では｢非常に繋がりにくい｣周波数帯しか持っていません。</p>
+<p>その上、楽天モバイルの基地局整備は遅れており、正式サービスまでに3400の基地局を整備する予定でしたが、現時点で1650ほど。残り25週でどれくらい増やせるのでしょうか。</p>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">無料サポーターに端末が届き始め、様々な声が聞こえる楽天モバイルが基地局追加。<br>関東は1047から1057<br>東海は255から269<br>関西は156で変わらず<br>包括免許以外は177で変わらず<br>合計1635から1659<br>今週は24増でスタートです。 <a href="https://t.co/TpOVmh5ehO">pic.twitter.com/TpOVmh5ehO</a></p>&mdash; 🤔🤔🤔🤔🤔🤔🤔🤔 (@NH76G) <a href="https://x.com/NH76G/status/1184113435119800320?ref_src=twsrc%5Etfw">October 15, 2019</a></blockquote>
+
+<script defer src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+<p>ちなみに全国で、の話です。</p>
+<p>東京だけでもドコモは5100、auは10000、ソフトバンクは8000持ってます。既に。</p>
+<h4 id="地獄2サポートがつながらない">地獄2.サポートがつながらない</h4>
+<p>サポーターなので通信状況が悪い箇所を見つけたら報告すべきかな？と思いサイト上のチャットサポートを受けたのですが、</p>
+<p>チャット開始から30分待ち、</p>
+<p>状況を伝えてから30分待ち、</p>
+<p>追加の質問に答えて1時間待ち…と即レスとは言えない状況。他社や他業種のチャットサポートがいかに迅速に回答してくれるかを痛感します。</p>
+<h4 id="地獄3無料なのは回線だけで端末は有料">地獄3.無料なのは回線だけで端末は有料</h4>
+<p>悪魔的所業…！ 既存業界に後から参入するんだとしたら、サービス開始時にはとにかく良い印象を与えたいですよね。</p>
+<p>遅れてしまった基地局建設でスタート時期は遅れちゃう…イメージアップのために「無料で使える」キャンペーンをやろう！ とバーンと告知して、ふたを開けてみたら「端末は買わないとダメです」って、</p>
+<p>期待させておいて落胆させるって<strong>一番嫌われるやつ</strong>でしょ。</p>
+<p>SIMフリー端末もこれだけ豊富にある世の中で、既存大手キャリアもSIMロック解除を義務付けられてやってるのに、</p>
+<h4 id="なんでおまえの回線テストのために">なんでおまえの回線テストのために</h4>
+<h3 id="おまえのところの端末を">おまえのところの端末を</h3>
+<h2 id="おまえのために買ってやらないといけないんだよ"><strong>おまえのために買ってやらないといけないんだよ！！！！！！</strong></h2>
+<p>とまあこんな感じで、ありとあらゆる面が、目の肥えた2019年の私にとっては低レベルに見えてしまい、<strong>整備遅延を「無料で回線使える！」「速度はやい！」の口コミでかき消してしまおうという楽天モバイルの狙い</strong>は、見事に失敗しているように見えます。</p>
+<p>とりあえず僕は、正式サービス開始しても使いたいと思いません。</p>
+<h3 id="無料なのは回線だけ端末は買えよって法的にアリなの">「無料」なのは回線だけ、端末は買えよ。って、法的にアリなの？</h3>
+<p>これは僕以外のサポーターはあんまり気にしていないっぽい。「そういう条件で応募したんだからしょうがないじゃん」という気持ちなんだと思いますが、それで通るほど法律はガバガバではありません。</p>
+<p>めちゃくちゃ安いと広告では表示しておいて、契約書をよく見たらオプションてんこ盛りで実質高額でしたなんて事例とか、</p>
+<p>欲しいものを買うのに要らないものを買わないといけないなんていう事例が存在して、そういった事例から消費者を守るために規制がされるようになっています。楽天モバイルがやっている悪いことは、だいたいやり尽くされていると思うので、どこかしらかで規制に抵触すると思います。</p>
+<h4 id="疑問1-景品表示法有利誤認表示にあたらないのか">疑問1. 景品表示法「有利誤認表示」にあたらないのか？</h4>
+<p>景品表示法は広告とかで消費者にめっちゃ有利な点をアピールして不利な点を隠す「有利誤認表示」を規制しています。</p>
+<p><a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/#introduction" target="_blank"><img src="https://www.caa.go.jp/policies/policy/representation/fair_labeling/shared/img/logo_header01.png"><strong>景品表示法 | 消費者庁</strong>景品表示法www.caa.go.jp</a></p>
+<p>今回のように「無料です！」とアピールしておいて、要件にも「以下の端末をご利用いただくこと」とは書いてあるけど、「購入してください」とは書いて無くない？その表記も小さいし。</p>
+<p>ポイントプレゼントのゾーンの下に小さく「以下の端末をご用意ください」と書いてあるけど、それはポイントプログラム対象と誤認を誘ってません？</p>
+<p>キャンペーン名「無料サポータープログラム」ですよね？</p>
+<p>それでやることは実質、回線テスターなんですよね？</p>
+<p>だったら、端末も貸し出せばよかったのでは…？</p>
+<p>まずもって無料と言われて集っているのになぜ端末を購入しなければいけないのか。</p>
+<p>しかも協力している側なんですけど。 モヤモヤしたまま契約してしまったので、共感する人がいてほしいという気持ち…。</p>
+<h4 id="疑問2-独占禁止法抱き合わせ販売にあたらないのか">疑問2. 独占禁止法「抱き合わせ販売」にあたらないのか？</h4>
+<p>「無料で回線を提供するよ」というサービスと端末の抱き合わせ販売ですよね？</p>
+<p>独占禁止法で禁止されている「抱き合わせ販売」の構成要件は、以下の3点です。</p>
+<ul>
+<li><strong>主たる商品・役務と従たる商品が別個の商品・役務であること</strong></li>
+<li><strong>「購入させる」こと</strong></li>
+<li><strong>「不当に」（公正競争阻害性）</strong></li>
+</ul>
+<p>まず今回の主たる商品が回線であるとするならば、従たる商品というスマホ端末が、別個の商品・役務であるかということですが、</p>
+<p>SIMロックが当然必要であった以前ならまだしも、現在はむしろ「SIMロックによって端末と回線契約の選択の自由度を阻害すべきでない」とされています。であれば回線とスマホ端末はもはや別個の商品・役務であると言えると思います。</p>
+<p><strong>「購入させる」こと</strong> 購入させてます。</p>
+<p><strong>不当に競争を阻害していますよね？</strong></p>
+<p>無料で回線を利用できるのであれば、と飛びついて、サポーターに当選しちゃったし仕方なく端末買わなきゃ…と端末を販売しても、どう販売したって関係なく楽天モバイルとしての端末販売数は増えて、メーカーにその数は報告されるわけですよね。</p>
+<p>例えばSHARPから見たら、楽天モバイルの販売数がすごい！となったら他キャリアよりも楽天モバイルの意見を優先していくでしょう。</p>
+<p>キャリアの観点からも、他に3社ありますが、半年間のプログラム期間のみとはいえ通信回線が無料になるキャリアなんてない。その点を魅力にMNP転出されたら、キャリア3社はおい！と思うんじゃないですか。</p>
+<p>どの観点から見ても公正な取引・健全な競争を阻害しています。</p>
+<h4 id="疑問3-独占禁止法優越的地位の濫用にあたらないのか">疑問3. 独占禁止法「優越的地位の濫用」にあたらないのか？</h4>
+<p><a href="/images/wordpress-475752be14d1c465bbb7.png"><img src="/images/wordpress-475752be14d1c465bbb7.png"><strong>消費者取引にも独禁法の「優越的地位の濫用」適用へ――ECモールなどへの実態調査踏まえ考え方を整理 | 通販新聞ダイジェスト</strong>独禁法はこれまで事業者間取引において適用されてきており、事業者と消費者間の取引に適用例はない。ただ、「適用の可否でいえば、可能性が排除されるものではない」（公取委）というnetshop.impress.co.jp</a></p>
+<p>多分、勇気のある人は契約の段階で端末を買わないで、自分の手持ちの端末で使ったりしているんじゃないかと思う。</p>
+<p>でも、レギュレーション上は「この端末買ってね」だったんですよねー。</p>
+<p>「指定した端末を買わなかったらキャンペーンから除外されるのではないか」という恐れがあり、契約してしまいました。</p>
+<p>独占禁止法の優越的地位の濫用は消費者取引には現状適用されていないですが、</p>
+<p>「無料サポータープログラム」参加者に対し、楽天モバイルがキャンペーンの運用を自由にできるという立場で、「この端末を買ってね」と要求することは、十分援用される余地がある事例なんじゃないでしょうか。</p>
+<p>以上、それぞれの論点について気になることを書きましたが、正しいかどうかはわかりません。</p>
+<p>なので、総務省と公正取引委員会と消費者庁に相談済みです。回答があり次第、更新します。</p>
+<h3 id="そもそも楽天が第四のキャリアになりたかった理由">そもそも楽天が第四の「キャリア」になりたかった理由</h3>
+<p>①楽天経済圏の強化</p>
+<p>②MVNOの宿命からの脱却</p>
+<p>③先進基地局でグローバル展開</p>
+<p>やりたかったこととしては、おそらくこのあたりでしょう。楽天エコシステムを拡大していくことによって、サマーウォーズでいうOzのような世界を目指しているので、<strong>どうしてもインフラに参入したい</strong>というのはあったはずです。</p>
+<p>またMVNOである以上、回線の間借りに過ぎないためdocomoやauとの交渉をしなければサービス向上が望めないという現状は、楽天経済圏としても楽天モバイルというサービスの将来性にとっても足かせとなっていたと思います。</p>
+<p>そして1億2千万人、南北約3000kmの人が多くて国土が長い日本で通用する通信インフラをグローバル展開していきたい、というのは僕としてはぜひ持っていてほしい野望です。</p>
+<p>将来的なことを言うと、5Gの周波数帯は、auとソフトバンクと同じレベルで割り当てられています。</p>
+<p>5Gを一番早くサービスインさせて、4Gなんか要らないよねということにしたいのが今の楽天モバイルの本音じゃないかな。</p>
+<p>僕はとりあえずアンケートには答えたりしますけど、途中でもしやめさせられたりしたらまたご報告いたしますね。</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re:飯作ってばっかりやな | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2017-05-28-more-home-cooking/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="お久しぶりです。右ねじです。
+" />
+
+
+<meta name="keywords" content="日常">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2017-05-28-more-home-cooking/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="Re:飯作ってばっかりやな">
+  <meta property="og:description" content="お久しぶりです。右ねじです。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2017-05-28T13:16:59+09:00">
+    <meta property="article:modified_time" content="2017-05-28T13:16:59+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-35e48101156dc95f3922.jpg">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-35e48101156dc95f3922.jpg">
+  <meta name="twitter:title" content="Re:飯作ってばっかりやな">
+  <meta name="twitter:description" content="お久しぶりです。右ねじです。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="Re:飯作ってばっかりやな">
+  <meta itemprop="description" content="お久しぶりです。右ねじです。">
+  <meta itemprop="datePublished" content="2017-05-28T13:16:59+09:00">
+  <meta itemprop="dateModified" content="2017-05-28T13:16:59+09:00">
+  <meta itemprop="wordCount" content="223">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-35e48101156dc95f3922.jpg">
+  <meta itemprop="keywords" content="日常">
+
+      <header>
+        <h1 itemprop="headline">Re:飯作ってばっかりやな</h1>
+        <div class="text-sm">
+          
+            Sunday, May 28, 2017
+          
+
+          | <span>2 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Sunday, May 28, 2017
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=Re%3A%E9%A3%AF%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%B0%E3%81%A3%E3%81%8B%E3%82%8A%E3%82%84%E3%81%AA&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2017-05-28-more-home-cooking%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2017-05-28-more-home-cooking%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=Re%3A%E9%A3%AF%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%B0%E3%81%A3%E3%81%8B%E3%82%8A%E3%82%84%E3%81%AA&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2017-05-28-more-home-cooking%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>お久しぶりです。右ねじです。</p>
+<p>そこそこ長いこと書いてないみたいですね。3ヶ月ですか。</p>
+<p>その間に何があったかと思い返そうにも、3ヶ月前に何したか思い出せないですね。</p>
+<p>こういうとき、写真をinstagramに、行動をtwitterに記録させてもらえていることを感謝しますね。</p>
+<p>前回の最後は、2/20にさばの味噌煮を作ったところだったみたいです。</p>
+<p>その後も色々挑戦してます。</p>
+<h3 id="さばのトマト煮を作った"><strong>さばのトマト煮を作った</strong></h3>
+<p><a href="https://www.instagram.com/p/BQxdrHBjneh/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>今日は鯖のトマト煮</strong>今日は鯖のトマト煮www.instagram.com</a></p>
+<p>さばが余ってたみたいです。</p>
+<p>そりゃそうだよね、一尾半を2パックだもん。</p>
+<p>そして、「塩味が強いなぁ」と思っていたので、それが気にならないようにトマト煮にした、ような気がします。（前過ぎてよく覚えていない）</p>
+<h3 id="レタス処分鍋を作った"><strong>レタス処分鍋を作った</strong></h3>
+<p><a href="https://www.instagram.com/p/BRF4XFlD5tP/?taken-by=rightscrew&amp;hl=ja" target="_blank">**走らない日は暇すぎて、冷蔵庫の中身を処分する日になる レタスが買って1週間だったので･･･**走らない日は暇すぎて、冷蔵庫の中身を処分する日になる レタスが買って1週間だったので･･･www.instagram.com</a></p>
+<p>何を作ったか、考えないとわからなった</p>
+<p>どうやら、とり胸肉を焼いたものとぶなしめじ、レタスをコンソメスープかなんかで煮たものだと思われます（わからない）</p>
+<h3 id="アラビアータに挑戦">アラビアータに挑戦</h3>
+<p><a href="https://www.instagram.com/p/BRLA9vcDLIg/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>出来ましたけど、これアラビアータって呼んでいいのかな</strong>出来ましたけど、これアラビアータって呼んでいいのかなwww.instagram.com</a></p>
+<p>さばのトマト煮を作ったときに買ったダイスカットトマトを使おうと思ってやってみたアラビアータ。</p>
+<p>カットトマトとほうれん草とベーコンだったかなぁ</p>
+<h3 id="ミニミニ焼き鳥に挑戦">ミニミニ焼き鳥に挑戦</h3>
+<p><a href="https://www.instagram.com/p/BRN7LU9jAry/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>今日は焼き鳥</strong>今日は焼き鳥www.instagram.com</a></p>
+<p>友達とおいしい焼き鳥屋の話してて、食べたくなってスーパーへ飛んでいったときのやつ。</p>
+<p>クックパッドで塩とたれの作り方をそれぞれ調べて、同時並行で作ったので竹串がないことに最後まで気づかなかった。</p>
+<p>そのため爪楊枝で「ミニミニ焼き鳥」を作ったことにしたのでした</p>
+<h3 id="はじめてのりょうりきょうしつ">はじめてのりょうりきょうしつ</h3>
+<p><a href="https://www.instagram.com/p/BRSJ4hwjk2Q/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>やばい･･･やばいぞ天塩スタジオ 料理教えて貰って、お昼ご飯を食べれて、お土産に自社製品と使った食材貰えて3,000円って 一体どこにお金を払ってるの･･･ 今日は、さわらの幽庵焼きともずくのかき揚げ</strong>やばい･･･やばいぞ天塩スタジオ 料理教えて貰って、お昼ご飯を食べれて、お土産に自社製品と使った食材貰えて3,000円って 一体どこにお金を払ってるの･･･ 今日は、さわらの幽庵焼きともずくのかき揚げを習いました。 お得すぎて通う気しかしない。 #天塩スタジオ #料理教室www.instagram.com</a></p>
+<p>料理にはまってから、僕の頭でも思いつくような簡単な料理を、「みんなはどうやって作ってるかな？」と調べて作っていましたが、ちゃんと習ってみたいと思っていってきました。</p>
+<p>天塩スタジオさんは新大久保駅にある塩メーカー、天塩さんがやっていらっしゃる料理教室なのですが、お得すぎるのでぜひ。</p>
+<p>さわらに衣をつけて油多めにして軽く焼くだけ、そして慣れない柑橘系のたれの作り方を学び、さらに居合わせた和食のプロに天ぷらのコツを教わるというライフハックたっぷりの一日だった。</p>
+<h3 id="でんパッチ組cafe"><strong>でんパッチ組cafe</strong></h3>
+<p><a href="https://www.instagram.com/p/BRfWtUIDdGW/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>夢眠ねむセット(勝手に命名) #でんぱ組.inc #夢眠ねむ</strong>夢眠ねむセット(勝手に命名) #でんぱ組.inc #夢眠ねむwww.instagram.com</a></p>
+<p>でんぱ組.incがタツノコプロとコラボしており、原宿の2.5SPINNSにてコラボカフェをやっていたのでオタ友と行ってまいりました。</p>
+<p>コースターは全六種選べないものだったのですが、しっかり夢眠ねむをゲットできました。</p>
+<p>1/8に幕張でライブに行ってから目立ったオタ活ができていなかったので、友と語らい十分にオタ成分を充電できました。</p>
+<p><a href="https://www.instagram.com/p/BRfnRLDjLaF/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>夢眠ねむ @yumeminemu 界隈のオタ活の締めと言えばここですよね #終日one #maatamagosan #でんぱ組inc</strong>夢眠ねむ @yumeminemu 界隈のオタ活の締めと言えばここですよね #終日one #maatamagosan #でんぱ組incwww.instagram.com</a></p>
+<p>テンションのあがった僕たちは、そのまま終日oneへなだれ込み、メロンクリームソーダを頼むのであった…。</p>
+<p>しかもこの日、終日たまごさんもやっていたので食材の中で一番の推しである卵も堪能でき、オタとしてやりきった感がすごかった…。</p>
+<h3 id="インドネシアを知る"><strong>インドネシアを知る</strong></h3>
+<p><a href="https://www.instagram.com/p/BRiYlaPjBt2/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>インドネシア人に教えてもらったインドネシア料理、Ayam Penyet ショウガがきいててうまい</strong>インドネシア人に教えてもらったインドネシア料理、Ayam Penyet ショウガがきいててうまいwww.instagram.com</a></p>
+<p>このころにとあるインドネシア人と友人になり、その方に好きなインドネシア料理を聞いたところ教えてくれたのが「Ayam Penyet」でした。</p>
+<p>教えてもらって即スーパーへ行き、作り方動画から必要な食材を書き起こしてみよう見真似で作ってみたのがこちらになります。</p>
+<p>海外のおいしい料理の作り方が、Youtubeなどに英語解説付きで動画アップされている現代に感謝。</p>
+<p>余談（というか続き）ですが、その際作ったタレが大量に余ったので、ご飯を炊くときに混ぜて目玉焼きを乗せ、これまたインドネシア料理の「nasi Goreng」を作ったのでした。</p>
+<p><a href="https://www.instagram.com/p/BRxFWUhDY_r/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>今日はナシゴレン</strong>今日はナシゴレンwww.instagram.com</a></p>
+<p>それとこの週は風邪を引いていたので、治すために大量の餃子を作りひたすら食べました。</p>
+<p><a href="https://www.instagram.com/p/BR5YIIXDKTr/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>昨日の親子丼にひき肉プラスと餃子</strong>昨日の親子丼にひき肉プラスと餃子www.instagram.com</a></p>
+<p>あとこのころにねむ推しオフ会＠原宿がありましたね。オフ会なので写真は撮りませんでしたが。いろんな人の推しごとを聞けたりして楽しかった。</p>
+<h3 id="ハンバーグの作りおきを覚えた"><strong>ハンバーグの作りおきを覚えた</strong></h3>
+<p><a href="https://www.instagram.com/p/BSTEfiYD8EK/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>結局うまそうに出来た</strong>結局うまそうに出来たwww.instagram.com</a></p>
+<p>茶色いものが多すぎてなんだかわからなかったのだけど、思い出した。ハンバーグを10個分一気にタネを作ったのだった。</p>
+<p>食べたくなったらレンジで5分チンして、フライパンで酒とソースをかけて焼けばおいしくなる。</p>
+<p>あと3つくらいある。2ヶ月経っているのに。</p>
+<h3 id="うどんたれをもらった">うどんたれをもらった</h3>
+<p><a href="https://www.instagram.com/p/BSf8sgED0hm/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>うどん あったかい方</strong>うどん あったかい方www.instagram.com</a></p>
+<p>香川出身の友人から、お土産にかけうどんのたれをもらったので作った。</p>
+<p>少量なのでもったいなくて水で薄めて食べようとしちゃうんだけど、最初の一回だけは割りと贅沢に使ったのです…。今となっては後悔しています。</p>
+<p>あと1回分くらいは残っているけど、突発的に食べたくなるので時間の問題かなー。</p>
+<h3 id="鶏胸肉を大量にトマト煮にした">鶏胸肉を大量にトマト煮にした</h3>
+<p><a href="https://www.instagram.com/p/BSgQXtCDpKK/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>明日からしばらくこれ。鳥胸肉のトマト煮</strong>明日からしばらくこれ。鳥胸肉のトマト煮www.instagram.com</a></p>
+<p>近くのスーパーで1kgのとり胸肉がいつも安く売っているので、それを細かく切ってまとめてトマト煮にした様子がこちらになります。</p>
+<p>味が濃すぎた気がする。</p>
+<h3 id="めんつゆで作る超簡単肉じゃがでんぱジャックを作った">めんつゆで作る超簡単肉じゃが(でんぱジャック)を作った</h3>
+<p><a href="https://www.instagram.com/p/BSn8yvVDOce/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>前に #でんぱジャック でねむさんが作ってた10分でできる超簡単肉じゃがを作り食べました</strong>前に #でんぱジャック でねむさんが作ってた10分でできる超簡単肉じゃがを作り食べましたwww.instagram.com</a></p>
+<p>たぶん豚細切れ肉が賞味期限間近だったんだろうと思います。</p>
+<p>レンジでチンするのが本当は2回なんだけど、煮込み時間を長くすればいいかなーと思って1回で作ってみた。</p>
+<p>にんじんがやわらかくならなかったので、「まだアレンジするには早いんだな…。」と思った。</p>
+<h3 id="弾丸名古屋遠征">弾丸名古屋遠征</h3>
+<p><a href="https://www.instagram.com/p/BTN2ZPwDuND/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>豊橋のcop copinで休憩中･･･ チキンステーキを名古屋まで送り、今は東京へ送るドライブの途中です。 本格的すぎるアイスコーヒーと、依存症が故の #CMML 。 #yumeminemu #caf</strong>豊橋のcop copinで休憩中･･･ チキンステーキを名古屋まで送り、今は東京へ送るドライブの途中です。 本格的すぎるアイスコーヒーと、依存症が故の #CMML 。 #yumeminemu #cafewww.instagram.com</a></p>
+<p>土曜日の夜にチキンステーキと食事をしていたら、「明日の朝新幹線で名古屋に日帰りで行ってくる」という話になり、レンタカーで行ったほうが安いのでは？と発言したことからすぐレンタカーを借り、深夜の東名高速を爆走して弾丸名古屋遠征と相成りました。</p>
+<p>いらなくなった調理器具をたくさんもらえたし、名古屋のモーニングを食べられたし、パンのトラというおしゃん&amp;うまみのパン屋も堪能できたので超俺得旅行だった。</p>
+<p>運転時間は合計12か13時間くらいかな。いい経験できたね。</p>
+<p>写真がチキンステーキ行き着けの喫茶店のしかない(運転してたから)のが少し悔やまれる。</p>
+<h3 id="タコスパーティをひとりでやった">タコスパーティをひとりでやった</h3>
+<p><a href="https://www.instagram.com/p/BTYs05wDDOy/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>タコスパーティ開催</strong>タコスパーティ開催www.instagram.com</a></p>
+<p>家の近くでこれが安く売ってたんですよ。半額だったかな？</p>
+<p><a href="/images/wordpress-35e48101156dc95f3922.jpg"><img src="/images/wordpress-35e48101156dc95f3922.jpg"><strong>オールド・エルパソ タコ スパイスミックス 30g</strong>メキシコ料理・タコスに欠かせない『タコミート』のためのシーズニングです。www.amazon.co.jp</a></p>
+<p>それでまた材料を(毎回そうだな)急いで買いに行って、一人でタコスパーティをしたのです。</p>
+<p>12個作れるセットなので「食えるだけ食ってやるぜ！」と思って挑戦しましたが6個が限界でした。</p>
+<p>残りは翌日食べました。</p>
+<h3 id="おいしいすき焼き風パスタを作った">おいしいすき焼き風パスタを作った</h3>
+<p><a href="https://www.instagram.com/p/BTd0xiQjtJW/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>すき焼き風パスタ with @udonko.t</strong>すき焼き風パスタ with @udonko.twww.instagram.com</a></p>
+<p>チキンステーキが夕飯食おうぜと誘ってきたのですが、そのときあまりに金がなく家で食べようということになり、牛薄切り肉を見たチキンステーキの「すき焼き的なパスタは？」という意見が全会一致(二人しかいない)で採用され、思ったよりおいしそうにおいしく作れたのがこちらです。</p>
+<h3 id="炊き込みご飯を覚えた">炊き込みご飯を覚えた</h3>
+<p><a href="https://www.instagram.com/p/BTkSd0MjkUs/?taken-by=rightscrew&amp;hl=ja" target="_blank">**なんとなく作った炊き込みご飯が美味しくて、今日もいい日になりそうです。**なんとなく作った炊き込みご飯が美味しくて、今日もいい日になりそうです。www.instagram.com</a></p>
+<p>失敗して炊飯器壊れたら悲しいなと思いつつ、祈るように作ったら成功した炊き込みご飯。</p>
+<p>一度にたくさん作っちゃうと、しばらく白飯が食えないのが難点。</p>
+<p>GWは暇だったので終日oneにも行ったみたいです。</p>
+<p><a href="https://www.instagram.com/p/BTl09wnjc_h/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>ちょっと来ないうちに良さが増してる#終日one</strong>ちょっと来ないうちに良さが増してる#終日onewww.instagram.com</a></p>
+<h3 id="ジャガイモ畑を始めました">ジャガイモ畑を始めました</h3>
+<p><a href="https://www.instagram.com/p/BTnt4wMjWMo/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>いつ買ったか分からないが芽がMAXなじゃがいもと、熟れすぎて割れていたミニトマトを、食べるのではなく栽培する事にしました #家庭菜園 #賞味期限切れ</strong>いつ買ったか分からないが芽がMAXなじゃがいもと、熟れすぎて割れていたミニトマトを、食べるのではなく栽培する事にしました #家庭菜園 #賞味期限切れwww.instagram.com</a></p>
+<p>まあ作った経緯は説明文のとおりなのですが、このころは昨年のジャガイモ不作のためピザポテトが生産中止になったりスーパーのじゃがいもがサイズダウンしたりしてて、「高いからもう自分で栽培しちゃうか」と思って畑を作りました。</p>
+<p>園芸用品を売っているスーパーが近くにあってよかった。</p>
+<p><a href="https://www.instagram.com/p/BUc_LlZD8Dh/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>これ俺の畑なんすよwwwwwww #じゃがいも</strong>これ俺の畑なんすよwwwwwww #じゃがいもwww.instagram.com</a></p>
+<p>畑の近況はこちらです。</p>
+<p>着々と育ってますが、二日おきくらいにゲリラ豪雨があるしもうすぐ梅雨なので、あまり水はあげていませんね。</p>
+<p>どうでもいいですがじゃがいも畑始めたらインスタで畑の栄養剤のアカウントにフォローされました。投稿した写真が栄養不足っぽかったら教えてくれるんだろうか。教えてくれたらいいな。</p>
+<h3 id="サンリオバッドばつ丸との再会">サンリオ・バッドばつ丸との再会</h3>
+<p><a href="https://www.instagram.com/p/BUGAl4yDub_/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>20年以上ぶりに来た！ #夢みるDS #サンリオピューロランド</strong>20年以上ぶりに来た！ #夢みるDS #サンリオピューロランドwww.instagram.com</a></p>
+<p>幼少期以来実に20年以上ぶりに、サンリオピューロランドへ行ってきました。</p>
+<p>平日に休みを取って、月曜と金曜に。</p>
+<p>あ、でんぱ組.incのコラボをやっているからです。(コラボ大好きおじさん発動)</p>
+<p><a href="https://www.instagram.com/p/BUGec5Bjmzc/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>推しと。すっごいドキドキした何これ！ #夢みるDS #バッドばつ丸</strong>推しと。すっごいドキドキした何これ！ #夢みるDS #バッドばつ丸www.instagram.com</a></p>
+<p>そこで、運命の再会ですよ。僕ちっちゃいころバッドばつ丸大好きだったな～と思い出し、運よくキャラクターグリーティングで写真を撮ることができました。</p>
+<p>この期間は #夢みるディアステージ ということで、ディアステージ所属アーティストに色々なところで会えたりチェキをとることができたのですが、中でもサンリオ好きな #閃光プラネタゲート の深海誉さん、でんぱ組.incの夢眠ねむさん、寺嶋由芙さんのサンリオトークショーがあったのです。</p>
+<p>そこでお三方の推しサンリオキャラ遍歴をお聞きしたのですが、皆様キャラがデビューしてからしばらく良さに気づけなかった経験がおありとのことで、推せなかった期間を悔やんでいらっしゃったのが自分とかぶり、共感してしまいました。</p>
+<p>自分は友人から「でんぱ組.incはいいぞ」と紹介されてからハマるまで1年くらい、他の事に現をぬかしてしまっていました。その間におつかれサマーリリースイベントや、ワールドツアー日本公演やテレ朝夏祭り出演があったりしたし、ましてや夢眠軒は一時期を境に開催されなくなってしまったので、「もっと早くハマっていれば…。」という後悔が尽きないんです。</p>
+<p><a href="https://www.instagram.com/p/BUGo-mQjTaV/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>推しと！ついに！実物すごいお綺麗だった #夢みるDS #yumeminemu</strong>推しと！ついに！実物すごいお綺麗だった #夢みるDS #yumeminemuwww.instagram.com</a></p>
+<p>そんなこと考えたのは一瞬で、ついに夢眠ねむご本人にお会いできチェキを撮るときには、ただただこの時代に居ることを感謝していました。</p>
+<p><a href="https://www.instagram.com/p/BUQ7ZStjUMP/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>たぬきゅんが出たポストカードと本人と #夢みるds #tanuqn</strong>たぬきゅんが出たポストカードと本人と #夢みるds #tanuqnwww.instagram.com</a></p>
+<p>ディアステージでお給仕するディアガがいるカフェ「出張ディアステージ」では限定メニューが食べられるほか、平日のよきタイミングでは夢眠ねむさんのお友達のたぬきゅん似合うこともできました。</p>
+<p><a href="https://www.instagram.com/p/BUQ7PfRjatD/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>うおおおお出た たぬきゅん！！！ #tanuqn #夢みるds</strong>うおおおお出た たぬきゅん！！！ #tanuqn #夢みるdswww.instagram.com</a></p>
+<p>それとこの #夢みるディアステージ は割引チケットにクイズラリーの参加券がついてきて、全部正解するとポストカードがもらえたのです。</p>
+<p>その中ではレアとされている(らしい)たぬきゅんポストカードを引き当てられたのもいい思い出ですね。</p>
+<h3 id="もうどくおかわり">もうどく、おかわり</h3>
+<p><a href="https://www.instagram.com/p/BUl98dajBJq/?taken-by=rightscrew&amp;hl=ja" target="_blank"><strong>もうどく展2、展示内容が変わる前に行けました #毒毒毒毒毒毒毒毒毒展痛</strong>もうどく展2、展示内容が変わる前に行けました #毒毒毒毒毒毒毒毒毒展痛www.instagram.com</a></p>
+<p>昨日です。ぶっちゃけこの待ち時間にこの記事書き始めた。</p>
+<p>以前見に行って楽しかったので今年も行ってきました。6月末に展示内容が入れ替わって9月まで開催されるそうなので、替わった後にもう一度行こうかなと。</p>
+<p>ここのところ、仕事とプライベートの両面において、自分の配慮や注意の不足が原因のトラブルを起してしまっていて(仕事はトラブルというかちょっと進みが悪い程度だけど)、そんなヘコんでるタイミングでtofubeatsの新譜がズガーンと心に響いてしまい、なかなか立ち直れていません。深すぎる共感は時に前後を見失わせ、心の奥底から浮上するのを難しくしてしまうというのは、共感力の低い僕には発見でした。</p>
+<p><a href="https://www.youtube.com/watch?v=e" target="_blank">https://www.youtube.com/watch?v=e</a>_K-8acKFNU</p>
+<p>「ずっとさ 自分としゃべってる気分でいつも暮らしてるから</p>
+<p>人はさ 難しいこと言う どこまで応えられてるのかな」(FANTASY CLUB「BABY」)</p>
+<p>意味を深く、影響範囲を広く見積もって行動することが出来ていない事と、</p>
+<p>他人が自分に対して、”わかってる”前提で行動を求めてくるが、僕以外の人はそれを当然行えているという事という</p>
+<p>2つの負い目が同時にのしかかっているんだ、だからこんなやたら辛く悲しいんだなというのを、文字に書き起こした今ようやく受け止められた気がします。</p>
+<p>昔から調子に乗って失敗してきているのに、学習しないなぁ。イタイなぁ。という想いをタイトルに込めたところで、「ユメ射す明日へ」のように自分を見つめなおして成長につなげていきたいね、というオチで終わりたいと思います。</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

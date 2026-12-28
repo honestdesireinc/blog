@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【自業自得】Pairsをサブスクだと誤認していて、お金を払った直後に解約した話 #偽サブスク | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2019-08-30-pairs-subscription-refund-story/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="右ねじです。恥ずかしい話です。
+" />
+
+
+<meta name="keywords" content="">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2019-08-30-pairs-subscription-refund-story/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="【自業自得】Pairsをサブスクだと誤認していて、お金を払った直後に解約した話 #偽サブスク">
+  <meta property="og:description" content="右ねじです。恥ずかしい話です。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2019-08-30T13:34:39+09:00">
+    <meta property="article:modified_time" content="2019-08-30T13:34:39+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-75cefc3c87d9dbaa4c39.png">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-8160441fa0831b0066e3.jpg">
+    <meta property="og:image" content="https://www.pairs.lv/wp-content/themes/pairs_pc/img/og_share.png?v=4">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-c76ef2e9cf93f163deaa.gif">
+    <meta property="og:image" content="https://static-pairs.akamaized.net/public/img/pc/img_jp/common/pairs_logo.png">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-3219252a8ec278a7b784.jpg">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-75cefc3c87d9dbaa4c39.png">
+  <meta name="twitter:title" content="【自業自得】Pairsをサブスクだと誤認していて、お金を払った直後に解約した話 #偽サブスク">
+  <meta name="twitter:description" content="右ねじです。恥ずかしい話です。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="【自業自得】Pairsをサブスクだと誤認していて、お金を払った直後に解約した話 #偽サブスク">
+  <meta itemprop="description" content="右ねじです。恥ずかしい話です。">
+  <meta itemprop="datePublished" content="2019-08-30T13:34:39+09:00">
+  <meta itemprop="dateModified" content="2019-08-30T13:34:39+09:00">
+  <meta itemprop="wordCount" content="128">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-75cefc3c87d9dbaa4c39.png">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-8160441fa0831b0066e3.jpg">
+  <meta itemprop="image" content="https://www.pairs.lv/wp-content/themes/pairs_pc/img/og_share.png?v=4">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-c76ef2e9cf93f163deaa.gif">
+  <meta itemprop="image" content="https://static-pairs.akamaized.net/public/img/pc/img_jp/common/pairs_logo.png">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-3219252a8ec278a7b784.jpg">
+
+      <header>
+        <h1 itemprop="headline">【自業自得】Pairsをサブスクだと誤認していて、お金を払った直後に解約した話 #偽サブスク</h1>
+        <div class="text-sm">
+          
+            Friday, August 30, 2019
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Friday, August 30, 2019
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E3%80%90%E8%87%AA%E6%A5%AD%E8%87%AA%E5%BE%97%E3%80%91Pairs%E3%82%92%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF%E3%81%A0%E3%81%A8%E8%AA%A4%E8%AA%8D%E3%81%97%E3%81%A6%E3%81%84%E3%81%A6%E3%80%81%E3%81%8A%E9%87%91%E3%82%92%E6%89%95%E3%81%A3%E3%81%9F%E7%9B%B4%E5%BE%8C%E3%81%AB%E8%A7%A3%E7%B4%84%E3%81%97%E3%81%9F%E8%A9%B1&#43;%23%E5%81%BD%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-08-30-pairs-subscription-refund-story%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-08-30-pairs-subscription-refund-story%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E3%80%90%E8%87%AA%E6%A5%AD%E8%87%AA%E5%BE%97%E3%80%91Pairs%E3%82%92%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF%E3%81%A0%E3%81%A8%E8%AA%A4%E8%AA%8D%E3%81%97%E3%81%A6%E3%81%84%E3%81%A6%E3%80%81%E3%81%8A%E9%87%91%E3%82%92%E6%89%95%E3%81%A3%E3%81%9F%E7%9B%B4%E5%BE%8C%E3%81%AB%E8%A7%A3%E7%B4%84%E3%81%97%E3%81%9F%E8%A9%B1&#43;%23%E5%81%BD%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-08-30-pairs-subscription-refund-story%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>右ねじです。恥ずかしい話です。</p>
+<p>今日自分のメールボックスを見たら、こんなメールが来ていました。</p>
+<p><img src="/images/wordpress-75cefc3c87d9dbaa4c39.png"></p>
+<p>え？なにが決済されたの？11,760円も？</p>
+<p><img src="/images/wordpress-8160441fa0831b0066e3.jpg"></p>
+<p>Pairs(ペアーズ)か！！！！！</p>
+<p><a href="https://www.pairs.lv/" target="_blank"><img src="https://www.pairs.lv/wp-content/themes/pairs_pc/img/og_share.png?v=4"><strong>【公式】Pairs(ペアーズ) - 恋活・婚活マッチングアプリ</strong>1,000万人が利用する国内最大級の恋活・婚活マッチングアプリ「Pairs」へようこそ。アプリのダウンロードや、ペアーズについて詳しく知りたい方はこちらからどうぞ。www.pairs.lv</a></p>
+<p>ペアーズは恋活・婚活マッチングアプリの超有名サービスで、Facebookと連携することで「既に知り合いになっている人にはバレずにマッチングできる」のと利用者が多いのが売りのサービス。</p>
+<p>Facebook連動で利用者が多いと言われるとTinderもそうですが、そちらはメッセージのやり取りなどは無料で行えます。</p>
+<p>ペアーズは無料会員だとマッチングしたことがわかるだけで、その後のメッセージのやりとりをするには有料会員にならないといけません(男性会員だけらしいです)。</p>
+<p>だから男が利用するなら基本的に有料会員にならないと、何もできません笑</p>
+<p>で、僕はそれを2018年の8月末に有料会員登録をしていて、1年たった今更新の請求がきていたということです。</p>
+<p>えっペアーズとかもう使ってないけど…あっ契約が残ってたのね…</p>
+<h3 id="ペアーズの有料会員は決済の入り口によってサブスクかどうかが違う">ペアーズの有料会員は、決済の入り口によって&quot;サブスク&quot;かどうかが違う</h3>
+<p>最近増えてますよね、&ldquo;サブスクリプション&quot;型サービス。有料サービスを購入する際、1か月とか1年とかの期間、利用する権利を購入するというもの。定義を調べたわけではないですが、とりあえずAdoe Creative Cloud、Spotify、DAZN、Tinder、YoutubePremium、Amazon Primeあたりですか。あ、TSUTAYA TVとかもそうでした。</p>
+<p>これらの”サブスク”には以下の共通点があります。</p>
+<ul>
+<li>(製品買い切り型と違い)支払っている期間はサービスを利用できる</li>
+<li>支払った期間が終了すると、自動で次の期間分が請求される</li>
+<li>支払った期間が残った状態で解約すると、次回以降の請求がされなくなる</li>
+</ul>
+<p>僕はペアーズもこれだと思っていました。Tinderと同時期に初めて、Tinderは課金してすぐに定期購入を解約し、「1年だけ有料サービス使おう」としていたのです。</p>
+<p>じゃあペアーズはなぜ定期購入を解約しなかったのか？</p>
+<p>ペアーズは僕はPCから課金していたようで、Apple IDのサブスクリプションにはいませんでした。</p>
+<p>そして、ペアーズのPCで有料会員サービスの購入をするページには、定期購入とは書いてませんでした。ペアーズの有料会員は、サブスクじゃないんですよ。</p>
+<p><img src="/images/wordpress-c76ef2e9cf93f163deaa.gif"></p>
+<p>解約ページの説明を読むと、定期購入の解約とは違い「有料会員から無料会員になる」ため、<strong>解約した瞬間から全ての有料サービスが利用できなくなる</strong>、との説明がされます。</p>
+<p>これは利用規約にも書いてあります。(読み飛ばしてたけど…)</p>
+<p><a href="https://pairs.lv/#/static/termsofservice" target="_blank"><img src="https://static-pairs.akamaized.net/public/img/pc/img_jp/common/pairs_logo.png"><strong>Pairs</strong>恋愛・婚活マッチングサービスあなたとの相性{{ ctrl.pm.partner.chemistry }}% {{ctrl.pm.partner.likeCountText}}{{ctrl.pm.partner.likeCountTextSuffix}} いいね！ 未満 直近30日間 見たいプロフィール見たいプロフィール 表示/非表示 設定 {{ ctrl.pm.partner.age }}歳 {{ctrl.pm.partner.tweet | limit:22}} あと{{ctrl.me.currentLikePoint() | number }}人に「いいね！」ができます あなたへ届いたメッセージあなたの質問への回答基本情報学歴・職種・外見恋愛・結婚について性格・趣味・生活 参加コミュニティ({{ctrl.pm.partner.communities_total}}件) {{ community.name.slice(0, 10) }}({{ community.participants | number }}人){{ ctrl.pm.partner.nickname }}さんが参加しているコミュニティはありません。参加しているコミュニティはありません。自己紹介文{{ ctrl.pm.partner.nickname }}さんは自己紹介文を記入していません。 あと人にいいね！でプレミアムオプション無料！ 今日の無料いいね！あと回！ インターネット異性紹介事業 届出済み (受理番号30130004015)pairs.lv</a></p>
+<p><img src="/images/wordpress-3219252a8ec278a7b784.jpg"></p>
+<p><em>上の有料サービス契約の流れには、どこにも書いてないけどね…</em></p>
+<p><em>そのため僕は「使わなくなったら自分で解約をしないといけない」ことを忘れて、<strong>更新分の課金をされてしまった</strong>、というわけでした。</em></p>
+<p>でも、ペアーズのヘルプを見ると「サブスクリプション」という購入方法も実は存在したようなのです。</p>
+<p><a href="/images/wordpress-cb736eef366ae31c94e0.png"><img src="/images/wordpress-cb736eef366ae31c94e0.png"><strong>有料サービスの定期購入（サブスクリプション）について</strong>Pairsでは、以下の有料サービスを「定期購入」することで特定のサービスを継続的に受けられるようになります。 有料会員（男性のみ） プレミアムオプション（男性のみ） レディースオプション（女性のみ） プライベートモード（男女共通） 有料サービスの定期購入について、よくある質問を下記にまとめております。 Q. 定期購入の有料サービスは自動的に更新されますか？ 各プランに定められた利用期間が&hellip;support.pairs.lv</a></p>
+<p>あ～～～～つまりこれは、Appleのアプリ内課金で1年分課金していれば、「Appleのサブスクリプション」機能で定期購入できたんですね？？？</p>
+<p>入り口の違いで1万円超の無駄遣いをしてしまいました。トホホ。</p>
+<p>自分の中でどうしても消化できず、長文の解約理由をPairsに送りました。解約しました。</p>
+
+
+
+  <blockquote>
+    <p>有料会員料金請求前にメール通知が来ず、いきなり請求が来たことで、Pairsに契約が残っていたことに気づきました。</p>
+<p>他社のサブスクリプションサービスは定期購読の解除を行っても有料サービスが使えなくなるという事はないため、 「おそらくPairsも定期購読の解除をしただろう」を誤認して契約をしたまま放置してしまっており、そのため突然請求が来たことに強い抵抗感が生じました。</p>
+<p>「有料サービス利用料金が期間により変動するというなら、支払った期間分利用できる権利を買ったのではないのか？」 「解約しても返金されないのであれば、利用権利は消滅しないのではないか？」と思いつつ、</p>
+<p>Pairs利用規約にも記載されていてそれに同意して契約を開始していたはずなので、なにも抗弁できないなと悟りました。</p>
+<p>結局、「利用しなくなったら解約すればいい」と考えていた自分が悪く、</p>
+<p>「利用しなくなったことを知覚することは不可能」という学びのための勉強代だと諦めて解約することとしました。</p>
+
+  </blockquote>
+
+<p>「設定で通知をオフにしてもPairsからの重要な通知は送られます」の重要な通知って一体ったいなんでしょうね？請求か垢BANかサービス終了あたりかと思うのですが、これまでに来たのはプライバシーポリシー変更のお知らせだけでした。正直どうでもいい。</p>
+<p>ちなみにOmiaiは自動更新の停止、という扱いになるみたいです。</p>
+<p><a href="https://fb.omiai-jp.com/omiaihelp/paid/autoupdating.html" target="_blank"><img src="https://fb.omiai-jp.com/omiaihelp/wp-content/themes/omiai_help_new/img/logo.svg"><strong>有料のサービスをやめたい（自動更新の停止方法） | Omiai HELP</strong>有料のサービスをやめたい（自動更新の停止方法）fb.omiai-jp.com</a></p>
+
+
+
+  <blockquote>
+    <p>有料サービスを停止されますと、次回有料会員更新日の自動継続がOFFとなります。今回既にお支払い頂いている有料会員プランは有効期限日までご利用可能です。</p>
+
+  </blockquote>
+
+<p>言ってもしょうがないけど、Omiaiを使ってればよかった…</p>
+<h3 id="期間を定めた利用料金契約期間が残っているのに権利が消滅するっていう規約アリなの">期間を定めた利用料金契約、期間が残っているのに権利が消滅するっていう規約、アリなの？</h3>
+<p>今回の件で僕が抵抗感を持ったのは、この点です。</p>
+<p>「いついつまでサービスを使えるようになる」ことに対してお金を払っているのではないのか？</p>
+<p>生命保険などのように、期間中サービス提供を受ける契約でも、解約と同時にサービス提供が消滅する契約は存在します。ただ生命保険を含む保険商品はサービスの性質が特殊なため「保険法」という商法から独立した法律で扱われています。</p>
+<p>保険というものは、偶発的なアクシデントに備える人々がお金を出し合ってプールし、その中の人に起きたアクシデントに対し、プールからお金を受け取るという商品です。つまり、サービスの本質は、**「アクシデントが起きたら出資している人がお金を受け取ることができる」**です。</p>
+<p>解約すると確かにサービス提供は消滅しますが、サービス提供のトリガーとなる「アクシデント」が発生していないのと、サービス提供の条件となる「出資者」から外れてしまうので当然に思えます。</p>
+<p>その上、2008年の保険法施行前、商法の一部だったころの慣習(<strong>保険料不可分の原則</strong>)を踏襲しているだけで、2009年に「未経過保険料の合理的・適切な金額の返還を行うための整備が求められること になっ」ています。</p>
+<p><a href="http://www.jili.or.jp/research/search/pdf/D_184_6.pdf" target="_blank"><strong>http://www.jili.or.jp/research/search/pdf/D_184_6.pdf</strong>www.jili.or.jp</a></p>
+<p>つまり、保険法上は、「支払っている期間満了日から解約日までの間、サービスを提供しないのだから返金すべき」ということです。</p>
+<p>法制度上は、保険商品は「支払い期間」と「サービス提供期間」は一致する、ということです。</p>
+<p>マッチングアプリはマッチングシステム上でメッセージをやり取りできる機能がサービスであり、それは課金した時点から「サービス提供期間」の間は提供されるべきものではないんですか？っていうのが、僕の論旨です。</p>
+<p>「支払い期間」が「サービス提供期間」と異なるのは、不当ではないでしょうか？</p>
+<p>類似する、「定期的に支払うシステム」としてはインフラ関係がありますが、それらは毎月の利用に合わせて請求され、支払います。過去の利用について支払うものですので、性質がまた異なります。</p>
+<p>「いついつまでサービスを使えるようになる」という他に類似したもので、解約した時点で未経過期間があっても即利用できなくなるものがあったら、教えてほしいです。わかりづらいかもしれませんが、このサイトの最下部にコメント入力欄があります。</p>
+<h3 id="利用中に今すぐ解約しようという行動有り得る">利用中に「今すぐ解約しよう」という行動、有り得る？</h3>
+<p>この点も納得いかず、気になってはいます。ただ適法性というよりユーザー心理的な部分なので、正解は無いのかもしれないとは思います。</p>
+<p>ペアーズの有料会員サービスは、マッチした相手とメッセージのやり取りをするという<strong>マッチングサービスの根幹の機能へのアクセス権</strong>です。もしかすると有料会員だと検索の上位に表示されるというようなメリットもあるのかもしれないのですが、そんなの眉唾だし全員有料会員だろうから意味ないし…</p>
+<p>で、僕みたいにPCで課金していた人って、利用しようと思ったタイミングで積極的にアクセスして、メッセージやプロフィール閲覧をしたりしているわけじゃないですか。んでそういう積極的に利用している人が、**「今すぐ全メッセージ見れないようにし～よお」**って思いますか？</p>
+<p>僕は結構疑り深くて自分を信用していないので、定額制サービスは購入した瞬間に定期購読を解除して、支払った分しか請求されないようにしています。恐らくペアーズを始めた時もそうしようとしたはずですが、「<strong>その時はまだ利用する気だった</strong>」「<strong>有料会員を解除すると今すぐ利用価値がなくなる</strong>」ので解除できなかったんだと思います。多分ね、推測ですが…</p>
+<p>どうやらiPhone版でも、「有料会員をやめる」は別途行えるみたいなのですが、それって既にマッチングしたとか利用しなくなったとかの明確なきっかけがあって、「<strong>マッチングアプリ全部抜く</strong>」をやるから押すもんですよね。</p>
+<p>単純に忘れててユーザーが離れただけの場合は課金が生き続ける仕組み、よくなくね？それを前提に定期購読解除が機能としてあるべきじゃないかな…</p>
+<p>ユーザーが将来のサービス利用について、終了する予定があるのにそれを決められないのって、不当じゃないですか？</p>
+<h3 id="まとめ">まとめ</h3>
+<p>とか言ってもしょうがないです。**課金してたことを忘れていたのは僕だから。**それにもう支払っちゃったし。</p>
+<p>だから今更どうにかしてほしいとかは無いです。単にこの利用規約の適法性だけ、僕は消費者生活センターの法律相談に依頼したので、回答もらって納得するだけです。</p>
+<p>あなたの利用しているサービスは大丈夫ですか？本当にサブスクですか？</p>
+<p>サブスクに見えるだけじゃないですか？</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

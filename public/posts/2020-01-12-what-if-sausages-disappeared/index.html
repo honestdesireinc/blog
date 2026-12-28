@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ソーセージが好きなのに、この世からなくなったらどうするよ？ | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2020-01-12-what-if-sausages-disappeared/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="右ねじです。一般的なアラサーです。
+" />
+
+
+<meta name="keywords" content="料理,レポ,DIY,日常">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2020-01-12-what-if-sausages-disappeared/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="ソーセージが好きなのに、この世からなくなったらどうするよ？">
+  <meta property="og:description" content="右ねじです。一般的なアラサーです。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-01-12T23:41:11+09:00">
+    <meta property="article:modified_time" content="2020-01-12T23:41:11+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-2089b99fed18ecee62f2.jpg">
+    <meta property="og:image" content="http://cdn-ak.f.st-hatena.com/images/fotolife/M/Meshi2_IB/20150717/20150717160314.jpg">
+    <meta property="og:image" content="https://www.instagram.com/p/B7ODyhDp5Wg/media?size=l">
+    <meta property="og:image" content="https://www.instagram.com/p/B7ONcvvp4AU/media?size=l">
+    <meta property="og:image" content="https://www.instagram.com/p/B7ODuJZpu4D/media?size=l">
+    <meta property="og:image" content="https://www.instagram.com/p/B7OEWGUJPJY/media?size=l">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-2089b99fed18ecee62f2.jpg">
+  <meta name="twitter:title" content="ソーセージが好きなのに、この世からなくなったらどうするよ？">
+  <meta name="twitter:description" content="右ねじです。一般的なアラサーです。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="ソーセージが好きなのに、この世からなくなったらどうするよ？">
+  <meta itemprop="description" content="右ねじです。一般的なアラサーです。">
+  <meta itemprop="datePublished" content="2020-01-12T23:41:11+09:00">
+  <meta itemprop="dateModified" content="2020-01-12T23:41:11+09:00">
+  <meta itemprop="wordCount" content="142">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-2089b99fed18ecee62f2.jpg">
+  <meta itemprop="image" content="http://cdn-ak.f.st-hatena.com/images/fotolife/M/Meshi2_IB/20150717/20150717160314.jpg">
+  <meta itemprop="image" content="https://www.instagram.com/p/B7ODyhDp5Wg/media?size=l">
+  <meta itemprop="image" content="https://www.instagram.com/p/B7ONcvvp4AU/media?size=l">
+  <meta itemprop="image" content="https://www.instagram.com/p/B7ODuJZpu4D/media?size=l">
+  <meta itemprop="image" content="https://www.instagram.com/p/B7OEWGUJPJY/media?size=l">
+  <meta itemprop="keywords" content="料理,レポ,DIY,日常">
+
+      <header>
+        <h1 itemprop="headline">ソーセージが好きなのに、この世からなくなったらどうするよ？</h1>
+        <div class="text-sm">
+          
+            Sunday, January 12, 2020
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Sunday, January 12, 2020
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E3%82%BD%E3%83%BC%E3%82%BB%E3%83%BC%E3%82%B8%E3%81%8C%E5%A5%BD%E3%81%8D%E3%81%AA%E3%81%AE%E3%81%AB%E3%80%81%E3%81%93%E3%81%AE%E4%B8%96%E3%81%8B%E3%82%89%E3%81%AA%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89%E3%81%A9%E3%81%86%E3%81%99%E3%82%8B%E3%82%88%EF%BC%9F&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-01-12-what-if-sausages-disappeared%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-01-12-what-if-sausages-disappeared%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E3%82%BD%E3%83%BC%E3%82%BB%E3%83%BC%E3%82%B8%E3%81%8C%E5%A5%BD%E3%81%8D%E3%81%AA%E3%81%AE%E3%81%AB%E3%80%81%E3%81%93%E3%81%AE%E4%B8%96%E3%81%8B%E3%82%89%E3%81%AA%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89%E3%81%A9%E3%81%86%E3%81%99%E3%82%8B%E3%82%88%EF%BC%9F&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-01-12-what-if-sausages-disappeared%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>右ねじです。一般的なアラサーです。</p>
+<p>このブログは僕が僕の欲望(Desire)に正直(Honestly)に行動した結果をまとめた可燃ゴミです。</p>
+<p>突然ですが、皆さんはソーセージはお好きですか？</p>
+<p><img src="/images/wordpress-2089b99fed18ecee62f2.jpg"></p>
+<p>そうそうソーセージ、これです。</p>
+<p>僕はソーセージが大好きで、ソーセージ・フランクフルトが地球の料理の中で最も好きです。</p>
+<p>昨年、29歳になったときに友人が祝おうと言ってくれた時には、迷わず「肉ならソーセージを食べたい」と、有名店に連れて行ってもらいました。</p>
+<p>令和2年になって間もなく、仕事中になぜか唐突に発作が起きました。</p>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ソーセージを心行くまで食べるか、ソーセージを作りたい　[検索🖱]</p>&mdash; 右ねじ (@Rightscrew) <a href="https://x.com/Rightscrew/status/1214439290769268736?ref_src=twsrc%5Etfw">January 7, 2020</a></blockquote>
+
+<script defer src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+<p>健康に生んでくれた両親のおかげで、僕に起きる発作はこういうやつです。</p>
+<p>ソーセージが食べたい。今までにない何かアツいソーセージを。</p>
+<p>やる気・・・なんだろう出てきてる確実に、着実に、俺に。</p>
+<p>中途半端はやめよう、とにかく最後までやってやろうじゃん。</p>
+<p>神宮球場のソーセージ食べ放題みたいなものより、確実にアツいソーセージそれは、</p>
+<h3 id="自分で作ったソーセージだ"><strong>自分で作ったソーセージだ！</strong></h3>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">達人直伝！ 初心者でも簡単な自家製ソーセージの作り方、完全マニュアル！ <a href="https://t.co/54gH1WetBc">https://t.co/54gH1WetBc</a> <a href="https://x.com/hashtag/%E3%83%A1%E3%82%B7%E9%80%9A?src=hash&amp;ref_src=twsrc%5Etfw">#メシ通</a><br>これやろう</p>&mdash; 右ねじ (@Rightscrew) <a href="https://x.com/Rightscrew/status/1214441452106764288?ref_src=twsrc%5Etfw">January 7, 2020</a></blockquote>
+
+
+<p>自分でソーセージを作れるようになれば、いつか第三次世界大戦ですべてを失っても、またソーセージを生み出すことができる。</p>
+<p>やりましょう。</p>
+<h3 id="ソーセージ作りに必要なものを買う">ソーセージ作りに必要なものを買う</h3>
+<p>ソーセージを作るのに必要なものはこちら</p>
+<p>〇料理器具</p>
+<ul>
+<li>ソーセージ用口金</li>
+<li>ボウル 大1個、中1個、小1個</li>
+<li>ザル</li>
+<li>鍋</li>
+<li>ビニール手袋</li>
+</ul>
+<p>ソーセージ用口金は今回のために買いました。絞り袋もついてきました。</p>
+<iframe frameborder="0" marginheight="0" marginwidth="0" scrolling="no" src="//rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&amp;bc1=FFFFFF&amp;IS2=1&amp;bg1=FFFFFF&amp;fc1=000000&amp;lc1=0000FF&amp;t=rightscrew-22&amp;language=ja_JP&amp;o=9&amp;p=8&amp;l=as4&amp;m=amazon&amp;f=ifr&amp;ref=as_ss_li_til&amp;asins=B002016RJU&amp;linkId=5218c1a1f02d2bfcf7c54cee570ad84d" style="width:120px;height:240px;"></iframe>
+<p>〇食材</p>
+<ul>
+<li>羊腸ウインナー 2m</li>
+<li>国産豚ひき肉 400g</li>
+<li>ブラックペッパー 5g</li>
+<li>岩塩 たぶん5~10g</li>
+<li>砂糖 大さじ1</li>
+<li>氷水 100g</li>
+</ul>
+<p>羊腸ウインナーにしたのは、レシピとして使ったこちらの記事を読んだから。というかAmazonで購入したのも記事で紹介されていた会社から。</p>
+<p><a href="http://www.hotpepper.jp/mesitsu/entry/1508030" target="_blank"><img src="http://cdn-ak.f.st-hatena.com/images/fotolife/M/Meshi2_IB/20150717/20150717160314.jpg"><strong>達人直伝！ 初心者でも簡単な自家製ソーセージの作り方、完全マニュアル！ - メシ通 | ホットペッパーグルメ</strong>あっちぃーー！ いやー暑いっすねー。すっかりビールがおいしい季節になっちゃいましたけど、ビールをさらにおいしく飲むには、やっぱりうまいツマミが必要なわけで……。ビールの相棒といえば何だろう？ 枝豆？ 冷奴？ から揚げ？ もちろんこちらの方々も優秀な相方ですよ。でもね、ビールの本場ドイツといえば、やっぱりソーセージでしょ！ということで、今回はソーセージ作りの達人、友松すのこさんに自家製ソーセージの作り方を教えてもらってきました！ こちらが友松すのこさん。 もともと趣味でソーセージ作りを始めて、それをキャンプで振るまっていたところ、その味がキャンプ仲間から評判を呼び、今では赤城山キャンプ場を始めと…www.hotpepper.jp</a></p>
+<iframe frameborder="0" marginheight="0" marginwidth="0" scrolling="no" src="//rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&amp;bc1=FFFFFF&amp;IS2=1&amp;bg1=FFFFFF&amp;fc1=000000&amp;lc1=0000FF&amp;t=rightscrew-22&amp;language=ja_JP&amp;o=9&amp;p=8&amp;l=as4&amp;m=amazon&amp;f=ifr&amp;ref=as_ss_li_til&amp;asins=B019VAPYUA&amp;linkId=f3da1d4272e5dc8f92ef80cf92a462af" style="width:120px;height:240px;"></iframe>
+<p>ちなみに↑これを買うと、「手作りソーセージ基本レシピ」というチラシがついてくる。</p>
+<p><img src="https://www.instagram.com/p/B7ODyhDp5Wg/media?size=l"></p>
+<p>裏面に失敗しないコツも書かれてます</p>
+<p><img src="https://www.instagram.com/p/B7ONcvvp4AU/media?size=l"></p>
+<p>やりたいことのために2~3000円くらいのものを購入するの、僕これからも一生やっていくんだろうなという気がする</p>
+<p>さあ、作っていきますよ。</p>
+<h3 id="素材をこねる">素材をこねる</h3>
+<p><img src="https://www.instagram.com/p/B7ODuJZpu4D/media?size=l"></p>
+<p>ボウル大に水と氷を入れて、その上にボウル中を置き、食材を全部入れて、氷水は少しずつ入れる。</p>
+<p>そしてこねる。</p>
+<p>まぜる。</p>
+<p>ブラックペッパー・砂糖・塩がまんべんなく行き渡り、水とあわせて粘りが出るまで練る。</p>
+<p>クッソ冷たい肉をかきまぜる。</p>
+<p><img src="https://www.instagram.com/p/B7OEWGUJPJY/media?size=l"></p>
+<p>これくらいだとまだコネが足りません。</p>
+<h3 id="羊腸側の作業">羊腸側の作業</h3>
+<p><img src="https://www.instagram.com/p/B7OESkjJPLr/media?size=l"></p>
+<p>羊腸を袋から出してみたところ、塩漬けされているので水で洗ってから、あとで使いやすいように水につけておく。</p>
+<p><img src="https://www.instagram.com/p/B7OEUmuJK26/media?size=l"></p>
+<p>見た目は湯葉みたいです</p>
+<p><img src="https://www.instagram.com/p/B7OERKmpwqK/media?size=l"></p>
+<p>口金に絞り袋を装着する</p>
+<p>絞り袋の先を少し切ると、中から口金を通せるようになる。</p>
+<p><img src="https://www.instagram.com/p/B7OEZX2peJi/media?size=l"></p>
+<p>水で戻した羊腸を口金に装着する。</p>
+<p>買った羊腸は中にプラスチックの板を通してありますが、それは口金につけるためのガイドだったんですね。便利です。</p>
+<p><img src="https://www.instagram.com/p/B7OEc0Zprlq/media?size=l"></p>
+<p>絞り袋に具材を入れ、</p>
+<p><img src="https://www.instagram.com/p/B7OEhyjJXHj/media?size=l"></p>
+<p>ぐ～～～っと絞るとすこぉしだけようやく出ました。これで口金の先から具材までに空気がなくなりました。</p>
+<p><img src="https://www.instagram.com/p/B7OEkQipRSz/media?size=l"></p>
+<p>先を結んだら、あとはひたすら絞るだけ。</p>
+<h3 id="どこまでもどこまでもソーセージ">どこまでもどこまでもソーセージ</h3>
+<p><img src="https://www.instagram.com/p/B7OEpo2Jb3W/media?size=l"></p>
+<p>最初は感覚がわからず細くなってしまいましたが、これは<strong>思いっきり絞れば太くなる</strong>やつなので、もう思いっきりやりましょう。</p>
+<p><img src="https://www.instagram.com/p/B7OEshMpmuN/media?size=l"></p>
+<p>絞りに夢中になってたら羊腸がなくなりそうになっていた。2mが終わったということですよ。すごいことだよこれ。</p>
+<p><img src="https://www.instagram.com/p/B7OEu5dJzZN/media?size=l"></p>
+<p>ここからソーセージマルメターノを作ることもできます</p>
+<p>そしてお待ちかね、ソーセージを捻って区切っていきます。</p>
+<p><img src="https://www.instagram.com/p/B7OExmKpZQd/media?size=l"></p>
+<p>「これ大丈夫？破れない？」と恐る恐るひねる</p>
+<p><img src="https://www.instagram.com/p/B7OE0Aep1q_/media?size=l"></p>
+<p>破れませんでした。<strong>すごい羊腸。</strong></p>
+<p>これでソーセージは概念レベルでは完成しました。</p>
+<p>ここからは具体化の段階です。</p>
+<p>ちなみに、400gの豚挽き肉だと少し余ってしまったので、</p>
+<p>残りはそのまま焼いて食べてみました。</p>
+<p><img src="https://www.instagram.com/p/B7OQ56VJcPk/media?size=l"></p>
+<h3 id="ソーセージとしての最終工程ボイル">ソーセージとしての最終工程：ボイル</h3>
+<p>僕らが見かける市販のソーセージって、生じゃないですよね。ソーセージは貯蔵のきく加工食品です。それは出荷前にボイルされているからだ、ということに今日気づきました。</p>
+<p><img src="https://www.instagram.com/p/B7OE1Zkp6CF/media?size=l"></p>
+<p>80度のお湯に入れ、70℃以上を保って20分茹でるのだそうで、お湯を準備しているところ。</p>
+<p>揚げ物用に買っていた温度計が役に立ちました。</p>
+<p><img src="https://www.instagram.com/p/B7OE3pkp8ca/media?size=l"></p>
+<p>茹で前</p>
+<p>20分経過</p>
+<p>茹で後</p>
+<p><img src="https://www.instagram.com/p/B7OE6D5JqUy/media?size=l"></p>
+<h3 id="白ソーセージだ">白ソーセージだ！！</h3>
+<p>茹でた後は氷水で冷やし、</p>
+<p><img src="https://www.instagram.com/p/B7OE80XJ6QU/media?size=l"></p>
+<p>ザルで水気を切り、</p>
+<p>フライパンで焼くと</p>
+<p>↓</p>
+<p>↓</p>
+<p>↓</p>
+<p><img src="https://www.instagram.com/p/B7OE-4BJyog/media?size=l"></p>
+<h3 id="できた">できた！！！！！</h3>
+<h3 id="100僕のソーセージ">100%僕のソーセージ！！！！！！</h3>
+<p>味の方は…</p>
+<p>まあまあでした</p>
+<p>塩味が弱めだったのと、</p>
+<p>肉が結構まだ塊感があったので、コネが足りなかった感じでした。</p>
+<p>ただ、ブラックペッパーが効いてたのと、余った具材を焼いたときの肉汁が皮部分の味を強めてて</p>
+<p>おいしかったです。</p>
+<p>ただ、一緒にポテサラとコッペパンを買っておりまして、それがどちらも相性グンバツで</p>
+<p>ソーセージ＋ポテサラ → ソーセージプレート風</p>
+<p>ソーセージ+コッペパン → プレーンドック</p>
+<p>ソーセージ+コッペパン+ポテサラ</p>
+<p>食べ方が三種類増えて最高でした。</p>
+<p><img src="https://www.instagram.com/p/B7OFB7hJRgM/media?size=l"></p>
+<p>今回買った口金と絞り袋は洗って何回でも使えるので、あと羊腸さえ買えばいくらでもソーセージ作れます。</p>
+<p>この自家製ソーセージをボイルしておけば、キャンプ場でそれを楽しむこともできます。</p>
+<p>使うかわからない技術でも、できるようになっておくことが大事だと僕は思うので</p>
+<p>ココロに余裕を+1できました。</p>
+<p>腹も膨れたし、ブログも書けたので、</p>
+<p>そろそろキッチンを片付けてきます。</p>
+<p>またいつかお会いしましょう</p>
+<p>さようなら。</p>
+<p><img src="https://www.instagram.com/p/B7OQ2IAJ7za/media?size=l"></p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

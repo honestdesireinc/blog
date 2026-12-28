@@ -3,7 +3,7 @@ title: "人が旅をするのは到着するためではなく、旅をするた
 date: 2024-02-25T15:39:04+09:00
 draft: false
 toc: false
-cover: "images/Bluemusk.jpg"
+cover: "/images/Bluemusk.jpg"
 images:
   - "images/Bluemusk.jpg"
 tags: ["旅行"]

@@ -7,31 +7,45 @@ caution = "Cuidado"
 
 home = "Página inicial"
 backToHome = "Voltar à página inicial"
+pageNotFound = "Página não encontrada"
+pageNotFoundDescription = "O endereço pode estar incorreto ou a página pode ter sido movida ou removida."
 flip = "Virar!"
 about = "Sobre"
 search = "Pesquisar"
 prevPage = "Página anterior"
 nextPage = "Próxima página"
+moreNavigationOptions = "Mais opções de navegação"
+breadcrumb = "Caminho de navegação"
 
 archives = "Arquivos"
 allCategories = "Todas as categorias"
 allTags = "Todas as tags"
+categories = "Categorias"
+tags = "Tags"
 
 updatedAt = "Atualizado em"
 socialLinks = "Links de redes sociais"
+email = "E-mail"
+shareOn = "Partilhar em {{ .Platform }}"
+resetDiagramZoom = "Repor o zoom do diagrama"
+resetZoom = "Repor o zoom"
+footerPoweredBy = "Criado com {{ .Hugo }} e o tema {{ .Dream }}."
+selectLightMode = "Usar o modo claro"
+selectDarkMode = "Usar o modo escuro"
+selectSystemMode = "Seguir as definições do sistema"
 
 [minuteRead]
 one = " minuto de leitura"
 other = " minutos de leitura"
 
 [article]
-one = "1 artigo"
+one = "{{ .Count }} artigo"
 other = "{{ .Count }} artigos"
 
 [category]
-one = "1 categoria"
+one = "{{ .Count }} categoria"
 other = "{{ .Count }} categorias"
 
 [tag]
-one = "1 tag"
+one = "{{ .Count }} tag"
 other = "{{ .Count }} tags"

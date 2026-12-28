@@ -1,3 +1,7 @@
+---
+description: Configure Dream's layout, navigation, author profile, and built-in features in Hugo's params.
+---
+
 # Params Configurations
 
 This doc introduces all the parameters that can be configured in the `[params]`.
@@ -49,7 +53,9 @@ stickyNav = true
 # reorderNavItems = ["about", "search", "rss", "posts", "categories", "tags"]
 # collapseNavItems = ["posts", "categories", "tags"]
 # noDefaultSummaryCover = true
+# hideAuthorInSummary = true
 showTableOfContents = true
+# showPostTaxonomies = true
 showSummaryCoverInPost = true
 imageZoomableInPost = true
 showPrevNextPost = true
@@ -285,9 +291,22 @@ a default cover image will be displayed in the summary cards.
 
 If you don't want this behavior, you can set this param to `true`.
 
+### hideAuthorInSummary
+
+Hide the author name and avatar in summary cards on the homepage and category and tag pages.
+Defaults to `false`. Reading time remains visible, and single post pages and search results are unaffected.
+
 ### showTableOfContents
 
 Show the table of contents on the single post page.
+
+### showPostTaxonomies
+
+Show a post's categories and tags below the date and reading time. A vertical bar separates the two groups. Each badge links to its archive page.
+
+Defaults to `false`.
+
+For a compact post header, use up to two categories and two tags per post. Dream displays every category and tag assigned to the post.
 
 ### showSummaryCoverInPost
 

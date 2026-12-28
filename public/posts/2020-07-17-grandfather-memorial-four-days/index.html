@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>四日後、祖父が灰になる。 | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2020-07-17-grandfather-memorial-four-days/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="右ねじです。
+" />
+
+
+<meta name="keywords" content="思考">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2020-07-17-grandfather-memorial-four-days/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="四日後、祖父が灰になる。">
+  <meta property="og:description" content="右ねじです。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-07-17T01:27:06+09:00">
+    <meta property="article:modified_time" content="2020-07-17T01:27:06+09:00">
+
+
+
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="四日後、祖父が灰になる。">
+  <meta name="twitter:description" content="右ねじです。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="四日後、祖父が灰になる。">
+  <meta itemprop="description" content="右ねじです。">
+  <meta itemprop="datePublished" content="2020-07-17T01:27:06+09:00">
+  <meta itemprop="dateModified" content="2020-07-17T01:27:06+09:00">
+  <meta itemprop="wordCount" content="36">
+  <meta itemprop="keywords" content="思考">
+
+      <header>
+        <h1 itemprop="headline">四日後、祖父が灰になる。</h1>
+        <div class="text-sm">
+          
+            Friday, July 17, 2020
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Friday, July 17, 2020
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E5%9B%9B%E6%97%A5%E5%BE%8C%E3%80%81%E7%A5%96%E7%88%B6%E3%81%8C%E7%81%B0%E3%81%AB%E3%81%AA%E3%82%8B%E3%80%82&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-07-17-grandfather-memorial-four-days%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-07-17-grandfather-memorial-four-days%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E5%9B%9B%E6%97%A5%E5%BE%8C%E3%80%81%E7%A5%96%E7%88%B6%E3%81%8C%E7%81%B0%E3%81%AB%E3%81%AA%E3%82%8B%E3%80%82&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-07-17-grandfather-memorial-four-days%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>右ねじです。</p>
+<p>僕がこの世に生まれた理由は何だろう。何者かになるため？誰かを愛するため？それとも人類の版図を広げるためか。どれであっても志半ばなわけだが、1つだけ何か成果を残せたと思うのは、祖父に孫の顔を見せてやれたことだ。どうも僕です。</p>
+<p>先日、祖父が亡くなったと連絡があった。午前3時だ。あわただしい中連絡をくれたに違いない。午後には通夜と告別式の日取りが決まり、会社に休みを取った。</p>
+<p>病を患い余命宣告をされていたから、何かの折に会いに行かなければと思ってはいた。実際、先月そのチャンスがあり親と共に会いに行く途中、本人が発熱していることがわかり会うのを取りやめていた。あの時がきっと、生きた祖父に顔を見せる最後の機会だった。</p>
+<p>ただ仮に顔を見せられたとして、寿命が延びたわけでもないだろう。正月に親族みんな集まっていたのだから、きっとライフは満タンだったはずなのだ。</p>
+<p>我が家はかつて父方の祖父母と同居していて、今回亡くなった祖父とは同居していなかった。そのため思い出せる祖父の記憶というのはかなり少ない。仕事の延長で祖父にパソコンを調達してあげたなぁとか、テニスが得意だった人なので、妹と一緒に一度教わったなぁとか。</p>
+<p>同じ市内に住んでいたから、両親と妹と年に何度も会いに行っていたけど、何のためにだったのかはわからない。コーヒー飲みながら話して、一緒に夕飯食べに行って、パソコンやカメラの話をして(祖父はカメラ工場の工場長だった)、21時くらいになったら帰るってことがよくあったな。</p>
+<p>僕は祖父が怒っているところは見たことがない。ビットコインが出始めの頃、マイニングをやってると言ったら「仮想通貨なんてよくわからないもの、詐欺かもしれないからやめたほうがいい」と言われたとき、珍しくマジだなと思ったくらい。</p>
+<p>年始に必ず顔を合わせ、お年玉をもらっていた。いつしか代わりに酒を注いでもらうようになり、僕がほかの親戚にお年玉をあげるようになると、仕事には根気が重要だと何度も言っていた。僕は普通の人よりもストレスのいなし方をわかっているつもりだったけど、本当にその通りだった。想像以上に仕事というのは、根気だけでもってこなすものになっていた。</p>
+<p>営業職だった時より技術職の今のほうが根気。とにもかくにも「どうやって実現するか」を考えるのが仕事。それをよくわかっている人だった。</p>
+<p>僕は明日、体温を測ってから手伝いに行く。何のかと言えば葬儀の準備である。葬儀ってだいたい故人の家族の家長が喪主を務め、葬儀社の手配等々を突然やることになる。喪失感を抱えた上に忙しく、普段やらない判断をやらなければならない強制イベント。</p>
+<p>祖母はどんな状態だろう。長女の母はどんな状態だろう。そこに興味があるというと語弊があるけど、いつか自分にもそういう時が来ると考えると、周りで何が起きるかはしっかり覚えておかないといけないだろう。その時には僕ももう、我が家をレペゼンしないといけない立場なんだから。</p>
+<p>葬儀の時、お坊さんにお布施をいくら渡すか、という話がある。しょぼい金額だと、僧侶から「故人が浮かばれませんよ」と言われるが、じゃあいくら払えばいいかと聞くと「お気持ちで」と濁されるため大きい金額にしておくしかない、という話である。</p>
+<p>この話、一体どんな理由で浮かばれなくなるのかが謎だと思う。</p>
+<p>お坊さんというくらいだから仏教徒なのだろうが、鎌倉仏教は念仏を唱えることなどを通して天国に行ける的な話じゃなかったっけ。それが間違っていなければ、故人自身の姿勢だけが浮かばれる/られないを決めるはずだ。</p>
+<p>なぜ遺族が葬儀を執り行ったお坊さんに渡した金額が影響するんだろうか。受け取った金額が安かったからと言って、葬儀を適当に済ませるお坊さんがもしいたら、故人よりそのお坊さんの方が仏の怒りを買いそうである。</p>
+<p>固定の金額を提示してくれず、お布施を吊り上げようとするお坊さんに遭遇したら、僕に教えてほしい。その理由を教えてもらいたいから。もしかしたら今はそういう悪評はすぐネットに書かれるから、そんなお坊さんはもういないかもしれない。</p>
+<p>遺族、とくに喪主の立場の人はきっと、葬儀をなるべくしっかりやってあげたいと思うだろう。</p>
+<p>故人が見ているのだとしたら、それはきっと意味がある。</p>
+<p>もし死後の世界というのが存在しないとしたら、それに意味はあるのだろうか。</p>
+<p>死後の世界が存在するという確証は、現時点で得られていない。天国も地獄も想像の産物と言うしかない。死してなお現世にとどまる幽霊と言う存在も、その点では同じである。宗教において語られる死後の世界は、宗教が統治機構としての側面を持っていた文化的背景から、道徳教育上の道具にすぎないと僕は思っている。すべてはウェルビーイング的な考え方を補強するだけのものだと思う。</p>
+<p>しかし、「実在しない死後の世界の存在」を前提として考えた場合、葬儀には意味があると思う。もちろん故人が浮かばれるという意味ではない。遺族が浮かばれるという意味だ。</p>
+<p>僕たちは、互いを言葉や視覚・聴覚などの情報で定義して認識している。僕の右ねじと言う名前、顔、声の情報が合致するからあなたにとって僕は右ねじになる。そのうえ、記憶と言うのもまた、言葉・視覚・聴覚などの情報を蓄積したもの。長く一緒にいた人の情報ほど、自分の中に多く蓄積されている。ペットは飼い主に似るとよく言うが、長い間見ているから、その人の情報が多くなり、言動が似るというのは確かにあり得るのだろう。</p>
+<p>誰かが息を引き取るとき、故人に近しいものから順に、故人に受けた影響は大きい。そのひとの持つ故人の情報が多ければ多いほど、その情報を蓄積するほど好意的に思っていた存在の喪失は、重い鉄槌となって遺族を襲うだろう。</p>
+<p>ところがそこで、葬儀という強制イベントが発生し、「なるべくきれいな状態で」、「故人を慕う人に別れの機会を与える」。その葬儀は宗教により様々だが、形式が決まっていて、大枠はシステマティックに進めることができる。この葬儀は5分や10分で終わらない。1~2時間かけて、場合によっては数日かけて行われる。</p>
+<p>仏教の場合は、四十九日後にもう一度、百日後にもう一度、さらに一周忌にもう一度法要がある。</p>
+<p>四十九日は「故人が死後よりよい世界に行けるように」行うものだが、百ヶ日については「もう泣くのはやめる」的な日になっている。それはもう遺族のためでなくて何のためのイベントなのか。</p>
+<p>葬儀に訪れる弔問客は、故人との別れを惜しむが、その際に故人のことを強く思い出す。これまでの個人の情報と棺桶で横たわっている姿を照合する。そして個人の情報を棺桶の状態で確定する。死を確認する。</p>
+<p>この人は既に亡くなっている。その目で認める。</p>
+<p>故人と長く連れ添った人間ほど、その事実を認めたくないというのはあるだろう。しかしだからこそ、遺族が葬儀の手配を行う必要がある。人が死ぬと様々なところにその事実を告げなければならない。それこそ弔問客への連絡なんかがそうだ。何度も何度も、自らの口で事実を伝える。そうする必要がある。認める必要がある。</p>
+<p>葬儀は時間をかけて、故人の死を受け入れ、残された人々が立ち直っていくために存在する。</p>
+<p>(いやまぁ遺体処理の制度化とかもあるだろうけど)</p>
+<p>であれば故人のために遺族が葬儀に力を入れるのは、その分別れを強く認めることでもある。</p>
+<p>よって、死後の世界が仮に存在しなくても、葬儀をしっかりやることには意味がある。</p>
+<p>そして、この文章は、僕にとっては意味がある。</p>
+<p>明日の朝、僕は祖父の死を認めに行く。</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

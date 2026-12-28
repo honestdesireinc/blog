@@ -5,7 +5,7 @@
     {{ if site.Params.Experimental.jsDate }}
       <span data-format="luxon">{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}</span>
     {{ else }}
-      {{ .Date | time.Format "Monday, Jan 2, 2006" }}
+      {{ .Date | time.Format ":date_full" }}
     {{ end }}
     </span>
   </div>
@@ -17,7 +17,7 @@
       {{ $webp := .Process "webp" }}
       <picture>
         <source srcset="{{ $webp.RelPermalink }}" type="image/webp" />
-        <img class="w-24 max-w-none rounded-lg" src="{{ .RelPermalink }}" alt="{{ .Title }}" />
+        <img class="w-24 max-w-none rounded-lg" src="{{ .RelPermalink }}" alt="{{ .Title }}" width="{{ .Width }}" height="{{ .Height }}" />
       </picture>
     {{ else }}
       <img class="w-24 max-w-none rounded-lg" src="{{ .RelPermalink }}" alt="{{ .Title }}" />
@@ -32,7 +32,7 @@
     {{ $webp := .Process "webp" }}
     <picture>
       <source srcset="{{ $webp.RelPermalink }}" type="image/webp" />
-      <img src="{{ .RelPermalink }}" alt="{{ .Title }}" />
+      <img src="{{ .RelPermalink }}" alt="{{ .Title }}" width="{{ .Width }}" height="{{ .Height }}" />
     </picture>
     {{ end }}
   </figure>

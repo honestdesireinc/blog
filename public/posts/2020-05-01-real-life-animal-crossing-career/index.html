@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>現実であつまれどうぶつの森　君は一体何になりたいの編 | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2020-05-01-real-life-animal-crossing-career/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="
+" />
+
+
+<meta name="keywords" content="カメラ,パソコン,IT,レポ,日常">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2020-05-01-real-life-animal-crossing-career/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="現実であつまれどうぶつの森　君は一体何になりたいの編">
+  <meta property="og:description" content="">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-05-01T20:24:30+09:00">
+    <meta property="article:modified_time" content="2020-05-01T20:24:30+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-57349485f72f3ad7fea8.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-cda4e58446df53bb4303.jpg">
+    <meta property="og:image" content="https://www.amazon.co.jp/Elgato-Game-Capture-HD60-1GC109901004/dp/B01DRWCOGA/1/batch/1/OP/A1VC38T7YXB528:355-7265474-5200935:61MBMWPPPEND60YW2Y4R$uedata=s:/Elgato-Game-Capture-HD60-1GC109901004/dp/B01DRWCOGA/uedata/unsticky/355-7265474-5200935/NoPageType/ntpoffrw%3Fstaticb&amp;id=61MBMWPPPEND60YW2Y4R&amp;pty=Error&amp;spty=PageNotFound&amp;pti=B086XBTQSG:1000">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-b24627fe4f5430e2168b.jpg">
+    <meta property="og:image" content="https://www.instagram.com/p/B_pCqjqJGTC/media?size=l">
+    <meta property="og:image" content="https://www.amazon.co.jp/ADATA-Technology-Ultimate-SU650-ASU650SS-240GT-R/dp/B07HCN5MRN/1/batch/1/OP/A1VC38T7YXB528:355-9894053-7857708:C8NWXRNX9FQV8WT6BP7J$uedata=s:/ADATA-Technology-Ultimate-SU650-ASU650SS-240GT-R/dp/B07HCN5MRN/uedata/unsticky/355-9894053-7857708/NoPageType/ntpoffrw%3Fstaticb&amp;id=C8NWXRNX9FQV8WT6BP7J&amp;pty=Error&amp;spty=PageNotFound&amp;pti=B086GKSCTD:1000">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-57349485f72f3ad7fea8.jpg">
+  <meta name="twitter:title" content="現実であつまれどうぶつの森　君は一体何になりたいの編">
+  <meta name="twitter:description" content="">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="現実であつまれどうぶつの森　君は一体何になりたいの編">
+  <meta itemprop="description" content="">
+  <meta itemprop="datePublished" content="2020-05-01T20:24:30+09:00">
+  <meta itemprop="dateModified" content="2020-05-01T20:24:30+09:00">
+  <meta itemprop="wordCount" content="277">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-57349485f72f3ad7fea8.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-cda4e58446df53bb4303.jpg">
+  <meta itemprop="image" content="https://www.amazon.co.jp/Elgato-Game-Capture-HD60-1GC109901004/dp/B01DRWCOGA/1/batch/1/OP/A1VC38T7YXB528:355-7265474-5200935:61MBMWPPPEND60YW2Y4R$uedata=s:/Elgato-Game-Capture-HD60-1GC109901004/dp/B01DRWCOGA/uedata/unsticky/355-7265474-5200935/NoPageType/ntpoffrw%3Fstaticb&amp;id=61MBMWPPPEND60YW2Y4R&amp;pty=Error&amp;spty=PageNotFound&amp;pti=B086XBTQSG:1000">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-b24627fe4f5430e2168b.jpg">
+  <meta itemprop="image" content="https://www.instagram.com/p/B_pCqjqJGTC/media?size=l">
+  <meta itemprop="image" content="https://www.amazon.co.jp/ADATA-Technology-Ultimate-SU650-ASU650SS-240GT-R/dp/B07HCN5MRN/1/batch/1/OP/A1VC38T7YXB528:355-9894053-7857708:C8NWXRNX9FQV8WT6BP7J$uedata=s:/ADATA-Technology-Ultimate-SU650-ASU650SS-240GT-R/dp/B07HCN5MRN/uedata/unsticky/355-9894053-7857708/NoPageType/ntpoffrw%3Fstaticb&amp;id=C8NWXRNX9FQV8WT6BP7J&amp;pty=Error&amp;spty=PageNotFound&amp;pti=B086GKSCTD:1000">
+  <meta itemprop="keywords" content="カメラ,パソコン,IT,レポ,日常">
+
+      <header>
+        <h1 itemprop="headline">現実であつまれどうぶつの森　君は一体何になりたいの編</h1>
+        <div class="text-sm">
+          
+            Friday, May 1, 2020
+          
+
+          | <span>2 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Friday, May 1, 2020
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E7%8F%BE%E5%AE%9F%E3%81%A7%E3%81%82%E3%81%A4%E3%81%BE%E3%82%8C%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E3%81%AE%E6%A3%AE%E3%80%80%E5%90%9B%E3%81%AF%E4%B8%80%E4%BD%93%E4%BD%95%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84%E3%81%AE%E7%B7%A8&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-05-01-real-life-animal-crossing-career%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-05-01-real-life-animal-crossing-career%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E7%8F%BE%E5%AE%9F%E3%81%A7%E3%81%82%E3%81%A4%E3%81%BE%E3%82%8C%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E3%81%AE%E6%A3%AE%E3%80%80%E5%90%9B%E3%81%AF%E4%B8%80%E4%BD%93%E4%BD%95%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84%E3%81%AE%E7%B7%A8&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-05-01-real-life-animal-crossing-career%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p><img src="/images/wordpress-57349485f72f3ad7fea8.jpg"></p>
+<p>続きまして僕です。</p>
+<p>ここからめちゃくちゃ長くなりましたので分けました。右ねじです。</p>
+<p>きっと皆さんには「何がしたいのこいつ」という感情しか想起させないだろうけど、僕はむしろここからが楽しかったというパートです。</p>
+<p>お品書きです。</p>
+
+
+
+  <blockquote>
+    <p>・君は一体何になりたいの編</p>
+<p>1.ていうかこの高性能コンデジをWebカメラにできないの？</p>
+<p>2.Web飲みってずっと顔見せてないといけなくて辛くない？</p>
+<p>3.前に買ったボイスチェンジャーをもっと活かしたい</p>
+<p>まとめ：できるようになったこと</p>
+
+  </blockquote>
+
+<h3 id="君は一体何になりたいの編">君は一体何になりたいの編</h3>
+<p><strong>1.ていうかこの高性能コンデジをWebカメラにできないの？</strong></p>
+<p>僕はずっと気になっていた。何台もカメラ持ってるのになぜWebカメラを買ってるんだろう、と。</p>
+<p>最初に思ったのは、<a href="https://www.honestdesireinc.com/posts/7881174?categoryIds=1942977" target="_blank"><strong>これをやった</strong></a>時だ。持ってるカメラの映像をYoutube配信出来たら手軽に高画質化できるのに…と思った。</p>
+<p>だからその時に自分が持ってるカメラで、映像出力ができそうな機種がないかを調べました。</p>
+<p><a href="/images/wordpress-cda4e58446df53bb4303.jpg"><img src="/images/wordpress-cda4e58446df53bb4303.jpg"><strong>SONY サイバーショット DSC-RX10M2 価格比較</strong>■最安価格(税込)：99,800円 ■店頭参考価格帯：169,400円～169,400円 ■中古価格帯（税込）：58,800円～68,750円 ■価格.com売れ筋ランキング：85位 ■満足度レビュー：4.09(12人) ■クチコミ：463件 （※5月1日時点）kakaku.com</a></p>
+<p>あった。</p>
+<p>SONYのDSC-RX10M2という機種で、レンズ交換式ではないけど大型センサーを搭載した「高級コンパクト」シリーズの機種だったために、HDMI出力機能があった。</p>
+<p>発売からもうすぐ5年が経とうとしているけど、まだ販売している。</p>
+<p>カメラにHDMI出力機能があるのなら話は簡単で、世の中にはHDMIキャプチャーボードという商品群がある。PS4・XBOX・Nintendo Switchといったゲーム機のHDMI出力映像を録画するため、PCと接続することができる機械です。</p>
+<p>今や動画配信サービスはゲーム実況であふれてますよね。みんなこういうの使ってるのよ。</p>
+<p>そして、そういうHDMIキャプチャーボードにはUSB接続の機種もあるし、映像をそのままYoutubeに配信する機能もあります。</p>
+<p>だからHDMIキャプチャーボードを買えば、高性能カメラで撮影した映像でZoomミーティングができます。</p>
+<p><a href="https://www.amazon.co.jp/Elgato-Game-Capture-HD60-1GC109901004/dp/B01DRWCOGA" target="_blank"><img src="https://www.amazon.co.jp/Elgato-Game-Capture-HD60-1GC109901004/dp/B01DRWCOGA/1/batch/1/OP/A1VC38T7YXB528:355-7265474-5200935:61MBMWPPPEND60YW2Y4R$uedata=s:/Elgato-Game-Capture-HD60-1GC109901004/dp/B01DRWCOGA/uedata/unsticky/355-7265474-5200935/NoPageType/ntpoffrw%3Fstaticb&amp;id=61MBMWPPPEND60YW2Y4R&amp;pty=Error&amp;spty=PageNotFound&amp;pti=B086XBTQSG:1000"><strong>Amazon | Elgato Game Capture HD60 S [ソフトウェアエンコード式キャプチャボード(日本国内正規品)] 1GC109901004 | CORSAIR | パソコン・周辺</strong>Elgato Game Capture HD60 S [ソフトウェアエンコード式キャプチャボード(日本国内正規品)] 1GC109901004がパソコン・周辺機器ストアでいつでもお買い得。当日お急ぎ便対象商品は、当日お届け可能です。アマゾン配送商品は、通常配送無料（一部除く）。www.amazon.co.jp</a></p>
+<p>わかってるんだそれは。けど高いんだよ。</p>
+<p>ちょっと接続できるか試すのに2万円は高い。</p>
+<p>奇跡的にも冷静になった僕は、深夜のネットサーフィンをやめ、眠りにつくことができたのでした…。</p>
+<p>～数日後～</p>
+<p>ネットサーフィンをしていたら、愛読しているImpress編集部に、Zoomミーティングにミラーレス一眼の映像を出力している人がいた。</p>
+<p><a href="/images/wordpress-b24627fe4f5430e2168b.jpg"><img src="/images/wordpress-b24627fe4f5430e2168b.jpg"><strong>テレビ会議を「ミラーレス一眼」で品質アップ！Webカメラとして使ってみたらどうなのか？ キャプチャーデバイス活用指南</strong> テレワーク、在宅勤務への移行が進み、ミーティングのときはオンライン会議が中心になってきている。そのおかげでPC用のWebカメラのニーズが一気に高まり、ECサイトや店頭ではWebカメラの売り切れが相次いでいるようだ。internet.watch.impress.co.jp</a></p>
+<p>これを読んで、「やっぱやってみたい！」という気持ちが再燃してしまい、買ってしまった。</p>
+<p><img src="https://www.instagram.com/p/B_pCqjqJGTC/media?size=l"></p>
+<p>奇しくも記事の方と同じSONYで、HDMIスルー機能付きだったので狙い通り。会社のWebミーティングでも、色合いと解像度にこだわった映像をお届けしている。</p>
+<p>買ってみたはいいが、このHDMIキャプチャーボードというのは、PCへの負荷が結構かかる。</p>
+<p>AMD Ryzenシリーズか、Intel Core-i5シリーズ以上が推奨環境なうえ、GPU搭載しといたほうがいいかもね的なレベルだ。</p>
+<p>AMD A9のInspiron 11 3180では到底稼働させられない。</p>
+<p>実家から持ってきたASUSのX550LAはCore-i5-4200Uだけど、5400回転の中古HDDだし、メモリ4GBと貧弱スペックだ。</p>
+<p>こうなったら仕方ない。買い増ししましょう。</p>
+<p><a href="https://www.amazon.co.jp/ADATA-Technology-Ultimate-SU650-ASU650SS-240GT-R/dp/B07HCN5MRN" target="_blank"><img src="https://www.amazon.co.jp/ADATA-Technology-Ultimate-SU650-ASU650SS-240GT-R/dp/B07HCN5MRN/1/batch/1/OP/A1VC38T7YXB528:355-9894053-7857708:C8NWXRNX9FQV8WT6BP7J$uedata=s:/ADATA-Technology-Ultimate-SU650-ASU650SS-240GT-R/dp/B07HCN5MRN/uedata/unsticky/355-9894053-7857708/NoPageType/ntpoffrw%3Fstaticb&amp;id=C8NWXRNX9FQV8WT6BP7J&amp;pty=Error&amp;spty=PageNotFound&amp;pti=B086GKSCTD:1000"><strong>Amazon | ADATA Technology Ultimate SU650 SSD 240GB ASU650SS-240GT-R | エイデータ(Adata) | 内蔵SSD 通販</strong>ADATA Technology Ultimate SU650 SSD 240GB ASU650SS-240GT-Rが内蔵SSDストアでいつでもお買い得。当日お急ぎ便対象商品は、当日お届け可能です。アマゾン配送商品は、通常配送無料（一部除く）。www.amazon.co.jp</a></p>
+<p><a href="https://www.amazon.co.jp/PC3L-12800-DDR3L-1600-1-35V%E5%AF%BE%E5%BF%9C-SO-DIMM-D3N1600PS-L4G/dp/B00JPXFRVK" target="_blank"><img src="https://www.amazon.co.jp/PC3L-12800-DDR3L-1600-1-35V%E5%AF%BE%E5%BF%9C-SO-DIMM-D3N1600PS-L4G/dp/B00JPXFRVK/1/batch/1/OP/A1VC38T7YXB528:356-1026669-8768735:1CKQ89GMXPYESC6HYCY7$uedata=s:/PC3L-12800-DDR3L-1600-1-35V%25E5%25AF%25BE%25E5%25BF%259C-SO-DIMM-D3N1600PS-L4G/dp/B00JPXFRVK/uedata/unsticky/356-1026669-8768735/NoPageType/ntpoffrw%3Fstaticb&amp;id=1CKQ89GMXPYESC6HYCY7&amp;pty=Error&amp;spty=PageNotFound&amp;pti=:1000"><strong>Amazon | CFD販売 ノートPC用 メモリ PC3-12800(DDR3-1600) 4GB×1枚 1.35V対応 SO-DIMM (無期限保証)(Panram) D3N1600PS-L4G</strong>CFD販売 ノートPC用 メモリ PC3-12800(DDR3-1600) 4GB×1枚 1.35V対応 SO-DIMM (無期限保証)(Panram) D3N1600PS-L4Gがパソコン・周辺機器ストアでいつでもお買い得。当日お急ぎ便対象商品は、当日お届け可能です。アマゾン配送商品は、通常配送無料（一部除く）。www.amazon.co.jp</a></p>
+<p><img src="https://www.instagram.com/p/B_pD0JCJjPi/media?size=l"></p>
+<p>X550LAは裏面のネジを2本外すだけで、メモリとHDDにアクセスできてめちゃくちゃ換装しやすかった。</p>
+<p>本来4GB1枚でいいのに、よく考えず8GB1枚を注文してしまい、Amazonさんに「間違えて注文してしまったので返品します」と言った。ごめんなさい。</p>
+<p>もともとはメモリだけ換えようと思っていたのだけど、この返品があったので「今すぐほしいから秋葉原行こう」となったため、ついでにSSDを買ってきた。</p>
+<p>メモリが1890円、SSDが3980円で、Amazonで買うより安く手に入ったのでリスクを冒した甲斐があったと思う。</p>
+<p>HDD（500GB）をSSD（240GB）にクローンできるのか？と思いはしたけど、「まぁいけるだろう」と思った。</p>
+<p>結果、4時間ほど格闘してみたが、結局ダメだった。</p>
+<p>僕は自作をやるのでWindows7のOSディスクを持っていたけど、このHDDにはWindows10が入っていた。</p>
+<p>買ったときWindows8が入っていて、Windows8.1への無料アップグレードを経て、Windows10無料アップグレードをした機種だ。</p>
+<p>仮にSSDにWindows7を入れたとして、Windows10までアップグレードできるのかな…と心配になったけど、簡単にできた。</p>
+<p>ドライバなどが何も入ってない状態だったので、別のPCからWindows7用のドライバをUSBに入れ、そこから復活させてから、Windows10にできた。</p>
+<p>HDDからSSDに換えると毎回感動するんだけど、今まで寝ぼけてたのか？ってくらい動作が早くなる。</p>
+<p>最高だ。</p>
+<p>こうして2013年発売のPCにメモリ・SSDを搭載して、かなり余裕ができた。</p>
+<p>高性能カメラを接続しても全然快適だ。</p>
+<p>ほらもう、いきなり文章量が増えてるよ。</p>
+<p><strong>2.Web飲みってずっと顔見せてないといけなくて辛くない？</strong></p>
+<p>今、リモート飲み会というのが流行っているらしい。ZoomやLINEでビデオ通話しながら、リモートで友人と酒を飲むという<strong>ディストピア飲みニケーション</strong>だ。</p>
+<p>この時、人数が多ければ多いほど、しゃべってる人と聞いてる大勢という構図になる。本来のオフライン飲み会であれば、僕はこういう時スイッチをオフにして酒を飲んだり料理を食べたりしている。「僕一人くらい話聞いてなくてもいいだろう」というふざけた考えがそこにはある。</p>
+<p>しかしリモート飲み会では、参加者全員が参加者全員の表情を見ている。「この話題は参加しなくてもいいかな」と思っても、席を外したりそっぽを向いていると気づかれてしまいます。</p>
+<p><a href="/images/wordpress-93d4e1776ec7459eb734.jpg"><img src="/images/wordpress-93d4e1776ec7459eb734.jpg"><strong>FaceRig on Steam</strong>FaceRig is a program that aims to enable anyone with a webcam to digitally embody awesome characters. The output can be recorded as a movie or streamed to Skype, Twitch, Hangouts or any service that traditionally uses a webcam in real time.store.steampowered.com</a></p>
+<p>SteamでFaceRigというアプリを買いました。Webカメラの映像に合わせて、バーチャルキャラクターが瞬きしたり、顔の動きを合わせてくれるうえ、ZoomやLINEにそれを映すことができます。</p>
+<p>VTuberという近年話題を呼んでいる人々もよく使っている、Live2dというプラグインも一緒に購入することで、VTuberのような外見でリモート飲み会に参加できるようになります。</p>
+<p><a href="https://www.youtube.com/watch?v=eUQMeuSGwyg" target="_blank">https://www.youtube.com/watch?v=eUQMeuSGwyg</a></p>
+<p>試しにシズクというキャラクターで動かしてみました。すごい、瞬きとかもちゃんと連動するー！</p>
+<p>反応速度も全然ラグないです。めちゃ実用的だな…。さすがLive2d。</p>
+<p>ただしかし！僕は目が小さいので、キャラクターが常に眠そうになってしまいます。</p>
+<p>また左右の目の大きさが違うのでアンバランスになってしまう部分も…。</p>
+<p><img src="https://www.instagram.com/p/B_pQPGHJSQT/media?size=l"></p>
+<p>それが気になるようだったら、「自動まばたきを有効にしてください」をONにしてしまえば、完全に勝手にまばたきしてくれるようになりました。</p>
+<p>このFaceRig、自分で作ったLive2Dアバターを追加して使うこともできるみたいです。</p>
+<p><img src="https://www.instagram.com/p/B_pD05ppjM7/media?size=l"></p>
+<p>こういう自分を模したアバターを作ってみました。</p>
+<p>いろいろ調べてみましたが、それぞれパーツ事分割してPSDファイルを作成するのが大事みたいです。</p>
+<p><a href="https://www.youtube.com/watch?v=PCPOZWT4rJ8" target="_blank">https://www.youtube.com/watch?v=PCPOZWT4rJ8</a></p>
+<p>いい感じに動くようになりました。</p>
+<p>口だけ連動させれば、しゃべってるようにはなりますね。</p>
+<p>これで今後のリモート飲み会、最初からこのアバターで参加していれば</p>
+<p>表情を悟られずにすみます。</p>
+<p>仕事で使うのは推奨しません。</p>
+<p><strong>3.前に買ったボイスチェンジャーをもっと活かしたい</strong></p>
+<p><a href="https://www.honestdesireinc.com/posts/7881174?categoryIds=1942977" target="_blank"><strong>これ</strong></a>の時に買ったVT-4、持て余してます。</p>
+<p><img src="https://www.instagram.com/p/B9ebH8wpT8-/media?size=l"></p>
+<p>これです。PCにUSBで接続して、マイク入力のインターフェースとして使えるのですが、</p>
+<p>持ってるイヤホン/ヘッドセットがすべて4ピンで、マイク入力とイヤホン出力が一つの端子で動いちゃうんですね。そうするとVT-4と組み合わせて使うのがかなり難しいです。話す用のヘッドセットと聴く用のイヤホンを同時に使わないといけないんで。</p>
+<p>なのでマイクを買いました。</p>
+<p><a href="https://www.audio-technica.co.jp/product/AT-X11" target="_blank"><img src="https://www.audio-technica.co.jp/product/AT-X11/pc/images/headphone-mini.png?xz=19110707-P"><strong>AT-X11｜マイクロホン｜株式会社オーディオテクニカ株式会社オーディオテクニカアカウント検索カート</strong>株式会社オーディオテクニカの公式サイトです。製品についての情報や会社情報、採用情報などオーディオテクニカに関する情報を公開しています。www.audio-technica.co.jp</a></p>
+<p>これ、安さにつられて買ったのですが…オーディオアンプを通さないと音量が小さいみたいで、なんでだろうと調べてみたところ、ダイナミックマイクという種類の商品は、マイクアンプを使わないと音量が小さくてダメみたいですね…。</p>
+<p>トホホです。</p>
+<p>じゃあマイクアンプを買うか？と物色してみると４千円以上が相場みたいです。</p>
+<p>いや～リカバリーに４千円、しかもアンプ買うと機材が増える…。</p>
+<p>買いたくないな。</p>
+<p>私、そこでいろいろ試しました。</p>
+<p>DSC-RX10M2にはマイク入力端子もあるので、そこに挿してHDMIキャプチャから音声をとれないかとか、</p>
+<p>HDMIキャプチャにマイク入力端子があるのでそこに挿してもダメかとか。</p>
+<p>どうしても無理、買うしかないか…</p>
+<p>そんなときでした。ふとひらめいたのです。</p>
+<p><strong>カメラに装着する、ガンマイクを持っていただろう、あれをマイクとして使えばいいんじゃないか？</strong></p>
+<p><a href="/images/wordpress-0387054b031d3daf7668.jpg"><img src="/images/wordpress-0387054b031d3daf7668.jpg"><strong>ECM-GZ1M | デジタルビデオカメラ Handycam ハンディカム | ソニー</strong>ソニー デジタルビデオカメラ Handycam ハンディカム 公式ウェブサイト。デジタルビデオカメラ Handycam ハンディカムECM-GZ1Mの商品ページです。www.sony.jp</a></p>
+<p>これですね！確かに！マイク持ってたじゃん！</p>
+<p>家の中には無いのですが、手伝ってる恵比寿の北欧エストニア雑貨店（現在休業中）、<a href="https://attachement.amebaownd.com/" target="_blank"><strong>Attachement</strong></a>にあるはずです。物置扱いしててごめそ。</p>
+<p>さっそく電車に乗り、取ってきました。</p>
+<p>帰ってくる道中、あれ？と胸が騒ぎました。</p>
+<p><strong>カメラのビデオ機能で、音声とれてるんじゃないの？</strong></p>
+<p>たたみかけの胸騒ぎ</p>
+<p>カメラにヘッドホン端子ついてたよね？</p>
+<p>じゃあ<strong>ヘッドホン端子とVT-4のマイク入力つなげばいいんじゃないの？</strong></p>
+<p><img src="https://www.instagram.com/p/B_ppJkppeio/media?size=l"></p>
+<p>なるほど確かにその通りだ</p>
+<p><img src="https://www.instagram.com/p/B_ppHpKJ8_h/media?size=l"></p>
+<p>最終的に、VT-4を使いたいというだけなら、RX10M2の電源を入れてVT-4につなぎ、（映像は不要）PC側でマイク入力をVT-4を選ぶだけで良くなった。</p>
+<p>音声：DSC-RX10M2→VT-4（ボイスチェンジャー）→PC</p>
+<p>映像：内蔵Webカメラ→FaceRig→OBS→配信画面</p>
+<p><a href="https://www.youtube.com/watch?v=Zh4JHR97FYk" target="_blank">https://www.youtube.com/watch?v=Zh4JHR97FYk</a></p>
+<p>YouTubeライブ配信できるぞー！</p>
+<p>背景にゲーム画面を出したりもできるぞー！</p>
+<p>DSC-RX10M2の映像を使っての高画質ライブ配信もできるので、</p>
+<p>2次元と3次元の高画質ライブ配信ができるようになりました。</p>
+<p>さらに音声もボイスチェンジャーで加工できますので、</p>
+<p>顔出したくない、声もばれたくない そんな状態でもライブ配信ができます。</p>
+<h3 id="まとめできるようになったこと">まとめ：できるようになったこと</h3>
+<p>今回、いろんなことができるようになりました。</p>
+<p>・高性能カメラを使ってのWebミーティング参加</p>
+<p>・高性能カメラを使ってのライブ配信</p>
+<p>・アバターでのWebミーティング参加</p>
+<p>・Live2Dアバターの作成</p>
+<p>・Live2Dアバターでのライブ配信</p>
+<p>・ボイスチェンジャーを使ったライブ配信</p>
+<p>・ボイスチェンジャーを使ったWebミーティング参加（やらないけどね）</p>
+<p>僕は一体何になりたいんでしょうか？</p>
+<p>できるかな？に挑戦できる人でさえいられれば、何でもいいです。</p>
+<p>HDMIキャプチャーボード 19,769円</p>
+<p>240GB SSD 3,980円</p>
+<p>4GBメモリ 1,890円</p>
+<p>FaceRig 1,480円</p>
+<p>Live2D Module 398円</p>
+<p>マイク 2,860円</p>
+<p>マイクスタンド 1,040円</p>
+<p>USB3.0ハブ 1,499円</p>
+<p>VT-4 26,400円</p>
+<p>合計 59,316円</p>
+<p>前回 ：37,285円</p>
+<p>まとめ：96,601円</p>
+<p>3月に買ったものだけどVT-4まで含めて10万円でおさまってた！</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

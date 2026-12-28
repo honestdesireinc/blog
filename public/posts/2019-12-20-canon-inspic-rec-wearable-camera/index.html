@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canonの身につける新スタイル &#34;アソビカメラ&#34; iNSPiC REC | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2019-12-20-canon-inspic-rec-wearable-camera/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="
+" />
+
+
+<meta name="keywords" content="Inspic Rec,カメラ,キヤノン,レポ,写真,Design,Photo">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2019-12-20-canon-inspic-rec-wearable-camera/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="Canonの身につける新スタイル &#34;アソビカメラ&#34; iNSPiC REC">
+  <meta property="og:description" content="">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2019-12-20T01:27:10+09:00">
+    <meta property="article:modified_time" content="2019-12-20T01:27:10+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-a339696e80f966ede9f7.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-a0c633e850f3c94bcc5f.png">
+    <meta property="og:image" content="https://www.instagram.com/p/B6QiDRTgZMP/media?size=l">
+    <meta property="og:image" content="https://www.instagram.com/p/B6QiJvqg64e/media?size=l">
+    <meta property="og:image" content="https://www.instagram.com/p/B6Qi1I9Ax5S/media?size=l">
+    <meta property="og:image" content="https://www.instagram.com/p/B6QiYjkASab/media?size=l">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-a339696e80f966ede9f7.jpg">
+  <meta name="twitter:title" content="Canonの身につける新スタイル &#34;アソビカメラ&#34; iNSPiC REC">
+  <meta name="twitter:description" content="">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="Canonの身につける新スタイル &#34;アソビカメラ&#34; iNSPiC REC">
+  <meta itemprop="description" content="">
+  <meta itemprop="datePublished" content="2019-12-20T01:27:10+09:00">
+  <meta itemprop="dateModified" content="2019-12-20T01:27:10+09:00">
+  <meta itemprop="wordCount" content="149">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-a339696e80f966ede9f7.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-a0c633e850f3c94bcc5f.png">
+  <meta itemprop="image" content="https://www.instagram.com/p/B6QiDRTgZMP/media?size=l">
+  <meta itemprop="image" content="https://www.instagram.com/p/B6QiJvqg64e/media?size=l">
+  <meta itemprop="image" content="https://www.instagram.com/p/B6Qi1I9Ax5S/media?size=l">
+  <meta itemprop="image" content="https://www.instagram.com/p/B6QiYjkASab/media?size=l">
+  <meta itemprop="keywords" content="Inspic Rec,カメラ,キヤノン,レポ,写真,Design,Photo">
+
+      <header>
+        <h1 itemprop="headline">Canonの身につける新スタイル &#34;アソビカメラ&#34; iNSPiC REC</h1>
+        <div class="text-sm">
+          
+            Friday, December 20, 2019
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Friday, December 20, 2019
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=Canon%E3%81%AE%E8%BA%AB%E3%81%AB%E3%81%A4%E3%81%91%E3%82%8B%E6%96%B0%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB&#43;%22%E3%82%A2%E3%82%BD%E3%83%93%E3%82%AB%E3%83%A1%E3%83%A9%22&#43;iNSPiC&#43;REC&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-12-20-canon-inspic-rec-wearable-camera%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-12-20-canon-inspic-rec-wearable-camera%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=Canon%E3%81%AE%E8%BA%AB%E3%81%AB%E3%81%A4%E3%81%91%E3%82%8B%E6%96%B0%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB&#43;%22%E3%82%A2%E3%82%BD%E3%83%93%E3%82%AB%E3%83%A1%E3%83%A9%22&#43;iNSPiC&#43;REC&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-12-20-canon-inspic-rec-wearable-camera%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p><img src="/images/wordpress-a339696e80f966ede9f7.jpg"></p>
+<p>どうも、右ねじです。</p>
+<p>以前体験会をレポートした、Canonの「iNSPiC REC」がついに昨日到着しました。</p>
+<p><a href="/images/wordpress-a0c633e850f3c94bcc5f.png"><img src="/images/wordpress-a0c633e850f3c94bcc5f.png"><strong>モニタなし、カラビナありの新スタイルカメラ Canon iNSPiC REC タッチ&amp;トライレポート</strong>右ねじです。今日、キヤノンの新スタイルカメラが発表されました。www.honestdesireinc.com</a></p>
+<p><a href="https://www.youtube.com/watch?v=Yp2digO33WY" target="_blank">https://www.youtube.com/watch?v=Yp2digO33WY</a></p>
+<p>朝と夜と、室内と撮影してみて、個人的にはかなり&quot;アリ&quot;という評価なのですが、</p>
+<p>早くも明日から一般発売ということなので、良いな〜と思ったところをまとめてみたいと思います。</p>
+<h3 id="持ち運ぶに全振りのカラビナスタイル">「持ち運ぶ」に全振りのカラビナスタイル</h3>
+<p>カメラカメラしてなくて、外見がシルバーのメカっぽいこともないし、ゴツゴツしてもない。</p>
+<p>老若男女特に子供、山手線の駅で言うと恵比寿から巣鴨あたりまでフィットしそうな、配色・見た目がかわいい。</p>
+<p>見た目が可愛いことによって、レンズが目にも見えてくる、良い相乗効果が生まれてる。</p>
+<p>そしてカラビナ、さらにストラップホール。カラビナでどこかに引っ掛けて、首からストラップで下げて、どちらでも好きな形で、</p>
+<p>兎にも角にもカバンの外に出しておける形。</p>
+<p>＆可愛い見た目。</p>
+<p>カバンの外に出してるから、ふと写真を取りたいと思ったとき、</p>
+<p><strong>カバンの中からスマホを取り出して撮影するよりも早く、</strong></p>
+<p><strong>手探りで構えられるから被写体から目を離さずに、</strong></p>
+<p>シャッターを切って、「写真を撮る」をこれまでよりも断然手軽に楽しめるようになる。</p>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">3分操作しないと自動でスリープになるので、<br>①ずっとカメラモードにしておく<br>②取りたいときにシャッターボタンで起動<br>③起動したらそのままシャッターボタンで撮影<br><br>が操作簡単でいいかも<a href="https://x.com/hashtag/iNSPiCREC?src=hash&amp;ref_src=twsrc%5Etfw">#iNSPiCREC</a></p>&mdash; 右ねじ (@Rightscrew) <a href="https://x.com/Rightscrew/status/1207462043403423744?ref_src=twsrc%5Etfw">December 19, 2019</a></blockquote>
+
+<script defer src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+<p><img src="https://www.instagram.com/p/B6QiDRTgZMP/media?size=l"></p>
+<h3 id="身構えずこだわらず気軽にカメラを楽しめる">身構えず、こだわらず、気軽にカメラを楽しめる</h3>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">Canonさん「完璧な構図で撮るだけが写真じゃないんだよ」<a href="https://x.com/hashtag/iNSPiCREC?src=hash&amp;ref_src=twsrc%5Etfw">#iNSPiCREC</a> <a href="https://t.co/CShrPOaiKT">pic.twitter.com/CShrPOaiKT</a></p>&mdash; 右ねじ (@Rightscrew) <a href="https://x.com/Rightscrew/status/1207461370188316672?ref_src=twsrc%5Etfw">December 19, 2019</a></blockquote>
+
+
+<p>公式のスペックを見てもらえばわかるとおり、カメラとしての性能は別に高くありません。</p>
+
+
+
+  <blockquote>
+    <p>有効画素数：約1300万画素 センサーサイズ：1／3型 CMOSセンサー ズーム：固定 焦点距離：25.4mm（35mmフィルム換算値） ※ 動画撮影時は撮影画角が狭くなります。 撮影可能距離：50cm～ ※ ピントが合う範囲は50cmから無限遠となります。 ISO感度：オート（ISO100-3200） ホワイトバランス：オート 露出補正：オート 手ブレ補正機能：動画時のみ有効（電子IS） 記録媒体：microSD／microSDHC／microSDXC メモリーカード（スピードクラス CLASS 10 以上推奨、最大容量256GB） 静止画記録形式：JPEG（Exif2.31 準拠）アスペクト比：4:3、1:1 ※ 初期設定は4:3となっています。 動画記録形式：MP4 動画記録画質:HD（1280×720）30p、フルHD（1920×1080）30p／60p ※ 動画の記録画質はHD（1280×720）30pが初期設定となっています。フルHDで撮影するには専用アプリ「Canon Mini Cam」から設定を変更する必要があります。</p>
+
+  </blockquote>
+
+<p>撮ってみるとちょっとボヤッとしてます。感覚ですが、2012年ぐらいのスマホのカメラぐらいだと思う。</p>
+<p>でも明るいシーンだと結構パキっとするというか、合うときは合う。</p>
+<p>明るさや色合いがオートというところも含めて、「<strong>デジタルのインスタントカメラ</strong>」な感じがします。</p>
+<p>そしてカラビナをファインダーとして狙いを定めるの、結構慣れが必要です笑</p>
+<p>結構頑張ってみたけど、僕斜視でしかも左眼が近眼で…より難しい！</p>
+<p>むしろカラビナを覗くより、被写体を両目で見て、その下にカメラを中心に構えて撮ったほうがうまく撮れるかもしれない。</p>
+<p>そんなに良いわけじゃない画質と、思った通りに撮れるかわからないファインダー。</p>
+<p>ひたすら撮ってみて思ったのですが、</p>
+<p>「僕は作品を撮ってるわけじゃないんだから、<strong>別にそんなにこだわらなくてもいいんじゃないか？</strong>」</p>
+<p>「<strong>狙いとちょっと画角がずれても良いんじゃないか？</strong>」</p>
+<p>「<strong>広角だから結局、撮りたかったものは全部写ってるし。</strong>」</p>
+<p>そもそも「写真を撮ろう」と意気込んで持ち出すカメラじゃないんだしさ。気軽に構えてテキトーに撮ればいいんだよ。</p>
+<p>そう切り替えてみると楽しいよ。</p>
+<p><img src="https://www.instagram.com/p/B6QiJvqg64e/media?size=l"></p>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">フィルムを現像したような雰囲気の写真が撮れていて大変にエモいです。ご報告まで。<a href="https://x.com/hashtag/iNSPiCREC?src=hash&amp;ref_src=twsrc%5Etfw">#iNSPiCREC</a> <a href="https://t.co/Z5Xs9jB9q6">pic.twitter.com/Z5Xs9jB9q6</a></p>&mdash; 右ねじ (@Rightscrew) <a href="https://x.com/Rightscrew/status/1207281455497277445?ref_src=twsrc%5Etfw">December 18, 2019</a></blockquote>
+
+
+<h3 id="現代人をストレスから開放できる">現代人をストレスから開放できる</h3>
+<p>いま、写真を撮った人ってそのまま次の行動にうつれますか？</p>
+<p>Case 1:うまく撮れてるかな？<br>
+→ちょっと見てみて、撮りなおす？どうする？</p>
+<p>Case 2:インスタに上げよ〜<br>
+→加工しなきゃ<br>
+→コメントとハッシュタグどうしよう<br>
+→お店の位置情報どれだろう</p>
+<p>Case 3:写真を上げたあと<br>
+→リプきた、返信しなきゃ<br>
+→新着いいねきた、確認しなきゃ</p>
+<p>これ全部ちゃんとやってる現代人、凄いマメだよ。みんな超頑張ってる。</p>
+<p>でも、その分時間かかるし、</p>
+<p>たとえば観光に来ていたとしたら、何か見つけたら何枚か写真撮ってパターン確保して、観光に意識を戻して、通知が来てまたスマホに意識向いて……疲れない？大丈夫？</p>
+<p>正直に言うね。僕はこういうスタイルの撮影はもう疲れるようになっちゃった。</p>
+<p>だからiNSPiC RECで、今月末の旅行は「撮るだけ撮っておいて、後でゆっくり見る」ことにする。旅行中は旅を思いっきり楽しむ。帰ってきたら写真を楽しむ。そこで良いものがあったら初めて、編集とかSNSシェアを考えれば良いんじゃないかと思って。</p>
+<p>スマホで写真を撮ればすぐに見てすぐSNSに上げられるけど、今すぐ上げる必要があるか？って考えたら、別にそうじゃないことの方が多いよね。だったら、それで消耗するのはやめようと思う。</p>
+<p>このカメラは機動力はバッチリだけど、その辺がスマホとの大きな違いになってる。モニターもないことによって、普通のカメラよりもその特異性が際立ってる。</p>
+<p>なんの気なしに毎日持ち歩くカメラとして選んで、</p>
+<p>気構えずに適当に撮影して、</p>
+<p>面白い写真あるかな〜って一日の終わりに振り返るくらいの生活が、精神的にすごくラクになれるんじゃないかと期待してる。</p>
+<p><img src="https://www.instagram.com/p/B6Qi1I9Ax5S/media?size=l"></p>
+<p><img src="https://www.instagram.com/p/B6QiYjkASab/media?size=l"></p>
+<p><img src="https://www.instagram.com/p/B6QiGoog2v7/media?size=l"></p>
+<p>頼まれてもいないのに長文で語ってしまいましたが、僕はこの方向にカメラが進むのは大賛成です。</p>
+<p>シェアをカメラではなくスマホから奪えると思うし、生命体として捉えても面白い進化になってる。</p>
+<p>折角出資して先行体験会にも参加したカメラなので、愛着も人一倍ある。</p>
+<p>触ってみて、思ったより楽しい日々を送れそうだという確信も得てる。</p>
+<p>買おうかどうしよっかな〜と迷ってる人、ぜひトライしてみましょう！きっと楽しいよ！</p>
+<p>子供に適当に遊ばせるカメラとしては間違いなく世界最高よ！</p>
+<p>買ってみて要らん買い物したと思ったらメルカリで売ればいいんだし、買おうよ笑</p>
+<p>よろしくご検討ください！</p>
+<iframe frameborder="0" marginheight="0" marginwidth="0" scrolling="no" src="//rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&amp;bc1=000000&amp;IS2=1&amp;bg1=FFFFFF&amp;fc1=000000&amp;lc1=0000FF&amp;t=rightscrew-22&amp;language=ja_JP&amp;o=9&amp;p=8&amp;l=as4&amp;m=amazon&amp;f=ifr&amp;ref=as_ss_li_til&amp;asins=B081H4C3Q3&amp;linkId=7fb15760b1b639469db2dcfb7c3e521b" style="width:120px;height:240px;"></iframe>
+<p><img src="https://www.instagram.com/p/B6N5wHRpfsU/media?size=l"></p>
+<p><img src="https://www.instagram.com/p/B6N5pP9pQBq/media?size=l"></p>
+<p><img src="https://www.instagram.com/p/B6N5oUZpiTT/media?size=l"></p>
+<p>・iNSPiCシリーズの別記事</p>
+<p><a href="/images/wordpress-a762e7fe2b87585b67ea.jpg"><img src="/images/wordpress-a762e7fe2b87585b67ea.jpg"><strong>撮ってプリントして貼って、写真を楽しもう。インスタントカメラプリンター Canon iNSPiC ZV-123</strong>右ねじです。先日、デルアンバサダー モニタープログラム最優秀賞の賞品として、Canonの「iNSPiC ZV-123」をいただきました。 www.honestdesireinc.com</a></p>
+<p>・もし役に立ったと思ったらいいね、RTをお願いします</p>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">Canonの身につける新スタイル &quot;アソビカメラ&quot; iNSPiC REC <a href="https://t.co/wozBkLYJQW">https://t.co/wozBkLYJQW</a> <a href="https://x.com/hashtag/amebaownd?src=hash&amp;ref_src=twsrc%5Etfw">#amebaownd</a> <a href="https://x.com/hashtag/iNSPiCREC?src=hash&amp;ref_src=twsrc%5Etfw">#iNSPiCREC</a><br>Makuakeのリターンが到着して、1日半使いまくってみた感想。</p>&mdash; 右ねじ (@Rightscrew) <a href="https://x.com/Rightscrew/status/1207699200328138752?ref_src=twsrc%5Etfw">December 19, 2019</a></blockquote>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

@@ -7,18 +7,32 @@ caution = "Previdno"
 
 home = "Domov"
 backToHome = "Nazaj domov"
+pageNotFound = "Strani ni mogoče najti"
+pageNotFoundDescription = "Naslov je morda napačen ali pa je bila stran premaknjena ali odstranjena."
 flip = "Obrni!"
 about = "O spletišču"
 search = "Iskanje"
 prevPage = "Prejšnja stran"
 nextPage = "Naslednja stran"
+moreNavigationOptions = "Več možnosti krmarjenja"
+breadcrumb = "Drobtinice"
 
 archives = "Arhiv"
 allCategories = "Vse kategorije"
 allTags = "Vse oznake"
+categories = "Kategorije"
+tags = "Oznake"
 
 updatedAt = "Posodobljeno"
 socialLinks = "Povezave do družbenih omrežij"
+email = "E-pošta"
+shareOn = "Deli na platformi {{ .Platform }}"
+resetDiagramZoom = "Ponastavi povečavo diagrama"
+resetZoom = "Ponastavi povečavo"
+footerPoweredBy = "Izdelano z orodjem {{ .Hugo }} in temo {{ .Dream }}."
+selectLightMode = "Uporabi svetli način"
+selectDarkMode = "Uporabi temni način"
+selectSystemMode = "Uporabi sistemske nastavitve"
 
 [minuteRead]
 one = " minuta branja"
@@ -27,19 +41,19 @@ few = " minute branja"
 other = " minut branja"
 
 [article]
-one = "1 članek"
+one = "{{ .Count }} članek"
 two = "{{ .Count }} članka"
 few = "{{ .Count }} članki"
 other = "{{ .Count }} člankov"
 
 [category]
-one = "1 kategorija"
+one = "{{ .Count }} kategorija"
 two = "{{ .Count }} kategoriji"
 few = "{{ .Count }} kategorije"
 other = "{{ .Count }} kategorij"
 
 [tag]
-one = "1 oznaka"
+one = "{{ .Count }} oznaka"
 two = "{{ .Count }} oznaki"
 few = "{{ .Count }} oznake"
 other = "{{ .Count }} oznak"

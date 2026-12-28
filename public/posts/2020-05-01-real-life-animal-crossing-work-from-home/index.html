@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>現実であつまれどうぶつの森　在宅ワーク改善と生活編 | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2020-05-01-real-life-animal-crossing-work-from-home/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="どうも僕です。
+" />
+
+
+<meta name="keywords" content="レポ,思考">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2020-05-01-real-life-animal-crossing-work-from-home/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="現実であつまれどうぶつの森　在宅ワーク改善と生活編">
+  <meta property="og:description" content="どうも僕です。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-05-01T16:32:16+09:00">
+    <meta property="article:modified_time" content="2020-05-01T16:32:16+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-af589b26309365af474a.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-78d89315d695ff06571f.jpg">
+    <meta property="og:image" content="https://www.instagram.com/p/B_orXv-JoB-/media?size=l">
+    <meta property="og:image" content="https://www.instagram.com/p/B_otcQYJyRF/media?size=l">
+    <meta property="og:image" content="https://www.instagram.com/p/B_otu5gJ-YE/media?size=l">
+    <meta property="og:image" content="https://www.nitori-net.jp/ec/_ui/responsive/common/images/ogimage-1200x630.png">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-af589b26309365af474a.jpg">
+  <meta name="twitter:title" content="現実であつまれどうぶつの森　在宅ワーク改善と生活編">
+  <meta name="twitter:description" content="どうも僕です。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="現実であつまれどうぶつの森　在宅ワーク改善と生活編">
+  <meta itemprop="description" content="どうも僕です。">
+  <meta itemprop="datePublished" content="2020-05-01T16:32:16+09:00">
+  <meta itemprop="dateModified" content="2020-05-01T16:32:16+09:00">
+  <meta itemprop="wordCount" content="100">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-af589b26309365af474a.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-78d89315d695ff06571f.jpg">
+  <meta itemprop="image" content="https://www.instagram.com/p/B_orXv-JoB-/media?size=l">
+  <meta itemprop="image" content="https://www.instagram.com/p/B_otcQYJyRF/media?size=l">
+  <meta itemprop="image" content="https://www.instagram.com/p/B_otu5gJ-YE/media?size=l">
+  <meta itemprop="image" content="https://www.nitori-net.jp/ec/_ui/responsive/common/images/ogimage-1200x630.png">
+  <meta itemprop="keywords" content="レポ,思考">
+
+      <header>
+        <h1 itemprop="headline">現実であつまれどうぶつの森　在宅ワーク改善と生活編</h1>
+        <div class="text-sm">
+          
+            Friday, May 1, 2020
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Friday, May 1, 2020
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E7%8F%BE%E5%AE%9F%E3%81%A7%E3%81%82%E3%81%A4%E3%81%BE%E3%82%8C%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E3%81%AE%E6%A3%AE%E3%80%80%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%E6%94%B9%E5%96%84%E3%81%A8%E7%94%9F%E6%B4%BB%E7%B7%A8&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-05-01-real-life-animal-crossing-work-from-home%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-05-01-real-life-animal-crossing-work-from-home%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E7%8F%BE%E5%AE%9F%E3%81%A7%E3%81%82%E3%81%A4%E3%81%BE%E3%82%8C%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E3%81%AE%E6%A3%AE%E3%80%80%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%E6%94%B9%E5%96%84%E3%81%A8%E7%94%9F%E6%B4%BB%E7%B7%A8&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-05-01-real-life-animal-crossing-work-from-home%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>どうも僕です。</p>
+<p>みなさん、自粛生活楽しんでますか？右ねじです。</p>
+<p>誰かが言ってました、「家にいるだけで人類に貢献できてる」。そう考えるとなんか少し楽しくなってきますよね。勇者は魔王を倒すために旅をするものだとばかり思っていたけど、ゲームが違うとこう言う攻略法もあるんですね。</p>
+<p>そんな在宅勇者の僕の手元に、ゴールデンウィークという<strong>気が遠くなるほどの自由時間</strong>と、<strong>4月の給料</strong>がやってきました。そして本日申請が始まった<strong>特別定額給付金</strong>、さっそく申請しました。</p>
+<p>今回はこれを使って、家にまつわる「やってみたかったこと」を実現してみました。どうぶつの森みたいだね。</p>
+<p>そうです。これは<strong>リアルで家を改造する日記</strong>です。</p>
+<p>僕のための日記とはいえ長くなりすぎたので、2回に分けようと思います。</p>
+<p>今回のお品書きです。</p>
+
+
+
+  <blockquote>
+    <p>・在宅ワーク改善と生活編</p>
+<p>1.前回までのあらすじ</p>
+<p>2.「君の部屋は生活感がありすぎる」と言われる</p>
+<p>3.腰を労わる</p>
+<p>4.万能なソファが欲しい</p>
+
+  </blockquote>
+
+<h3 id="在宅ワーク改善と生活編"><strong>在宅ワーク改善と生活編</strong></h3>
+<p><strong>1.前回までのあらすじ</strong></p>
+<p>この前、僕の会社から在宅勤務の指示が出たので、仕事環境を整えました。</p>
+<p><a href="/images/wordpress-af589b26309365af474a.jpg"><img src="/images/wordpress-af589b26309365af474a.jpg"><strong>「家で働く」ための準備をして、リモートワークができる社会人になる</strong>もはや言うまでもない理由のために、弊社はリモートワークに切り替わりました。 そこで遭遇したいくつかのカルチャーショックから、良さみをより濃くするためにどうすれば良かったか、どうしたかをまとめてみようとwww.honestdesireinc.com</a></p>
+<p>この時、PC用モニターとWebカメラを買いました。机と椅子はもともと持っていたので、これだけあれば仕事ができるようになりました。なりましたが…完璧とは思えませんでした。</p>
+<p>・Webカメラに納得がいかない</p>
+<p>・仕事用の椅子じゃないから腰が痛い</p>
+<p>Webカメラは6千円くらいで買ってきたのですが、ちょっと微妙。</p>
+<p>というのも、画質は800万画素と悪くないのですが、ピントが合う位置が固定なので、</p>
+<p>ドンピシャの位置から少しでも離れるとピントが合わずぼやけてしまう。うーんこれは失敗ショッピング。</p>
+<p>椅子はあるにはあるけど古いし、何も考えず無印で購入したものだったので、長時間座ると尻が潰れ腰が圧迫されるチョベリバな使い心地でした。</p>
+<p>高さ調節もできないこと、どうして今まで気づかなかったんだろう。会社が用意してくれてるオフィスチェアって、考えられて作られてるんだなぁと思い知りました。</p>
+<p><strong>2. 「君の部屋は生活感がありすぎる」と言われる</strong></p>
+<p>仕事でWeb会議をしていたら、僕の部屋が話のネタになることが何度かありました。Webカメラのおかげでかなり広角に撮れていたため、脱いだ寝巻きが適当に広げられたベッドや、部屋干ししている洗濯物がバッチリ写り込んでいたためです。</p>
+<p>そしてついに、社外の人とWeb会議をする日が近づいたある日、「ちょっと綺麗にしておいてね」と言われてしまったのです。</p>
+<p><img src="/images/wordpress-78d89315d695ff06571f.jpg"></p>
+<p>ただそう言われても、一人暮らしの、「暮らす」ことに最適化した部屋では、生活感のない画角を作り出すのは非常に難しいことでした。</p>
+<p>壁面は一応白っぽいのですが、壁を背景にするためには部屋の中央に机を置かねばならず、そんなことをしたらテレビ見づらくなるし邪魔すぎます。</p>
+<p>こんな感じの絵をAdobeSketchで描いてみて、家具パーツをあーでもないこーでもないと、模様替えのアイデアをゼロベースで検討しました。</p>
+<p>その結果</p>
+<p><img src="https://www.instagram.com/p/B_orXv-JoB-/media?size=l"></p>
+<p>机の向きを90°回転させるだけで、テレビ台の上のものも、PCも位置が低いので、ちょうど画角的に映らず<strong>白い背景</strong>が手に入りました。</p>
+<p>そして、エレコムの「WebCamアシスタント」というソフトを使い、色合いを調整することができると判明したので、盛れるように明るさを上げました。</p>
+<p>こうして<strong>真っ白い背景</strong>が手に入りました。</p>
+<p>これでWeb会議の際、恥ずかしい思いをしなくて良くなりました。</p>
+<p><strong>3.腰を労わる</strong></p>
+<p>腰は痛いままです。なんとかしましょう。</p>
+<p>今まで使ってたのはこれです。</p>
+<p><img src="https://www.instagram.com/p/B_otcQYJyRF/media?size=l"></p>
+<p>完全に見た目だけの椅子ですね…</p>
+<p>これを買いました。</p>
+<p><img src="https://www.instagram.com/p/B_otu5gJ-YE/media?size=l"></p>
+<p><a href="https://www.nitori-net.jp/ec/product/6620559/" target="_blank"><img src="https://www.nitori-net.jp/ec/_ui/responsive/common/images/ogimage-1200x630.png"><strong>【ニトリ】ワークチェア(N ターゲット BK)通販</strong>こちらはニトリの公式通販ニトリネット、ワークチェア(N ターゲット)のページです。店舗共通ニトリメンバーズカードでポイント獲得。www.nitori-net.jp</a></p>
+<p><img src="https://www.instagram.com/p/B_owTvaJFTs/media?size=l"></p>
+<p>安いですがクッションがちゃんとしてますし、高さ変えれますし、可動式のサポーターがあるので最高です。GWを迎える前に手に入れられてよかったです。</p>
+<p>これ買ったから、世の中のコロナのなんだかんだが落ち着いたとしても、弊社だけは在宅勤務継続して欲しい。</p>
+<p><strong>4.万能なソファが欲しい</strong></p>
+<p>持っていたソファが最悪だった。小さい、固い、寝れない。</p>
+<p><img src="https://www.instagram.com/p/B_ovfl8JDBR/media?size=l"></p>
+<p>これが2千円引き、8千円ほどだったので買ってしまったのでした。安物買いの銭失いとはまさにこのこと。</p>
+<p>いいかげん腹立つので、粗大ゴミに出しました。</p>
+<p>ちょうどその時、ニトリで上のオフィスチェアを選んでいました。</p>
+<p>一緒にソファも買ってしまおうか…どうしようかと悩んでいる時、なぜか頭の中に浮かんだのが「人をダメにするソファ」。そういえば家の近くにYogiboのお店あったなと思い調べているうち、1番欲しくなってしまって購入しました。</p>
+<p>けど人をダメにするソファはYogiboじゃ無くて無印良品でした。ちゃうやん。</p>
+<p><a href="https://yogibo.jp/products/detail/max" target="_blank"><img src="https://cdn.yogibo.jp/upload/save_image/max/main2.jpg">**Yogibo Max（マックス） ｜ Yogibo（ヨギボー） 公式オンラインストア - 体にフィットする魔法のビーズソファ、日本上陸。**Yogibo Max（ヨギボー マックス）は大型なので、2〜3人でソファとして使ったり、1人でベッドやリクライニングとしても使えます。オフピーク出勤や、テレワーク（在宅勤務）が推奨されていますが、自宅の部屋に篭ってする仕事のストレスを低減します。Yogiboで在宅ワークの働き方を改革しましょう。yogibo.jp</a></p>
+<p>前のソファが小さすぎたのが完全にトラウマになっており、「小さかったらいやだな…」と思いすぎて一番大きいのを注文してしまいました。</p>
+<p><img src="https://www.instagram.com/p/B_owQpYJVHQ/media?size=l"></p>
+<h2 id="廊下が埋まりました"><strong>廊下が埋まりました。</strong></h2>
+<p><img src="https://www.instagram.com/p/B_owR0JplOb/media?size=l"></p>
+<p>ベッドに避難させましたが、完全に僕より立場が上の存在だ…。</p>
+<p>「なんか飲む？」って言うのを当然とでもいうように待っている感じだ…。</p>
+<p><img src="https://www.instagram.com/p/B_ownx9JqOO/media?size=l"></p>
+<p>身長は辛うじて勝ってました。</p>
+<p><a href="https://www.youtube.com/watch?v=v6er" target="_blank">https://www.youtube.com/watch?v=v6er</a>_S8lKJc</p>
+<p>ゲームするとき、寝っ転がるときに快適なのでとてもいい買い物をしたと思う。</p>
+<p>ずっと座ってるとビーズが固く感じるようになるので、お尻の下にクッションは置いたほうがいいかもしれない。</p>
+<p><a href="https://www.youtube.com/watch?v=gpX1wbHId" target="_blank">https://www.youtube.com/watch?v=gpX1wbHId</a>_I</p>
+<p>めっちゃ暇になったらこれでトレーニングもできるそうだ。押し倒されないよう気を付けよう。</p>
+<p>さて、今回使った金額は</p>
+<p>ニトリ 椅子 4,505円</p>
+<p>Yogibo max 32,780円</p>
+<p>合計 ‭37,285‬円</p>
+<p>特別給付金で払ってもまだ6万円以上残ってる！10万円ってすごい額だなぁ。</p>
+<p>僕はマイナンバーカードもカードリーダーも持ってるので、今日マイナポータルから申請しました。</p>
+<p>受け取ったみんなが、こんな風に自由に好きなものを買うかもしれないと思うと、胸が熱くなるな…！</p>
+<p>今からでもなんか商売始めるか。</p>
+<p>とりあえず今販売してる僕のものは、こちらだけです。</p>
+<p><a href="https://suzuri.jp/Rightscrew" target="_blank"><img src="https://dzdih2euft5nz.cloudfront.net/users/avatars/344044.png?1566634383">**右ねじ ( Rightscrew )のオリジナルグッズ通販 ∞ SUZURI（スズリ）**右ねじ ( Rightscrew )の公式グッズの通販サイト。ダジャレで空気をヒヤシンス 恵比寿のエストニア・北欧輸入雑貨店Attachement(@attachement_ebs)のバリスタ兼デザイナーは世を忍ぶ仮の姿。果たしてその正体は！？suzuri.jp</a></p>
+<p>後半へ続く！</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

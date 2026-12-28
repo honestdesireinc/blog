@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>魚焼きグリルでクッキーを焼いてみたら上手くできて、浮かれた話 #happyhalloween | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2018-10-30-fish-grill-cookie-baking/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="
+" />
+
+
+<meta name="keywords" content="お菓子作り,料理,レポ,日常">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2018-10-30-fish-grill-cookie-baking/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="魚焼きグリルでクッキーを焼いてみたら上手くできて、浮かれた話 #happyhalloween">
+  <meta property="og:description" content="">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2018-10-30T08:41:45+09:00">
+    <meta property="article:modified_time" content="2018-10-30T08:41:45+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-72420234ebd747a5d5b9.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-a9e64017ac7bc183a76a.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-eaf7b3caba68157b925e.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-3425c3e9ed9ac8b8e3a7.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-7d7d5e16175e9cec4b70.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-841e6182f3c633ee7ba1.jpg">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-72420234ebd747a5d5b9.jpg">
+  <meta name="twitter:title" content="魚焼きグリルでクッキーを焼いてみたら上手くできて、浮かれた話 #happyhalloween">
+  <meta name="twitter:description" content="">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="魚焼きグリルでクッキーを焼いてみたら上手くできて、浮かれた話 #happyhalloween">
+  <meta itemprop="description" content="">
+  <meta itemprop="datePublished" content="2018-10-30T08:41:45+09:00">
+  <meta itemprop="dateModified" content="2018-10-30T08:41:45+09:00">
+  <meta itemprop="wordCount" content="33">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-72420234ebd747a5d5b9.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-a9e64017ac7bc183a76a.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-eaf7b3caba68157b925e.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-3425c3e9ed9ac8b8e3a7.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-7d7d5e16175e9cec4b70.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-841e6182f3c633ee7ba1.jpg">
+  <meta itemprop="keywords" content="お菓子作り,料理,レポ,日常">
+
+      <header>
+        <h1 itemprop="headline">魚焼きグリルでクッキーを焼いてみたら上手くできて、浮かれた話 #happyhalloween</h1>
+        <div class="text-sm">
+          
+            Tuesday, October 30, 2018
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Tuesday, October 30, 2018
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E9%AD%9A%E7%84%BC%E3%81%8D%E3%82%B0%E3%83%AA%E3%83%AB%E3%81%A7%E3%82%AF%E3%83%83%E3%82%AD%E3%83%BC%E3%82%92%E7%84%BC%E3%81%84%E3%81%A6%E3%81%BF%E3%81%9F%E3%82%89%E4%B8%8A%E6%89%8B%E3%81%8F%E3%81%A7%E3%81%8D%E3%81%A6%E3%80%81%E6%B5%AE%E3%81%8B%E3%82%8C%E3%81%9F%E8%A9%B1&#43;%23happyhalloween&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2018-10-30-fish-grill-cookie-baking%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2018-10-30-fish-grill-cookie-baking%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E9%AD%9A%E7%84%BC%E3%81%8D%E3%82%B0%E3%83%AA%E3%83%AB%E3%81%A7%E3%82%AF%E3%83%83%E3%82%AD%E3%83%BC%E3%82%92%E7%84%BC%E3%81%84%E3%81%A6%E3%81%BF%E3%81%9F%E3%82%89%E4%B8%8A%E6%89%8B%E3%81%8F%E3%81%A7%E3%81%8D%E3%81%A6%E3%80%81%E6%B5%AE%E3%81%8B%E3%82%8C%E3%81%9F%E8%A9%B1&#43;%23happyhalloween&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2018-10-30-fish-grill-cookie-baking%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p><img src="/images/wordpress-72420234ebd747a5d5b9.jpg"></p>
+<p>知らず知らずのうち、消費活動に参加してしまっていることがある。僕は非常に意志が弱い上に、ちょっとしたことにお金と時間をかけるのがとても好きだからだ。</p>
+<p>ハロウィンという慣習がある。魔物の仮装をした子供たちが各家庭を尋ね、｢お菓子をくれないといたずらするゾ(Trick or Treat)｣とお菓子をせしめるまたはイタズラをする、というものだ。</p>
+<p>ヤのつく自由業のショバ代と、どう違うんですかね…？</p>
+<p>近年この慣習が日本でも広まりを見せています。渋谷なんか行くとだいぶ大きなお友達も仮装してますからね。アダルト・チルドレンというやつですか。</p>
+<p>小さい子供ならまだしも、あんな身体のでかい、分別のついてない子供にされるイタズラ、何をされるか想像もしたくない。</p>
+<p>幸いハロウィンは二択式になっています。お菓子を作りましょう。</p>
+<p>参考にしたのはこちら。</p>
+<p><a href="/images/wordpress-a9e64017ac7bc183a76a.jpg"><img src="/images/wordpress-a9e64017ac7bc183a76a.jpg"><strong>魚焼きグリルでアイスボックスクッキー by まめ＠しゅふ</strong>我が家の魚焼きグリルはトースター替わり^_^ 予熱時間不要なので、オーブンよりも早く焼きあがる♪cookpad.com</a></p>
+<p>10月頭くらいにテレビで、｢魚焼きグリルがクッキー作りに便利｣ってやってたんですよね。</p>
+<p>今思えばそれも、｢10月はハロウィン！｣とか言ってたのかもしれない。</p>
+<p>メディアに居る人達はそんな前から仕込んで仕込んで、ハロウィンを盛り上げてたんだね…</p>
+<p>乗るしかないこのビッグウェーブに</p>
+<p><img src="/images/wordpress-eaf7b3caba68157b925e.jpg"></p>
+<p>ファーストステップ、バターを常温で溶かす。</p>
+<p>これ、秋の渋谷だと3時間かかります。</p>
+<p>砂糖も混ぜるので同じボウルに入れて、ポケモンGOやりに行きました。</p>
+<p><img src="/images/wordpress-3425c3e9ed9ac8b8e3a7.jpg"></p>
+<p>3時間ポケモンGOしたら溶けたら、まぜる。</p>
+<p>そのあと薄力粉と溶き卵をまぜる。</p>
+<p><img src="/images/wordpress-7d7d5e16175e9cec4b70.jpg"></p>
+<p>こねる。耳たぶくらいのやわらかさってどこかで聞いた気がする。</p>
+<p><img src="/images/wordpress-841e6182f3c633ee7ba1.jpg"></p>
+<p>棒状に伸ばして冷凍庫で30分冷やす</p>
+<p><img src="/images/wordpress-9dd96190dcf5eca9e76a.jpg"></p>
+<p>多少硬くなってるので輪切りにする</p>
+<p><img src="/images/wordpress-4f3a6856ae3eb8d3aa17.jpg"></p>
+<p><img src="/images/wordpress-a57abb7788702a26520c.jpg"></p>
+<p>うちは片面4分、3分でちょうど良かった</p>
+<p><img src="/images/wordpress-c603545829d319378dee.jpg"></p>
+<p>記念すべき最初のクッキーは、ちょっと焦げた</p>
+<p><img src="/images/wordpress-a30de14ba02069ca9c0f.jpg"></p>
+<p>ココア味も作った。</p>
+<p>左上はプレーンが上手くできて浮かれた結果、時間測り忘れて焦がしたやつ。</p>
+<p><img src="/images/wordpress-3fae9946e9140ba10912.jpg"></p>
+<p>焦がしたやつ。</p>
+<p>浮かれるとミスするのは人間というシステムの欠陥だと思う！！</p>
+<p><img src="/images/wordpress-213d85ef9adf30697608.jpg"></p>
+<p>という訳で、イタズラされないで済むようになりました。とても1人で食べ切れる量じゃない。</p>
+<p>会社に持っていったらみんなに食われました。ありがとうございました。</p>
+<iframe frameborder="0" marginheight="0" marginwidth="0" scrolling="no" src="https://rcm-fe.amazon-adsystem.com/e/cm?ref=qf_sp_asin_til&amp;t=rightscrew-22&amp;m=amazon&amp;o=9&amp;p=8&amp;l=as1&amp;IS2=1&amp;detail=1&amp;asins=B079QNJ5BC&amp;linkId=a9d3adfb1cd10d288bcbd7e1622d55d1&amp;bc1=ffffff&amp;lt1=_blank&amp;fc1=333333&amp;lc1=0066c0&amp;bg1=ffffff&amp;f=ifr" style="width:120px;height:240px;">
+</iframe>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

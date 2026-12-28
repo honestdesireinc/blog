@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>クレイジータクシー | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2017-09-10-crazy-taxi/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="8月26日にチキステが小山で行われるC&amp;Kのライブに行くと聞いたのは、かなり前の話だった。
+" />
+
+
+<meta name="keywords" content="旅レポ,食べたログ">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2017-09-10-crazy-taxi/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="クレイジータクシー">
+  <meta property="og:description" content="8月26日にチキステが小山で行われるC&amp;Kのライブに行くと聞いたのは、かなり前の話だった。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2017-09-10T15:16:02+09:00">
+    <meta property="article:modified_time" content="2017-09-10T15:16:02+09:00">
+
+
+
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="クレイジータクシー">
+  <meta name="twitter:description" content="8月26日にチキステが小山で行われるC&amp;Kのライブに行くと聞いたのは、かなり前の話だった。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="クレイジータクシー">
+  <meta itemprop="description" content="8月26日にチキステが小山で行われるC&amp;Kのライブに行くと聞いたのは、かなり前の話だった。">
+  <meta itemprop="datePublished" content="2017-09-10T15:16:02+09:00">
+  <meta itemprop="dateModified" content="2017-09-10T15:16:02+09:00">
+  <meta itemprop="wordCount" content="100">
+  <meta itemprop="keywords" content="旅レポ,食べたログ">
+
+      <header>
+        <h1 itemprop="headline">クレイジータクシー</h1>
+        <div class="text-sm">
+          
+            Sunday, September 10, 2017
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Sunday, September 10, 2017
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E3%82%AF%E3%83%AC%E3%82%A4%E3%82%B8%E3%83%BC%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2017-09-10-crazy-taxi%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2017-09-10-crazy-taxi%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E3%82%AF%E3%83%AC%E3%82%A4%E3%82%B8%E3%83%BC%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2017-09-10-crazy-taxi%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>8月26日にチキステが小山で行われるC&amp;Kのライブに行くと聞いたのは、かなり前の話だった。</p>
+<p>無料ライブだからと誘われたけど断った。何曲かしか知らないし、僕はライブが苦手(大きい音、周りの人との接触が怖い)なので。</p>
+<p>そうしたら、ライブ来なくていいから車運転してくれない？と1ヶ月前に言われた。</p>
+<p>それならまぁ…いいか…ということで行ってきました。</p>
+<p>ただ小山って実は結構近いんですよね。上野東京か湘南新宿で行けるし。</p>
+<p>単にレンタカー借りちゃうとむしろ高く付きそう…と思ったので、</p>
+<p>行程とガソリン・ETC・レンタカー代を調べると案の定赤字。</p>
+<p>そりゃあ、3人が公共交通機関で行くぶんの料金で4人がレンタカー借りていくのは無理あるよね。</p>
+<p>じゃあうちの車で行くとすると、大宮にあるから取りに行ったり行程は増えるけど、下道でいけないこともない。</p>
+<p>大宮を朝早く出さえすれば、まあまあメリットできるなって案が採用されました。</p>
+<p>ただ実家の車がSUVからセダンに変わっていたので、車高がぜんぜん違う。</p>
+<p>幅もちょっと違うから、一応練習しに来い(ってか夏休みくらい実家に顔見せろ)と言うので帰省し、</p>
+<p>飯を食わせてもらった。</p>
+<p>理由ないと帰らなくなるってのは良くないな。何かにつけて帰るようにしないと。</p>
+<p>8月24日だかに、人数が俺入れて4人から7人になって、5人乗りの実家の車には乗り切らなくなったのは焦った。</p>
+<p>なにしろ家から一番近いレンタカー屋のワンボックスが空いてない。仕方なく六本木(24時間店舗がよかった)にしたけど、</p>
+<p>今考えるとそのせいでチキステが帰りに歩く距離は2倍くらいになった笑</p>
+<p>朝8時にレンタカーを借り、チキステ、りーぬ氏and moreをピックアップしながら、東北道をひた走り</p>
+<p>意外とすぐ埼玉県が終わり、茨城経由で小山に到着。</p>
+<p>ちょうどお昼だったので、みんなで行ったカレー屋でりーぬ氏におごってもらう（ごちそうさまでした）。</p>
+<p>あれ、その後ってすぐ小山運動公園ちかくまで送ったよね？</p>
+<p>結構早く自由時間にしてもらえたので、14時くらいから下道で佐野プレミアムアウトレットへ。</p>
+<p>今回のドライブの、僕のメインはここでした。</p>
+<p>1年間で15kgのダイエットに成功した反面、大学卒業して5年間買ってきた服はほとんどサイズが合わなくなっていたのです。</p>
+<p>かといって、適当な服で揃えるには年を取りすぎている（自意識過剰）ので、ちゃんとしたものを安く買いたかった…</p>
+<p>となると、アウトレットでしょう！ということなのです。</p>
+<p>ほしかったものと買えたものリスト</p>
+<p>①スニーカー 買えた！</p>
+<p>②半袖-七分丈のシャツ（できればミントグリーン） 買えた！</p>
+<p>③長袖シャツ 買えた！</p>
+<p>④ジャケット 買えた！結構薄手だけど！</p>
+<p>⑤新しいまな板 買えた！</p>
+<p>⑥水出しアイスコーヒーを作るやつ 買えた！</p>
+<p>⑤、⑥とかはそれをなぜわざわざ栃木で？と思われるかもですけど、</p>
+<p>先日からうちの近くのフランフランが改装中で買うに買えないんすよ。</p>
+<p>全部で1万5千円くらい。大分安かったし、物欲が超満たされた…！</p>
+<p>特にスニーカーはめっちゃくちゃ気に入っていて、ここのところ出かけるときに必ず履いている。</p>
+<p>ミントグリーンのシャツは、僕が夢眠ねむのファンだってことを知っている人に会う時には</p>
+<p>必ず着ていこうと思っている。</p>
+<p>しかしここで予想外の事態が起きてしまった。</p>
+<p>僕の記憶の中の佐野プレミアムアウトレットって、もっと広かったような…</p>
+<p>見たかったお店が少ないのもあってか、1時間ちょっとで見終わってしまった。</p>
+<p>好きなブランドがきっちり決まりすぎているのも考えものだな…と思いました。</p>
+<p>時間潰すために見てまわることができればな…</p>
+<p>現在午後5時、小山に帰るには早すぎる。</p>
+<p>ライブが終わるのが早くて7時半、退場など考えると8時か8時半くらいになるはず。</p>
+<p>6時前には小山ついちゃうぞ。</p>
+<p>一回冷静になるために、コーラを1本飲もう。</p>
+<p>ガチャコングビグビ</p>
+<p>さて、どうしよう（5時5分）</p>
+<p>もういっかと、小山に戻りました。</p>
+<p>小山運動公園の近くに</p>
+<p><a href="https://tabelog.com/tochigi/A0902/A090203/9004156/" target="_blank">手打ちラーメン とも屋</a></p>
+<p>というのを見かけていたので、 そこでラーメンを食べて、ゆっくり待てばいいや。</p>
+<p>お店についてから、今日運転手だしアウトレットはカード使えるからと、現金を持っていないことに気づき、</p>
+<p>カード使えるか確認して（使えなかった）、ローソンでお金おろして、</p>
+<p>やっとありつけたのがこのラーメンです。</p>
+<p><a href="https://www.instagram.com/p/BYQJWNAHUA7/?hl=ja&amp;taken-by=rightscrew" target="_blank"><strong>半塩ラーメンと半ラーメン。どっちも普通サイズの丼で出てきたから焦ったけど、麺は半分になってた。 ｢一緒に出しますか？｣って聞いてくれる優しさと、半とはいえ二つ食べて千円という安さは栃木の魅力じゃないか</strong>www.instagram.com</a></p>
+<p>多分この地に来るのはこれが最後だろう、と思うと惜しくなって、</p>
+<p>半塩ラーメンと半ラーメンを注文しました。</p>
+<p>お行儀よくないし、罪悪感がすごかったけど、</p>
+<p>背徳感ってものすごく美味しいスパイスじゃないですか？笑</p>
+<p>どっちもすっごく美味しかったし、ラーメン食べた後に塩ラーメン食べたくなったりして、</p>
+<p>味がお互い補完し合うような感じで、すっごく良かったんですよ！</p>
+<p>地元の人が多く来られているみたいで、僕がいる間も数組の家族が食事をしていきました。</p>
+<p>どの組も核家族じゃなくて、三世代でしかも兄弟がいて、ああ栃木っぽい！を一番感じられたお店だった。</p>
+<p>食べた後、駐車場の車に戻ると、まだC&amp;Kがライブやってるのが聞こえて、</p>
+<p>しかもそのうち花火も打ち上がったのが見れて、なんだか得した気分だった。</p>
+<p>小山いいなぁ。小山の夏いいなぁ。</p>
+<p>そのあとはみんなと合流して、イオンモール小山で夕食を食べた後、行きと逆のルートで帰りました。</p>
+<p>ナビの使い方が難しくて、一度入れたルートの経由地を消せないやつだったんですよ。</p>
+<p>そのせいでけっこう、無駄に通り道貴重な体験をすることができましたね？ね？</p>
+<p>渋谷駅の交差点が全然進まないとか、多分一生経験しないと思う笑</p>
+<p>だっていつも外苑から首都高乗るし！降りるときも代々木からだし！（涙目）</p>
+<p>チキステ以外のみんなを下ろして、二人きりになってから緊張の糸が切れてしまって、</p>
+<p>ナビ役のチキステが分岐の多い首都高で寝たり、恒例の事故一歩手前案件があったり、</p>
+<p>六本木のレンタカー屋の近くにガソスタが無かったりといろいろ心折れまして</p>
+<p>屈辱の深夜手数料＆距離精算して、逃げるように家に帰りました。</p>
+<p>多分あれは途中で休憩していたとして、改善しない疲れだったと思うし、</p>
+<p>僕らには立って歩ける、前へ進める、立派な足がついてるから40分歩いて帰った。</p>
+<p>チキステは100分歩いたらしいよ。おかしいね、サッちゃん！</p>
+<p>時系列順につらつら書いてしまったけど、今年の夏は旅行に行けてなかったので</p>
+<p>車窓の田畑とか、森とか、だんだん近づいてくる山々とか</p>
+<p>やっぱり、見るとちょっとうきうきするよねー</p>
+<p>どこかで時間見つけて、草津温泉にでも行ってみようかな。</p>
+<p>那須塩原行けよ。</p>
+<p><a href="https://www.instagram.com/p/BYVkic6HQIz/?hl=ja&amp;taken-by=rightscrew" target="_blank"><strong>りーぬ氏からの差し入れ ちょっと待てこれバウムクーヘンじゃねーだろ笑 うま</strong>www.instagram.com</a></p>
+<p>ありがとうございました。</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

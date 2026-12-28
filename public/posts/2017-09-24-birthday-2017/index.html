@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>生誕2017 | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2017-09-24-birthday-2017/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="先日誕生日でした。
+" />
+
+
+<meta name="keywords" content="レポ">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2017-09-24-birthday-2017/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="生誕2017">
+  <meta property="og:description" content="先日誕生日でした。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2017-09-24T22:03:38+09:00">
+    <meta property="article:modified_time" content="2017-09-24T22:03:38+09:00">
+    <meta property="og:image" content="http://www.hj.sanno.ac.jp/cp/course/9766/common/img/cp/header/outline/logo_01.gif">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-6a6dcc56a1c52f388cf8.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-02047ed4a891a560b22e.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-2b433f614dd389c5c986.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-6067a3fe12beedf757ea.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-d5d3c6fa4b7621c067f4.jpg">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="http://www.hj.sanno.ac.jp/cp/course/9766/common/img/cp/header/outline/logo_01.gif">
+  <meta name="twitter:title" content="生誕2017">
+  <meta name="twitter:description" content="先日誕生日でした。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="生誕2017">
+  <meta itemprop="description" content="先日誕生日でした。">
+  <meta itemprop="datePublished" content="2017-09-24T22:03:38+09:00">
+  <meta itemprop="dateModified" content="2017-09-24T22:03:38+09:00">
+  <meta itemprop="wordCount" content="85">
+  <meta itemprop="image" content="http://www.hj.sanno.ac.jp/cp/course/9766/common/img/cp/header/outline/logo_01.gif">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-6a6dcc56a1c52f388cf8.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-02047ed4a891a560b22e.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-2b433f614dd389c5c986.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-6067a3fe12beedf757ea.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-d5d3c6fa4b7621c067f4.jpg">
+  <meta itemprop="keywords" content="レポ">
+
+      <header>
+        <h1 itemprop="headline">生誕2017</h1>
+        <div class="text-sm">
+          
+            Sunday, September 24, 2017
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Sunday, September 24, 2017
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E7%94%9F%E8%AA%952017&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2017-09-24-birthday-2017%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2017-09-24-birthday-2017%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E7%94%9F%E8%AA%952017&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2017-09-24-birthday-2017%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>先日誕生日でした。</p>
+<p>その前後、友人やら父親やらから色々祝ってもらったので、それへの感謝を書いておきましょうね。</p>
+<p>Jamiroquaiのライブ(前回記事参照)の翌日、本当は会社の後輩に連れられてフットサルに行く予定でした。</p>
+<p>ただその予定ができた経緯が怪しくて、</p>
+<p>後輩が出会い系アプリで知り合い、デートじゃなくフットサルに誘われる→人数を聞くと25人ほど(結構大きい規模)→誘ってきた子が主催ではない</p>
+<p>というのが徐々に判明していった結果、「もしかしてMLM系じゃね？もしくは宗教系じゃね？」と疑心暗鬼になっていく後輩。</p>
+<p>朝9時にLINEで</p>
+<p>「今日はなしにします」</p>
+<p>と連絡が来て、予定がなくなりました。後輩ビビリなんです。</p>
+<p>さて、誕生日前日が暇になってしまった。というのをツイ廃なのでツイートしたところ、例によってチキステから誘いがあったのでした。</p>
+<p>この投稿は<a href="https://x.com/to_kondo/status/909259926320562177">Xで見る</a></p>
+<p>？？？</p>
+<p>そんな難しいこと言われても、俺すぐに理解できないよ…</p>
+<p>よくよく話を聞いたところ、チキステはイオン銀行のこの</p>
+<p><a href="http://www.aeonbank.co.jp/campaign/10th/" target="_blank">キャンペーン</a></p>
+<p>の、</p>
+<h6 id="シミズオクト-presents-氣志團万博2017-supported-by-イオン銀行-フェス入場券1日券1泊2日ご宿泊券">「シミズオクト presents 氣志團万博2017 supported by イオン銀行 フェス入場券（1日券）＋1泊2日ご宿泊券」</h6>
+<p>に当選していたそうで、しかもその部屋がツインだったのでベッドが空いていたのだそうで。</p>
+<p>フットサル代1,500円と会場までの交通費600円程が浮いていたので、いいホテルの良いベッドで寝れて朝食と風呂を楽しめるなら…ということで行くことにしました。</p>
+<p>その予定が13時前に決まったので、海浜幕張に行くために家事を前倒し、すっかり済んで駅についたのが17時頃。</p>
+<p>チキステはライブで袖ヶ浦から帰ってくるのに、まだ時間がある。</p>
+<p>というわけで、先にホテルにチェックインし、連絡が来るまで部屋で勉強をしていました。</p>
+<p>今回勉強しているのは、心理学。</p>
+<p><a href="http://www.hj.sanno.ac.jp/cp/course/9766" target="_blank"><img src="http://www.hj.sanno.ac.jp/cp/course/9766/common/img/cp/header/outline/logo_01.gif"><strong>通信研修 ～大人のリベラルアーツ～ 心理学への誘い | 産業能率大学 総合研究所</strong>産業能率大学 総合研究所は、1925年の創設以来、我が国を代表する研修・コンサルティング機関のひとつとして、長年にわたり産業界に貢献してまいりました。経営革新のためのコンサルティング・人材育成・研修など、的確なソリューションを提供しています。www.hj.sanno.ac.jp</a></p>
+<p>会社が支援してくれる通信教育で、この講座を受講しているのです。<br>
+なるべく早く課題を提出しようと毎回頑張っているのですが、今回はなんと360P以上という大ボリューム。正直しんどい。</p>
+<p>この日午前中と移動の電車、チキステが来るまで部屋で待つ2時間と読みましたが、それで180Pくらいまでしか進みませんでした。</p>
+<p>早く心理学に誘ってくれよ！もっと手っ取り早く！</p>
+<p>チキステがにあわせて駅に迎えに行くも、電車の時間間違えていたとのことで、20分のアディショナルタイム。</p>
+<p>もう駅に来ちゃってるしな…しょうがないか…。</p>
+<p>右ねじ、またしても待ち時間にアウトレットで買い物をする。</p>
+<p>(これ今後定例化しそうだな)</p>
+<p>前回シャツと上着だったので、Tシャツを2枚。もう寒いけどね！</p>
+<p>あとでチキステに見せようと思っていたけど忘れたよ。まあいいさ。</p>
+<p>そんでようやく合流し、駅前のフードコートのでココ壱を食べながら今日のライブの話を聞く。</p>
+<p>氣志團万博はライブセットが良い＆メインサブステージの構成が良くて、観やすいのね、ほうほう。</p>
+<p>C&amp;Kで最前行けたそうで、楽しめたそうだったので良かった良かった。</p>
+<p>ここまでずっとパラパラ雨だったのが、ホテルに着く頃に急に本気出してきて、僕は傘さしてたんだけどチキステは無抵抗でした。</p>
+<p>ライブでTシャツ(あのC&amp;Kのだんご3兄弟Tシャツ)が汗と雨で濡れてるから、大丈夫と。</p>
+<p>ライブ行く人的にはそういうもんなのかな？風邪引かねーのかな？と思ったけど、ホテルまでの道で雨に濡れる箇所も少なかったので、気にしないことにした。</p>
+<p>ホテルに着いてからは、先に風呂に行かせてもらって、あーやっぱり風呂はいいねぇ、けど暑がりなのですぐ出るねぇ。</p>
+<p>普段一人暮らしててお湯張るのもったいないので、シャワーで済ませているのですが、お風呂はいると発汗量が全然違うね。体全体が温まっている感じがして、拭いても拭いても汗ふき出てくる。</p>
+<p>家にいるときと同じように、ハンドタオルだけ持って浴場に来てしまっていたことを少し後悔したよね。</p>
+<p>風呂上がったあとは再び勉強。湯上がりの気持ちよさでほとんど進まず。</p>
+<p>その後部屋に戻り、酒とつまみとテレビでゆったりとした時間を楽しみ、気づけば朝になっていたよね。</p>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">チキステが用意してくれたホテルで迎える初めての誕生日(腐営業</p>&mdash; 右ねじ (@Rightscrew) <a href="https://x.com/Rightscrew/status/909440769315897345?ref_src=twsrc%5Etfw">September 17, 2017</a></blockquote>
+
+<script defer src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+<p>翌朝の、ゆっくり起きた我々は、とりあえず今回の目玉である朝食バイキングへ。</p>
+<p><img src="/images/wordpress-6a6dcc56a1c52f388cf8.jpg"></p>
+<p>ホテルの朝食って、なんであんなに美味しいんだろうね。ゆっくり体を休められているというのもあるし、好きなものが食べ放題というのが至高だよね。</p>
+<p>僕は大好きなソーセージを山盛り食べるという荒ぶりを見せ、チキステはどこででも食べられるフルーツグラノーラを美味しいと言って食べ、ガハハと笑っていた。ゆるみすぎだ。</p>
+<p>アパホテル＆リゾート海浜幕張は大浴場を2つ利用できて、二人とも初日は4階のを利用したので、朝にもう一つの方に入りに行きました。こういうところで貧乏性なのがバレますね。</p>
+<p>NHKのロボットコンテストの特番を見ていたらチェックアウト時間になってしまったので慌てて出たけど、特にすることもないので海に行ってきました。</p>
+<p><img src="/images/wordpress-02047ed4a891a560b22e.jpg"></p>
+<p>僕は多分4年ぶりの海。</p>
+<p>左奥に富士山と、右奥にスカイツリーがうっすら見えます。</p>
+<p>台風一過のこの日、波も穏やかで風も気持ちよかった。</p>
+<p><img src="/images/wordpress-2b433f614dd389c5c986.jpg"></p>
+<p>この男はまだだんご3兄弟Tシャツを着てる。</p>
+<p>海鳥が獲物を探しているのを見ながら浜辺を歩いていたら、どこからかの漂流物が。</p>
+<p><img src="/images/wordpress-6067a3fe12beedf757ea.jpg"></p>
+<p>炊飯器？？</p>
+<p><img src="/images/wordpress-d5d3c6fa4b7621c067f4.jpg"></p>
+<p>のフタだけ！！！！！！</p>
+<p>不思議な遭遇すぎてゲヘゲヘ笑いながら、いい誕生日を迎えられたなぁと思いました。</p>
+<p>夕方家に帰り、父と会食。自分じゃ行けないお店で美味しい肉を食べさせてもらいました。</p>
+<p><a href="https://www.instagram.com/p/BZLqo_vnbU_/?hl=ja&amp;taken-by=rightscrew" target="_blank">**29ON 表参道にて、父と誕生日会 鹿やら猪やらの肉が出てきたり、低温調理されていたりと、調理欲を刺激されるお店でした！ あと僕と同じ、今日誕生日のてつじさんおめでとうございます！**www.instagram.com</a></p>
+<p>あと、会社の同期からは誕生日祝に、ハンドスピナーをもらいました。誰か楽しみ方を教えてください。</p>
+<p><img src="/images/wordpress-a5a8c957d9f9377cb2de.jpg"></p>
+<p>今年も元気にやっていこうと思います。</p>
+<p>皆様引き続きお付き合いください。</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

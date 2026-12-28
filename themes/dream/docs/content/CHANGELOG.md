@@ -7,6 +7,71 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [3.20.0] - 2026-11-27
+
+### Added
+
+- Enable [`showPostTaxonomies`](https://hugo-theme-dream.g1en.site/params-configurations#showposttaxonomies) to display a post's categories and tags below the date and reading time. Each badge links to its archive. [#430](https://github.com/g1eny0ung/hugo-theme-dream/pull/430)
+- Set `direction = "rtl"` for a language in Hugo to show navigation, breadcrumbs, post grids, and pagination right to left. Code blocks keep their left-to-right direction by default.
+
+### Changed
+
+- Format post and summary dates for the current language and region. When `jsDate` is enabled, Luxon uses the full site locale and honors `jsDateFormat`.
+- Use the default theme button styles for the 404 home link, previous and next post links, and pagination.
+
+### Fixed
+
+- Show a localized 404 message and a link to the current language's homepage that works without JavaScript.
+- Translate the default footer credit, tooltips, and accessible labels in all 18 bundled languages. Use the localized archive title in the heading and browser tab unless the site sets a custom title.
+- Use each post's reading time to choose the correct word form in search results. Fix post, category, and tag counts that could show `1` for other values.
+
+## [3.19.1] - 2026-11-13
+
+### Fixed
+
+- Keep homepage post cards visible in responsive rows when the masonry layout scripts fail to load.
+- Let readers flip the legacy About view with Enter or Space from the desktop and mobile navigation. Tab moves through the visible side only.
+- Reserve space for local and default summary covers in both the standard layout and Zen Mode to reduce layout shifts as images load.
+
+## [3.19.0] - 2026-11-12
+
+### Added
+
+- Publish a standalone [About page](./about-page.md) at `/about/`. To switch from a headless About page, remove `headless: true` from `content/about/index.md` and add a title and description. The existing [Disqus discussion](./social-comments.mdx#disqus) moves from the flippable view to the standalone page.
+- Set [`hideAuthorInSummary`](./params-configurations.mdx#hideauthorinsummary) to hide the author name and avatar on post summary cards while keeping the reading time visible.
+
+### Changed
+
+- Add breadcrumbs to category and tag pages, and move category and tag links above the post grid on their overview pages.
+- The avatar flips with the page and can be activated with a keyboard. When reduced motion is enabled, page flips and scrolling skip their animations.
+- Upgrade browser dependencies, including Mermaid 12, MathJax 4, and the Twikoo 2 client.
+
+### Fixed
+
+- Fix the menu styling of nested entries in the table of contents.
+- Use the URL of the current page in search and social metadata for paginated home, category, and tag listings. Tell search engines to skip the site's built-in search page.
+- Restore search on the Dream documentation site.
+
+## [3.18.0] - 2026-11-11
+
+### Changed
+
+- Load Utterances only in Hugo's production environment. To preview it locally, run `hugo server --environment production`.
+- Let the site's Disqus settings control whether ads appear.
+- Reduce vertical spacing around the previous and next post links.
+
+### Fixed
+
+- Preserve manual light and dark mode selections when the system color scheme changes.
+- Keep custom code highlighting in sync with automatic theme changes and allow theme switching when custom highlighting is disabled.
+- Sync [Disqus](./social-comments.mdx#disqus) and Utterances with the site's light and dark modes, including when Utterances loads late.
+- Honor custom navigation order and collapse settings on desktop and mobile.
+- Link to the current language's homepage from the site title and the 404 page.
+- Include posts in nested sections on the archives page.
+- Preserve special characters in math code blocks and in shared post titles and links.
+- Resolve relative paths for bundled images when content appears outside its source page.
+- Convert summary covers to WebP at their original size and keep unsupported image formats as-is.
+
 ## [3.17.0] - 2026-08-02
 
 ### Changed

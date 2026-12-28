@@ -11,18 +11,19 @@
     "whatsapp" "WhatsApp"
   }}
   {{ $shareLinks := dict
-    "x" (print "https://x.com/intent/post?text=" .Title "&url=" .Permalink)
-    "facebook" (print "https://facebook.com/sharer/sharer.php?u=" .Permalink)
-    "whatsapp" (print "https://wa.me/?text=" .Title " " .Permalink)
+    "x" (print "https://x.com/intent/post?" (querify "text" .Title "url" .Permalink))
+    "facebook" (print "https://facebook.com/sharer/sharer.php?" (querify "u" .Permalink))
+    "whatsapp" (print "https://wa.me/?" (querify "text" (print .Title " " .Permalink)))
   }}
   {{ if site.Params.reorderShares }}
     {{ $shares = site.Params.reorderShares }}
   {{ end }}
   {{ range $shares }}
+    {{ $label := T "shareOn" (dict "Platform" (index $shareTitles .)) }}
     <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
       href="{{ index $shareLinks . }}" target="_blank" rel="noopener noreferrer"
-      title="Share on {{ index $shareTitles . }}">
-      <ion-icon class="group-hover:text-primary-content" name="logo-{{ . }}"></ion-icon>
+      title="{{ $label }}" aria-label="{{ $label }}">
+      <ion-icon class="group-hover:text-primary-content{{ if eq . "x" }} scale-90{{ end }}" name="logo-{{ . }}"></ion-icon>
     </a>
   {{ end }}
 

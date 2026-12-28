@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SteamでUNDERTALEとドキドキ文芸部(Doki Doki Literature Club!)とSUPER BUNNY MAN | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2020-06-06-steam-games-undertale-ddlc-bunny-man/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="ナイキショップ原宿の入場待ち時間が意外と長くて、ドトールで凍えそうになってる右ねじです。
+" />
+
+
+<meta name="keywords" content="ゲーム">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2020-06-06-steam-games-undertale-ddlc-bunny-man/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="SteamでUNDERTALEとドキドキ文芸部(Doki Doki Literature Club!)とSUPER BUNNY MAN">
+  <meta property="og:description" content="ナイキショップ原宿の入場待ち時間が意外と長くて、ドトールで凍えそうになってる右ねじです。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-06-06T16:20:31+09:00">
+    <meta property="article:modified_time" content="2020-06-06T16:20:31+09:00">
+
+
+
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="SteamでUNDERTALEとドキドキ文芸部(Doki Doki Literature Club!)とSUPER BUNNY MAN">
+  <meta name="twitter:description" content="ナイキショップ原宿の入場待ち時間が意外と長くて、ドトールで凍えそうになってる右ねじです。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="SteamでUNDERTALEとドキドキ文芸部(Doki Doki Literature Club!)とSUPER BUNNY MAN">
+  <meta itemprop="description" content="ナイキショップ原宿の入場待ち時間が意外と長くて、ドトールで凍えそうになってる右ねじです。">
+  <meta itemprop="datePublished" content="2020-06-06T16:20:31+09:00">
+  <meta itemprop="dateModified" content="2020-06-06T16:20:31+09:00">
+  <meta itemprop="wordCount" content="58">
+  <meta itemprop="keywords" content="ゲーム">
+
+      <header>
+        <h1 itemprop="headline">SteamでUNDERTALEとドキドキ文芸部(Doki Doki Literature Club!)とSUPER BUNNY MAN</h1>
+        <div class="text-sm">
+          
+            Saturday, June 6, 2020
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Saturday, June 6, 2020
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=Steam%E3%81%A7UNDERTALE%E3%81%A8%E3%83%89%E3%82%AD%E3%83%89%E3%82%AD%E6%96%87%E8%8A%B8%E9%83%A8%28Doki&#43;Doki&#43;Literature&#43;Club%21%29%E3%81%A8SUPER&#43;BUNNY&#43;MAN&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-06-06-steam-games-undertale-ddlc-bunny-man%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-06-06-steam-games-undertale-ddlc-bunny-man%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=Steam%E3%81%A7UNDERTALE%E3%81%A8%E3%83%89%E3%82%AD%E3%83%89%E3%82%AD%E6%96%87%E8%8A%B8%E9%83%A8%28Doki&#43;Doki&#43;Literature&#43;Club%21%29%E3%81%A8SUPER&#43;BUNNY&#43;MAN&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-06-06-steam-games-undertale-ddlc-bunny-man%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>ナイキショップ原宿の入場待ち時間が意外と長くて、ドトールで凍えそうになってる右ねじです。</p>
+<p>ナイキジャパンのLINEを友達登録して、整理券を発行すれば、入場できる時間に通知をくれるので、</p>
+<p>お店の付近にいた人数（5〜6人しかいなかった）の何倍もの人が多分待っているのだろう。ナイキの人気なめてました。</p>
+<p>ここ最近はPS4のゲームからは離れていました。アンチャーテッド を1~3までやって、さああとは4だけだと思った途端、</p>
+<p>「これまではPS3だったからアクションも戦闘もなんとかなってたけど、PS4だし難しくなってそう」</p>
+<p>という気がして…アンチャーテッド 4に向かい合えてません。</p>
+<p>一回FF14(PS4)もやってみたけど、MMORPGってしっかりハマるまで**起動するのダルくないですか？**僕は本当にそういう、毎日こつこつやるのが苦手なんだな。</p>
+<p>そんな二重のしがらみから目を背けるように、Steamで名作と言われるゲームを遊びました。</p>
+<h3 id="undertale">UNDERTALE</h3>
+<p><a href="https://www.youtube.com/watch?v=gztfIpr4D1o" target="_blank">https://www.youtube.com/watch?v=gztfIpr4D1o</a></p>
+<p>地下に広がるモンスターの世界に迷い込んだニンゲンの主人公が、可愛いモンスターと仲良くなったり戦ったりしながら地上のニンゲンの世界を目指すRPG。</p>
+<p>もうこれはアホほどプレイ動画上がってるので、エンディングが何パターンあるかもどういうエンディングになるかも調べれば出てきます。</p>
+<p>僕もなんなら、でんぱ組.inc古川未鈴さんのTwitchチャンネルで多分ぜんぶ見た。</p>
+<p>だからしゃべって良いよね。</p>
+<p>このゲーム、「RPGをハックする」世界観が満載で面白かった。「たたかう」を選んで攻撃するにしても、タイミングよくボタンを押すことでダメージの量が変化するし、敵の攻撃も当たった/かわしたではなく、プレイヤーが自分で操作して、攻撃を避けることができる。</p>
+<p>たたかう以外の選択肢として「こうどう」を選ぶと、モンスターによって話しかけたり撫でたり、どんなコミュニケーションをとるかを選択することができる。その選択によってはモンスターがたたかう気を失い、「みのがす」ことができるようになる。傷つけたくないと思ったら攻撃せず、交渉してたたかいを終わらせられる。</p>
+<p>敵モンスターを攻撃して倒せばRPGとしては当然ながら、EXPがもらえてLVが上がる。</p>
+<p>そして戦闘後に画面に表示されるその項目がどういう意味を持つのかは、物語終盤に明らかになる。</p>
+<p>僕はRPGをプレイする時、敵モンスターは攻撃するか逃げるかしか選択肢がないと思っている。大抵のRPGではモンスターと対話・説得する手段はなく、主人公パーティの経験値の種か、ストーリー進行上の壁でしかないからだ。プレイヤーは主人公たちのレベルを上げて強化し、新しい技を覚えさせて次の戦闘を有利に進められるようにする作業を繰り返す。それがRPGの基本。ポケットモンスターやドラゴンクエストモンスターズのように、敵モンスターを味方に引き入れることができるゲームはむしろ珍しい方だと思う。</p>
+<p>UNDERTALEのモンスターは「敵モンスター」ではない。ほぼ全てのモンスターと意思が通じ、説得が可能なのだから、はっきり言ってしまうけど敵じゃない。</p>
+<p>一番最初に登場し戦闘になるモンスター「フラウィ」が悪意の塊みたいな奴だから勘違いするけど、モンスターと遭遇する時に現れる、僕が戦闘画面だと思っていたあの画面も、おそらく「戦闘画面」ではないんだ。</p>
+<p>この世界ではモンスターは意思が通じ、可愛げと思いやりがあるやつばっかりだ。住んでいる場所と見た目と食べるものが少し違うだけで、現実世界で言う「別の国の人」程度の感覚だ。だから僕が思うに戦闘画面のようなものは、僕らが誰かに出会った時に、話しかけるかどうかを考えたりする、その選択の画面なんだって、今は思う。</p>
+<p>それがわかってたら、ただ出会っただけのモンスターにいきなり攻撃をしかけたりはしない。</p>
+<p>ただそれだけのことだ。</p>
+<p>僕はこの「めっちゃ攻撃することも、めっちゃ説得していくこともできるゲーム」で、とりあえず1周クリアしよ〜と思ってひたすらモンスターを倒して回った。だっていきなり友好的に進めたら、いざ倒さないといけない時に困るじゃん。そしたらクリア後、1周目では戦闘にならないサンズというモンスターから、彼の弟を殺したことを責められた。</p>
+<p>そりゃそうだ。</p>
+<p>まぁでもどんなに可愛くて話が通じるとはいえ、自分の目的のために退けなければならないことはありますから、これも一つの人生ということでお許しください。</p>
+<h3 id="ドキドキ文芸部doki-doki-literature-club">ドキドキ文芸部(Doki Doki Literature Club!)</h3>
+<p><a href="https://www.youtube.com/watch?v=3VxAmzVJwk4" target="_blank">https://www.youtube.com/watch?v=3VxAmzVJwk4</a></p>
+<p>衝撃的な描写・シーンがあるためプレイ・視聴はお勧めしません。と一応言っておきます。</p>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">Doki-Doki Literature Club!という無料のギャルゲーのシステム斬新すぎん？詩を書くときにヒロインに刺さる単語を選ぶと、それによってストーリー分岐するんだけど…しかもそのヒロインに絶賛してもらえるという <a href="https://t.co/UbsKioGfRl">pic.twitter.com/UbsKioGfRl</a></p>&mdash; 右ねじ (@Rightscrew) <a href="https://x.com/Rightscrew/status/1266936038787670017?ref_src=twsrc%5Etfw">May 31, 2020</a></blockquote>
+
+<script defer src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+<p>ギャルゲーをそこそこやった自負がある身としては、上記ツイートがポジティブ要素でした。</p>
+<p>要するに「これがゲームであると気づいたキャラクターがゲームのシステムに介入する」恋愛ゲームで、たまたま登場キャラクター全員の癖が強いために、介入によって悲惨な最期を遂げるキャラが続出する。やってることとしては今流行の異世界転生ものに近い気がする。</p>
+<p>ストーリーはあまり印象に残ってないけど、これが文芸部だからこそ、自分たちが物語の中の存在であると気づくのかなぁとは思った。ギミックの面白さが強すぎるので、話としてはそんなに何日も過ごさず周回できて本当によかった。</p>
+<p>Youtubeでライブ配信しながらプレイしていたら、途中で「不適切なコンテンツ」として配信BANされたのが面白かった。</p>
+<h3 id="super-bunny-man">SUPER BUNNY MAN</h3>
+<p><a href="https://www.youtube.com/watch?v=y4Idl4ZD0d4" target="_blank">https://www.youtube.com/watch?v=y4Idl4ZD0d4</a></p>
+<p>VTuberの戌亥とこさんがコラボ配信でやってたので買ってみた。一人で進めるのも僕にはかなり難しかったので、二人ともクリアしないといけないPartyモードの難易度はさらに高いだろうなと思った。</p>
+<p>OPでBUNNY MANが踊ってる時のBGMが一番好きだったかもしれない。</p>
+<p>多分これ以上進められないと思うのでもうやらない。</p>
+<p>まだナイキショップからお声がかからないから、一旦家に帰ります。それでは。</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

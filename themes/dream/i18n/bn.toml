@@ -7,28 +7,42 @@ caution = "সাবধান"
 
 home = "হোম"
 backToHome = "হোমে ফিরুন"
+pageNotFound = "পৃষ্ঠাটি খুঁজে পাওয়া যায়নি"
+pageNotFoundDescription = "ঠিকানাটি ভুল হতে পারে, অথবা পৃষ্ঠাটি সরানো বা মুছে ফেলা হয়ে থাকতে পারে।"
 flip = "উল্টে দিন!"
 about = "পরিচিতি"
 search = "অনুসন্ধান"
 prevPage = "আগের পৃষ্ঠা"
 nextPage = "পরের পৃষ্ঠা"
+moreNavigationOptions = "আরও নেভিগেশন বিকল্প"
+breadcrumb = "নেভিগেশন পথ"
 
 archives = "আর্কাইভ"
 allCategories = "সব বিভাগ"
 allTags = "সব ট্যাগ"
+categories = "বিভাগ"
+tags = "ট্যাগ"
 
 minuteRead = " মিনিটে পড়া যাবে"
 updatedAt = "আপডেট করা হয়েছে"
 socialLinks = "সামাজিক যোগাযোগের লিংক"
+email = "ইমেইল"
+shareOn = "{{ .Platform }}-এ শেয়ার করুন"
+resetDiagramZoom = "ডায়াগ্রামের জুম রিসেট করুন"
+resetZoom = "জুম রিসেট করুন"
+footerPoweredBy = "{{ .Hugo }} দিয়ে তৈরি, {{ .Dream }} থিমে সাজানো।"
+selectLightMode = "হালকা মোড ব্যবহার করুন"
+selectDarkMode = "গাঢ় মোড ব্যবহার করুন"
+selectSystemMode = "সিস্টেমের সেটিংস অনুসরণ করুন"
 
 [article]
-one = "1টি নিবন্ধ"
+one = "{{ .Count }}টি নিবন্ধ"
 other = "{{ .Count }}টি নিবন্ধ"
 
 [category]
-one = "1টি বিভাগ"
+one = "{{ .Count }}টি বিভাগ"
 other = "{{ .Count }}টি বিভাগ"
 
 [tag]
-one = "1টি ট্যাগ"
+one = "{{ .Count }}টি ট্যাগ"
 other = "{{ .Count }}টি ট্যাগ"

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja-jp"
   x-data
-  :class="$store.darkMode.isDark() ? 'dark' : 'light'"
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
   :data-theme="$store.darkMode.theme()">
   <head>
     <meta charset="UTF-8">
@@ -9,17 +9,30 @@
     <title>冷蔵庫 | 右ねじの法則 -それ、いいね。-</title>
 
     
+  
+
+    
+
+
+
+  
 
 <link rel="canonical" href="https://www.rightscrew.com/tags/%E5%86%B7%E8%94%B5%E5%BA%AB/" />
 
 
 
+
+
 <meta name="author" content="右ねじ" />
+
 <meta name="description" content="" />
 
 
 
+
 <meta name="generator" content="Hugo 0.158.0">
+
+
 
 
 <meta property="og:url" content="https://www.rightscrew.com/tags/%E5%86%B7%E8%94%B5%E5%BA%AB/">
@@ -59,9 +72,10 @@
         const theme = isDark ? window.darkTheme : window.lightTheme
 
         document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
       })()
     </script>
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.15.12/dist/cdn.min.js" integrity="sha256-V7N9fK6aJ9ll/a5K3MhEJF39xAfmVa7oXc//OggDaj8=" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
   </head>
 
   <body x-data="{
@@ -76,16 +90,22 @@
   <div class="container flex justify-between px-4">
   
     <section class="flex items-center gap-2">
-      <div class="avatar cursor-pointer hover:avatar-online" @click="flip = !flip" title="Flip it!">
-        <div class="w-12 h-12 rounded-full select-none">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
           <img src="/logo.png" alt="右ねじの法則" />
-        </div>
-      </div>
+        </span>
+      
+      </button>
+      
 
       
       <div>
         
-        <a href="https://www.rightscrew.com/" class="text-lg font-semibold cursor-pointer">
+        <a href="/" class="text-lg font-semibold cursor-pointer">
           右ねじの法則
         </a>
         
@@ -99,11 +119,28 @@
     
     
 
+    
+
     <div class="dropdown dropdown-end sm:hidden">
-      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="Select an option">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
         <ion-icon name="menu" class="text-2xl"></ion-icon>
       </div>
       <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
         
 
 
@@ -112,10 +149,8 @@
 
 
 
-<li>
-  <div role="link" tabindex="0" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" title="About">
-    <ion-icon name="information-circle"></ion-icon>About</div>
-</li>
+        
+        
 
 
 
@@ -123,24 +158,8 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        
+        
 <li>
   <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
     <ion-icon name="archive"></ion-icon>
@@ -149,8 +168,8 @@
 </li>
 
 
-
-
+        
+        
 <li>
   <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
     <ion-icon name="grid"></ion-icon>
@@ -159,8 +178,8 @@
 </li>
 
 
-
-
+        
+        
 <li>
   <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
     <ion-icon name="pricetags"></ion-icon>
@@ -169,10 +188,7 @@
 </li>
 
 
-
-
-
-
+        
       </ul>
     </div>
     <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
@@ -183,8 +199,7 @@
 
 
 
-
-<div role="link" tabindex="0" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" title="About">About</div>
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
 
 
 
@@ -232,8 +247,6 @@
       
 
       
-
-      
     </section>
   </div>
 </nav>
@@ -241,568 +254,46 @@
 
     <div class="flip-container" :class="{ 'flip-it': flip }">
       <div class="flipper">
-        <div class="front">
+        <div class="front" :inert="flip">
           <div class="container">
             
-
-
-<div class="flex flex-col md:flex-row mt-4">
-
-  <div class="md:basis-[200px] lg:basis-[300px] p-4 prose dark:prose-invert">
-    <h1 class="text-2xl">冷蔵庫</h1>
-    <p class="text-sm">1 article</p>
-    <div class="flex flex-wrap gap-4 mt-6">
-      
-
-      
-      
-      <a href="/tags/4k%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC/" class="badge h-6 no-underline hover:badge-primary">
-        4Kモニター
-      </a>
-      
-      
-      
-      <a href="/tags/adobe-premiere-pro/" class="badge h-6 no-underline hover:badge-primary">
-        Adobe Premiere Pro
-      </a>
-      
-      
-      
-      <a href="/tags/alienware/" class="badge h-6 no-underline hover:badge-primary">
-        Alienware
-      </a>
-      
-      
-      
-      <a href="/tags/alienwarem15/" class="badge h-6 no-underline hover:badge-primary">
-        ALIENWAREm15
-      </a>
-      
-      
-      
-      <a href="/tags/alienwarex14/" class="badge h-6 no-underline hover:badge-primary">
-        Alienwarex14
-      </a>
-      
-      
-      
-      <a href="/tags/alienware%E4%BD%93%E9%A8%93%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC/" class="badge h-6 no-underline hover:badge-primary">
-        ALIENWARE体験モニター
-      </a>
-      
-      
-      
-      <a href="/tags/amd/" class="badge h-6 no-underline hover:badge-primary">
-        AMD
-      </a>
-      
-      
-      
-      <a href="/tags/amebaownd/" class="badge h-6 no-underline hover:badge-primary">
-        Amebaownd
-      </a>
-      
-      
-      
-      <a href="/tags/android/" class="badge h-6 no-underline hover:badge-primary">
-        Android
-      </a>
-      
-      
-      
-      <a href="/tags/aws/" class="badge h-6 no-underline hover:badge-primary">
-        AWS
-      </a>
-      
-      
-      
-      <a href="/tags/beautifulhugo/" class="badge h-6 no-underline hover:badge-primary">
-        Beautifulhugo
-      </a>
-      
-      
-      
-      <a href="/tags/blog/" class="badge h-6 no-underline hover:badge-primary">
-        Blog
-      </a>
-      
-      
-      
-      <a href="/tags/copilot&#43;pc/" class="badge h-6 no-underline hover:badge-primary">
-        Copilot&#43;PC
-      </a>
-      
-      
-      
-      <a href="/tags/dell/" class="badge h-6 no-underline hover:badge-primary">
-        DELL
-      </a>
-      
-      
-      
-      <a href="/tags/dellmobileconnect/" class="badge h-6 no-underline hover:badge-primary">
-        Dellmobileconnect
-      </a>
-      
-      
-      
-      <a href="/tags/editnote/" class="badge h-6 no-underline hover:badge-primary">
-        Editnote
-      </a>
-      
-      
-      
-      <a href="/tags/ff14/" class="badge h-6 no-underline hover:badge-primary">
-        FF14
-      </a>
-      
-      
-      
-      <a href="/tags/ffxivfanfes/" class="badge h-6 no-underline hover:badge-primary">
-        FFXIVFanFes
-      </a>
-      
-      
-      
-      <a href="/tags/gadget/" class="badge h-6 no-underline hover:badge-primary">
-        Gadget
-      </a>
-      
-      
-      
-      <a href="/tags/githubpages/" class="badge h-6 no-underline hover:badge-primary">
-        Githubpages
-      </a>
-      
-      
-      
-      <a href="/tags/index/" class="badge h-6 no-underline hover:badge-primary">
-        Index
-      </a>
-      
-      
-      
-      <a href="/tags/inspiron11/" class="badge h-6 no-underline hover:badge-primary">
-        Inspiron11
-      </a>
-      
-      
-      
-      <a href="/tags/inspiron14/" class="badge h-6 no-underline hover:badge-primary">
-        Inspiron14
-      </a>
-      
-      
-      
-      <a href="/tags/instagram/" class="badge h-6 no-underline hover:badge-primary">
-        Instagram
-      </a>
-      
-      
-      
-      <a href="/tags/intel-core-ultra-series-2/" class="badge h-6 no-underline hover:badge-primary">
-        Intel Core Ultra Series 2
-      </a>
-      
-      
-      
-      <a href="/tags/intelcoreultra/" class="badge h-6 no-underline hover:badge-primary">
-        IntelCoreUltra
-      </a>
-      
-      
-      
-      <a href="/tags/japannext/" class="badge h-6 no-underline hover:badge-primary">
-        JAPANNEXT
-      </a>
-      
-      
-      
-      <a href="/tags/jn-27ib120q-h-c6/" class="badge h-6 no-underline hover:badge-primary">
-        JN-27iB120Q-H-C6
-      </a>
-      
-      
-      
-      <a href="/tags/jn-vcg30202wfhdr-n/" class="badge h-6 no-underline hover:badge-primary">
-        JN-VCG30202WFHDR-N
-      </a>
-      
-      
-      
-      <a href="/tags/killercontrolcenter/" class="badge h-6 no-underline hover:badge-primary">
-        Killercontrolcenter
-      </a>
-      
-      
-      
-      <a href="/tags/motorola/" class="badge h-6 no-underline hover:badge-primary">
-        Motorola
-      </a>
-      
-      
-      
-      <a href="/tags/newinspiron13/" class="badge h-6 no-underline hover:badge-primary">
-        NewInspiron13
-      </a>
-      
-      
-      
-      <a href="/tags/newxps%E4%BD%93%E9%A8%93%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC/" class="badge h-6 no-underline hover:badge-primary">
-        NewXPS体験モニター
-      </a>
-      
-      
-      
-      <a href="/tags/otell/" class="badge h-6 no-underline hover:badge-primary">
-        Otell
-      </a>
-      
-      
-      
-      <a href="/tags/pc%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC/" class="badge h-6 no-underline hover:badge-primary">
-        PCスピーカー
-      </a>
-      
-      
-      
-      <a href="/tags/python-3-%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AA%8D%E5%AE%9A%E3%83%87%E3%83%BC%E3%82%BF%E5%88%86%E6%9E%90%E8%A9%A6%E9%A8%93/" class="badge h-6 no-underline hover:badge-primary">
-        Python 3 エンジニア認定データ分析試験
-      </a>
-      
-      
-      
-      <a href="/tags/python%E8%A9%A6%E9%A8%93/" class="badge h-6 no-underline hover:badge-primary">
-        Python試験
-      </a>
-      
-      
-      
-      <a href="/tags/razr/" class="badge h-6 no-underline hover:badge-primary">
-        Razr
-      </a>
-      
-      
-      
-      <a href="/tags/ryzen/" class="badge h-6 no-underline hover:badge-primary">
-        Ryzen
-      </a>
-      
-      
-      
-      <a href="/tags/snapdragon/" class="badge h-6 no-underline hover:badge-primary">
-        Snapdragon
-      </a>
-      
-      
-      
-      <a href="/tags/vtuber/" class="badge h-6 no-underline hover:badge-primary">
-        VTuber
-      </a>
-      
-      
-      
-      <a href="/tags/xps13/" class="badge h-6 no-underline hover:badge-primary">
-        XPS13
-      </a>
-      
-      
-      
-      <a href="/tags/xps13plus/" class="badge h-6 no-underline hover:badge-primary">
-        XPS13PLUS
-      </a>
-      
-      
-      
-      <a href="/tags/xps14/" class="badge h-6 no-underline hover:badge-primary">
-        XPS14
-      </a>
-      
-      
-      
-      <a href="/tags/xps15/" class="badge h-6 no-underline hover:badge-primary">
-        XPS15
-      </a>
-      
-      
-      
-      <a href="/tags/xps17/" class="badge h-6 no-underline hover:badge-primary">
-        XPS17
-      </a>
-      
-      
-      
-      <a href="/tags/xps%E4%BD%93%E9%A8%93%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC/" class="badge h-6 no-underline hover:badge-primary">
-        XPS体験モニター
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%82%A2%E3%83%B3%E3%83%90%E3%82%B5%E3%83%80%E3%83%BC/" class="badge h-6 no-underline hover:badge-primary">
-        アンバサダー
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9%E3%83%AF%E3%82%A4%E3%83%89%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC/" class="badge h-6 no-underline hover:badge-primary">
-        ウルトラワイドモニター
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%86%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3/" class="badge h-6 no-underline hover:badge-primary">
-        エクステンション
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%81%8A%E8%8F%93%E5%AD%90%E4%BD%9C%E3%82%8A/" class="badge h-6 no-underline hover:badge-primary">
-        お菓子作り
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%82%AB%E3%83%A1%E3%83%A9/" class="badge h-6 no-underline hover:badge-primary">
-        カメラ
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%82%AB%E3%83%AC%E3%83%BC/" class="badge h-6 no-underline hover:badge-primary">
-        カレー
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%82%AF%E3%83%A9%E3%83%95%E3%82%A1%E3%83%B3/" class="badge h-6 no-underline hover:badge-primary">
-        クラファン
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC/" class="badge h-6 no-underline hover:badge-primary">
-        ゲーミングモニター
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88/" class="badge h-6 no-underline hover:badge-primary">
-        サポート
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88/" class="badge h-6 no-underline hover:badge-primary">
-        ショートショート
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%83%81%E3%83%A7%E3%82%B3%E3%83%AC%E3%83%BC%E3%83%88/" class="badge h-6 no-underline hover:badge-primary">
-        チョコレート
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4/" class="badge h-6 no-underline hover:badge-primary">
-        ディスプレイ
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%83%87%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%90%E3%82%B5%E3%83%80%E3%83%BC/" class="badge h-6 no-underline hover:badge-primary">
-        デルアンバサダー
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%83%87%E3%83%AB%E3%81%A7dazn/" class="badge h-6 no-underline hover:badge-primary">
-        デルでDAZN
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%81%AB%E3%81%98%E3%81%95%E3%82%93%E3%81%98/" class="badge h-6 no-underline hover:badge-primary">
-        にじさんじ
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%83%8F%E3%82%A4%E3%82%A8%E3%83%B3%E3%83%89%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC/" class="badge h-6 no-underline hover:badge-primary">
-        ハイエンドモニター
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3/" class="badge h-6 no-underline hover:badge-primary">
-        パソコン
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%83%90%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3%E3%83%87%E3%83%BC/" class="badge h-6 no-underline hover:badge-primary">
-        バレンタインデー
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%83%93%E3%83%BC%E3%83%B3%E3%83%88%E3%82%A5%E3%83%90%E3%83%BC/" class="badge h-6 no-underline hover:badge-primary">
-        ビーントゥバー
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E7%B4%8D%E7%A8%8E/" class="badge h-6 no-underline hover:badge-primary">
-        ふるさと納税
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0/" class="badge h-6 no-underline hover:badge-primary">
-        モニターアーム
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC/" class="badge h-6 no-underline hover:badge-primary">
-        モバイルモニター
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%82%84%E3%82%89%E3%81%8B%E3%81%97%E3%83%AA%E3%82%AB%E3%83%90%E3%83%AA/" class="badge h-6 no-underline hover:badge-primary">
-        やらかしリカバリ
-      </a>
-      
-      
-      
-      <a href="/tags/%E3%83%AF%E3%83%BC%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/" class="badge h-6 no-underline hover:badge-primary">
-        ワーケーション
-      </a>
-      
-      
-      
-      <a href="/tags/%E4%B8%89%E5%B3%B6/" class="badge h-6 no-underline hover:badge-primary">
-        三島
-      </a>
-      
-      
-      
-      <a href="/tags/%E4%BF%AE%E7%90%86%E6%89%8B%E9%85%8D%E3%83%AC%E3%83%9D/" class="badge h-6 no-underline hover:badge-primary">
-        修理手配レポ
-      </a>
-      
-      
-      
-      <span class="badge h-6 badge-primary">
-        冷蔵庫
-      </span>
-      
-      
-      
-      <a href="/tags/%E5%A3%81%E6%8E%9B%E3%81%91/" class="badge h-6 no-underline hover:badge-primary">
-        壁掛け
-      </a>
-      
-      
-      
-      <a href="/tags/%E5%BA%A7%E8%AB%87%E4%BC%9A/" class="badge h-6 no-underline hover:badge-primary">
-        座談会
-      </a>
-      
-      
-      
-      <a href="/tags/%E6%96%B0%E8%A3%BD%E5%93%81%E7%99%BA%E8%A1%A8%E4%BC%9A/" class="badge h-6 no-underline hover:badge-primary">
-        新製品発表会
-      </a>
-      
-      
-      
-      <a href="/tags/%E6%97%85%E8%A1%8C/" class="badge h-6 no-underline hover:badge-primary">
-        旅行
-      </a>
-      
-      
-      
-      <a href="/tags/%E6%97%A5%E5%85%89%E5%B8%82/" class="badge h-6 no-underline hover:badge-primary">
-        日光市
-      </a>
-      
-      
-      
-      <a href="/tags/%E6%9D%A5%E6%A0%96%E5%A4%8F%E8%8A%BD/" class="badge h-6 no-underline hover:badge-primary">
-        来栖夏芽
-      </a>
-      
-      
-      
-      <a href="/tags/%E6%A9%9F%E6%9D%90/" class="badge h-6 no-underline hover:badge-primary">
-        機材
-      </a>
-      
-      
-      
-      <a href="/tags/%E6%B9%AF%E8%A5%BF%E5%B7%9D%E6%B8%A9%E6%B3%89/" class="badge h-6 no-underline hover:badge-primary">
-        湯西川温泉
-      </a>
-      
-      
-      
-      <a href="/tags/%E7%86%B1%E5%B7%9D%E6%B8%A9%E6%B3%89/" class="badge h-6 no-underline hover:badge-primary">
-        熱川温泉
-      </a>
-      
-      
-      
-      <a href="/tags/%E8%80%83%E5%AF%9F/" class="badge h-6 no-underline hover:badge-primary">
-        考察
-      </a>
-      
-      
-      
-      <a href="/tags/%E9%8F%91%E6%9C%A8%E3%82%8D%E3%81%93ss%E4%BA%BA%E7%8B%BC/" class="badge h-6 no-underline hover:badge-primary">
-        鏑木ろこSS人狼
-      </a>
-      
-      
-      
-      <a href="/tags/%E9%9B%BB%E5%8B%95%E3%82%A2%E3%82%B7%E3%82%B9%E3%83%88%E8%87%AA%E8%BB%A2%E8%BB%8A/" class="badge h-6 no-underline hover:badge-primary">
-        電動アシスト自転車
-      </a>
-      
-      
-      
-      <a href="/tags/%E9%AC%BC%E6%80%92%E5%B7%9D%E6%B8%A9%E6%B3%89/" class="badge h-6 no-underline hover:badge-primary">
-        鬼怒川温泉
-      </a>
-      
-      
-      
-      <a href="/tags/%E9%BB%9B%E7%81%B0/" class="badge h-6 no-underline hover:badge-primary">
-        黛灰
-      </a>
-      
-      
-    </div>
-  </div>
   
-  <div class="divider divider-vertical md:divider-horizontal px-4 md:px-0"></div>
-  
-  <div class="flex-1">
-    
 
-    
-      <div class="dream-grid">
+
+<main>
+
+  <header class="p-4">
+    <nav class="breadcrumbs text-sm text-base-content/75" aria-label="Breadcrumb">
+      <ol class="flex-wrap gap-y-1 whitespace-normal">
+        <li><a href="/">Home</a></li>
         
-          <div class="w-full md:w-1/2 lg:w-1/3 p-4 dream-column">
-            <div class="card bg-base-100 hover:bg-base-content/10 shadow-xl cursor-pointer dark:border dark:border-base-content/30">
+        
+        <li><a href="/tags/">All Tags</a></li>
+        
+        <li class="wrap-anywhere" aria-current="page">冷蔵庫</li>
+      </ol>
+    </nav>
+    <div class="flex flex-wrap items-baseline gap-x-4 gap-y-2">
+      <h1 class="text-2xl font-bold wrap-anywhere">冷蔵庫</h1>
+      <p class="text-sm text-base-content/75">1 article</p>
+    </div>
+    
+  </header>
+  <div>
+    
+
+    
+    <div class="dream-grid">
+      
+        <div class="w-full md:w-1/2 lg:w-1/3 p-4 dream-column">
+          <div class="card bg-base-100 hover:bg-base-content/10 shadow-xl cursor-pointer dark:border dark:border-base-content/30">
   
   <figure>
     
     
     <picture>
-      <source srcset="/images/default3_hu_91f2ca880e32054b.webp" type="image/webp" />
-      <img src="/images/default3.jpg" alt="/images/default3.jpg" />
+      <source srcset="/images/default1_hu_72bf42c2b515f50e.webp" type="image/webp" />
+      <img src="/images/default1.jpg" alt="/images/default1.jpg" width="640" height="512" />
     </picture>
     
   </figure>
@@ -815,7 +306,7 @@
 
     <p class="date text-base-content/60">
       
-        Friday, Jan 1, 2021
+        Friday, January 1, 2021
       
     </p>
 
@@ -839,21 +330,21 @@
       
 
       <div class="flex items-center">
-        <ion-icon name="time" class="mr-1"></ion-icon>
+        <ion-icon name="time" class="me-1"></ion-icon>
         <span>1 minute read</span>
       </div>
     </div>
   </div>
 </div>
 
-          </div>
-        
-      </div>
+        </div>
+      
+    </div>
     
 
     
   </div>
-</div>
+</main>
 
 
 
@@ -868,21 +359,22 @@
   
 
   
+  
+  
   <p class="text-sm">
     🌱
     <span class="text-base-content/60">
-      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme
-      <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.</span
-    >
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
   </p>
   
 </div>
 
   <div
   x-data="{ icons: [
-    { name: 'sunny', status: 'n' },
-    { name: 'moon', status: 'y' },
-    { name: 'desktop', status: 'auto' }
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
   ] }"
   class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
 >
@@ -890,7 +382,7 @@
     <div
       role="button"
       tabindex="0"
-      :aria-label="'Select ' + icon.name + ' mode'"
+      :aria-label="icon.label"
       class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
       :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
       @click="$store.darkMode.toggle(icon.status)"
@@ -910,8 +402,7 @@
           </div>
         </div>
         
-        <div class="back" data-nosnippet>
-        
+        <div class="back" inert :inert="!flip" data-nosnippet>
           <div class="container">
             
               <div class="dream-grid dream-grid-about">
@@ -1013,8 +504,6 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
   
 
   
-
-  
 </div>
 
             
@@ -1030,21 +519,22 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
   
 
   
+  
+  
   <p class="text-sm">
     🌱
     <span class="text-base-content/60">
-      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme
-      <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.</span
-    >
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
   </p>
   
 </div>
 
   <div
   x-data="{ icons: [
-    { name: 'sunny', status: 'n' },
-    { name: 'moon', status: 'y' },
-    { name: 'desktop', status: 'auto' }
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
   ] }"
   class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
 >
@@ -1052,7 +542,7 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
     <div
       role="button"
       tabindex="0"
-      :aria-label="'Select ' + icon.name + ' mode'"
+      :aria-label="icon.label"
       class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
       :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
       @click="$store.darkMode.toggle(icon.status)"
@@ -1071,6 +561,7 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
 
           </div>
         </div>
+        
       </div>
     </div>
 
@@ -1121,6 +612,6 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
       </script>
     
 
-    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.0.13/dist/ionicons/ionicons.esm.js" integrity="sha256-46Vf2l/aX0tBSf2YXcaYMxF7JVJl30zn8Y9L9zZNXMA=" crossorigin="anonymous"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
   </body>
 </html>

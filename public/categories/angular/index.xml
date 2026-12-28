@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Angular on 右ねじの法則 -それ、いいね。-</title>
+    <link>https://www.rightscrew.com/categories/angular/</link>
+    <description>Recent content in Angular on 右ねじの法則 -それ、いいね。-</description>
+    <generator>Hugo</generator>
+    <language>ja-jp</language>
+    <lastBuildDate>Fri, 05 Jul 2019 11:28:51 +0900</lastBuildDate>
+    <atom:link href="https://www.rightscrew.com/categories/angular/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Windows機でAngularアプリのビルド環境を構築する(Node.js,npm,angularcliのインストール)</title>
+      <link>https://www.rightscrew.com/posts/2019-07-05-windows-angular-build-environment/</link>
+      <pubDate>Fri, 05 Jul 2019 11:28:51 +0900</pubDate>
+      <guid>https://www.rightscrew.com/posts/2019-07-05-windows-angular-build-environment/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://www.rightscrew.com/images/wordpress-36a258115d787b1c2284.png&#34;&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

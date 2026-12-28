@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>徒歩で、ひとりで、山手線一周 | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2018-10-03-walk-yamanote-line/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="このブログはどこの誰でもない僕が日々いろんな欲望に負け続け、意志薄弱な自己を笑いながら楽しかったとノスタルジーに浸る、でもamebaowndだから体裁は整ってる、いわば下水道です。
+" />
+
+
+<meta name="keywords" content="レポ,スポーツ,旅レポ,日常">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2018-10-03-walk-yamanote-line/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="徒歩で、ひとりで、山手線一周">
+  <meta property="og:description" content="このブログはどこの誰でもない僕が日々いろんな欲望に負け続け、意志薄弱な自己を笑いながら楽しかったとノスタルジーに浸る、でもamebaowndだから体裁は整ってる、いわば下水道です。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2018-10-03T22:58:18+09:00">
+    <meta property="article:modified_time" content="2018-10-03T22:58:18+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-fb8c7969b6a751a36f3f.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-28c2ee619a6c3888011b.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-e116ec442b9be66fc4c7.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-e248c05fbefe87b30592.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-3fb34608086dd2f4f6c9.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-d0609c69bfba17e7d0fc.jpg">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-fb8c7969b6a751a36f3f.jpg">
+  <meta name="twitter:title" content="徒歩で、ひとりで、山手線一周">
+  <meta name="twitter:description" content="このブログはどこの誰でもない僕が日々いろんな欲望に負け続け、意志薄弱な自己を笑いながら楽しかったとノスタルジーに浸る、でもamebaowndだから体裁は整ってる、いわば下水道です。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="徒歩で、ひとりで、山手線一周">
+  <meta itemprop="description" content="このブログはどこの誰でもない僕が日々いろんな欲望に負け続け、意志薄弱な自己を笑いながら楽しかったとノスタルジーに浸る、でもamebaowndだから体裁は整ってる、いわば下水道です。">
+  <meta itemprop="datePublished" content="2018-10-03T22:58:18+09:00">
+  <meta itemprop="dateModified" content="2018-10-03T22:58:18+09:00">
+  <meta itemprop="wordCount" content="67">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-fb8c7969b6a751a36f3f.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-28c2ee619a6c3888011b.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-e116ec442b9be66fc4c7.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-e248c05fbefe87b30592.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-3fb34608086dd2f4f6c9.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-d0609c69bfba17e7d0fc.jpg">
+  <meta itemprop="keywords" content="レポ,スポーツ,旅レポ,日常">
+
+      <header>
+        <h1 itemprop="headline">徒歩で、ひとりで、山手線一周</h1>
+        <div class="text-sm">
+          
+            Wednesday, October 3, 2018
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Wednesday, October 3, 2018
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E5%BE%92%E6%AD%A9%E3%81%A7%E3%80%81%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%A7%E3%80%81%E5%B1%B1%E6%89%8B%E7%B7%9A%E4%B8%80%E5%91%A8&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2018-10-03-walk-yamanote-line%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2018-10-03-walk-yamanote-line%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E5%BE%92%E6%AD%A9%E3%81%A7%E3%80%81%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%A7%E3%80%81%E5%B1%B1%E6%89%8B%E7%B7%9A%E4%B8%80%E5%91%A8&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2018-10-03-walk-yamanote-line%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>このブログはどこの誰でもない僕が日々いろんな欲望に負け続け、意志薄弱な自己を笑いながら楽しかったとノスタルジーに浸る、でもamebaowndだから体裁は整ってる、いわば下水道です。</p>
+<p>先週は土日と仕事をしつつ、｢絶対におきられるIoT目覚まし時計｣を作ったりしていました。</p>
+<p>こんなもの個人で作るのになんの意味もない。正直ただの自己満足でしかない。</p>
+<p>でも友人らに｢こういうの作るんだ｣ってウキウキして話しちゃった。</p>
+<p>そうしてもし作らなかったらそこまでの人間になっちゃうな、と思って取り組んでみたら出来ちゃった。</p>
+<p>この｢やってみたらできちゃった｣の、えも言われぬ気持ちよさを、知って欲しい。</p>
+<p>難しいと言われているF押さえれちゃったみたいな。本気出したつもりはないのに、勝っちゃったみたいな。</p>
+<p>なろう小説でよくある｢俺またなんかやっちゃいました？笑｣的な、全てが思い通りに行くと思える全能感。</p>
+<p>酒飲むより気持ちよく酔えるよ。</p>
+<p>そんな、｢全てが上手くいった｣翌日の10/1、僕は特に予定もなくただ洗濯が終わるのを待っていました。</p>
+<p>こんなことに全能も無能もありません。ボタン押して洗剤入れて蓋をしめるだけ。洗濯が終わったら広げて干すだけ。</p>
+<p>一体どうしてしまったんだ。昨日の何もかも意のままに操れる男はどこへ行ってしまったんだ。一枚一枚シャツを広げては、虚しさが込み上げてきました。</p>
+<p>何か、なんでもいいから、一日で出来るそこそこ大変なことをしよう。</p>
+<h4 id="そうして僕は徒歩でひとりで山手線一周の旅に出ました">そうして僕は、徒歩で、ひとりで、山手線一周の旅に出ました。</h4>
+<p>★☆★徒歩で、ひとりで山手線一周をしてみよう！★☆★</p>
+<p>ルール：</p>
+<p>・乗り物に一切乗らずに、徒歩のみで山手線一周してみる</p>
+<p>・飲食のタイミング、場所は自由</p>
+<p>・途中でやめてもいい</p>
+<p>・せっかくだし山手線のなるべく外側を歩く</p>
+<p>メリット：</p>
+<p>・痩せる</p>
+<p>・話のネタになる</p>
+<p>・あんまりお金がかからない</p>
+<p>・1日でもなんとかなる</p>
+<p>・ポケモンGOの卵をめっちゃ孵化させられる</p>
+<p>デメリット：疲れる</p>
+<p>おひとり様難易度：★★★★★</p>
+<p>ググってみたら12時間はかかるだの、僕達は14時間かかりましただの出てきてしまった。</p>
+<p>選択が終わったのが10:45、家を出たのは11:00!</p>
+<p>果たして、右ねじはその日中に家に帰れたのか…！？</p>
+<p>いや普通に回りきれました。</p>
+<p>ルート：原宿駅を11:15にスタート、山手線外回り(時計回り)にまわって原宿駅22:15にゴール</p>
+<p>所要時間：11時間</p>
+<p><img src="/images/wordpress-fb8c7969b6a751a36f3f.jpg"></p>
+<p>山手線は環状線だから正円に近いんだろうと思っていたけど、実はそうじゃないと思っていたけど、思っていた以上に品川大崎五反田が南にある。</p>
+<p>そこそこ大変はそこそこ大変だったけど、ただひたすら歩いているだけだったから、思っていたほど大変ではなかった。</p>
+<p>曲がりなりにも関東民なので、山手線だけしか走ってないわけじゃないことは知ってる。だから｢次は乗換駅だから線路越えないとな〜｣くらいは考えながら歩きました。</p>
+<p>その上で！僕がハマったところランキングトップ3を発表します！！結果はこちら！！！</p>
+<p>第3位 池袋駅</p>
+<p>地上に山手線以外にも埼京線、湘南新宿ラインが通っていて、その2本は南北に通っています。</p>
+<p>山手線の外側を歩くとなると線路を超えないといけなくなりますが、面倒すぎる。</p>
+<p>駅を通り抜けて風俗街を通り抜け、明治通りにぶつかるまでは山手線の内側を歩いた方が(精神的にも)楽！</p>
+<p>第2位 田端駅</p>
+<p>これも山手線以外に京浜東北線・上野東京ラインが縦に走っていて、渡るのが正直面倒くさい…</p>
+<p>これも駒込駅あたりから内側を通って、田端駅前の横断歩道渡って西側にある大きな橋を渡っちゃった方が(精神的に)楽！！</p>
+<p>第1位 新橋駅</p>
+<p>これは最悪です。ここから浜松町まで、ぶっちゃけ分岐ないんですよ。山手線も京浜東北線もぴったり沿って走ってるから。</p>
+<p>ただ、新橋ってめちゃくちゃ車中心の街で、人が歩くのは地下かペデストリアンデッキなんですよ。</p>
+<p>気ぃ抜いて地上歩いちゃったもんだからもう大変。すぐそこに見えてるあの道路まで横断歩道がない！</p>
+<p>何度か引き返して、陸橋を渡りながら、時に早く降りすぎてまた陸橋に遭遇しながら、なんとか乗り越えました。新橋が大っ嫌いになりました。</p>
+<p><img src="/images/wordpress-28c2ee619a6c3888011b.jpg"></p>
+<p>いい運動になった…</p>
+<p>翌日会社で話したら、後輩から｢今週行こうと思ってたのに、なに先越してくれてんすか…｣って言われました。ごめんね。</p>
+<p>1ヶ月も寝かせてたなんて知らなかったから…趣味合うから好き。</p>
+<p>おもろかったもの</p>
+<p><img src="/images/wordpress-e116ec442b9be66fc4c7.jpg"></p>
+<p>中に犬がいます、的なものかと思いきや</p>
+<p><img src="/images/wordpress-e248c05fbefe87b30592.jpg"></p>
+<p>本当はなんなんだよ。</p>
+<p><img src="/images/wordpress-3fb34608086dd2f4f6c9.jpg"></p>
+<p>本当に！？</p>
+<p><img src="/images/wordpress-d0609c69bfba17e7d0fc.jpg"></p>
+<p>ネットスーパー(物理)</p>
+<p><img src="/images/wordpress-e6738c609d902d9a0efc.jpg"></p>
+<p>ローストビーフって美味しくない！！</p>
+<p><img src="/images/wordpress-fe72f2822ac735dfe795.jpg"></p>
+<p>根岸の星かと思ったら</p>
+<p><img src="/images/wordpress-f1ed4a2f2dead64755f2.jpg"></p>
+<p>滑り出した途端に絶対にコケるシステム</p>
+<p><img src="/images/wordpress-f42139a2c6717dfdc449.jpg"></p>
+<p>パンディエスタって呼ばれたい</p>
+<p>結論：楽しかったです</p>
+<p>以上</p>
+<iframe frameborder="0" marginheight="0" marginwidth="0" scrolling="no" src="https://rcm-fe.amazon-adsystem.com/e/cm?ref=qf_sp_asin_til&amp;t=rightscrew-22&amp;m=amazon&amp;o=9&amp;p=8&amp;l=as1&amp;IS2=1&amp;detail=1&amp;asins=B001F055IG&amp;linkId=54ed8aa83edc949f77ed7411ef60d2b7&amp;bc1=ffffff&amp;lt1=_blank&amp;fc1=333333&amp;lc1=0066c0&amp;bg1=ffffff&amp;f=ifr" style="width:120px;height:240px;">
+</iframe>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

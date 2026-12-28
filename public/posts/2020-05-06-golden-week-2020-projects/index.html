@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2020年のGWの成果報告 | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2020-05-06-golden-week-2020-projects/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="このGWは例年より騒々しい日が少なかった気がする右ねじです。
+" />
+
+
+<meta name="keywords" content="日常">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2020-05-06-golden-week-2020-projects/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="2020年のGWの成果報告">
+  <meta property="og:description" content="このGWは例年より騒々しい日が少なかった気がする右ねじです。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-05-06T23:43:15+09:00">
+    <meta property="article:modified_time" content="2020-05-06T23:43:15+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-78d89315d695ff06571f.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-57349485f72f3ad7fea8.jpg">
+    <meta property="og:image" content="https://img-a.udemycdn.com/course/480x270/700544_109b_2.jpg">
+    <meta property="og:image" content="https://lh3.googleusercontent.com/ZPHYzdEtMaxzaez8TiGNbHqN0aJANwbv1fq55MFLkttSm7L9lxPMc-Z8KXTOE4lGezU2sb7Gr6nJACoMp74AzRE=s0?1588772828.6">
+    <meta property="og:image" content="https://img-a.udemycdn.com/course/480x270/2170164_3e6f.jpg">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-78d89315d695ff06571f.jpg">
+  <meta name="twitter:title" content="2020年のGWの成果報告">
+  <meta name="twitter:description" content="このGWは例年より騒々しい日が少なかった気がする右ねじです。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="2020年のGWの成果報告">
+  <meta itemprop="description" content="このGWは例年より騒々しい日が少なかった気がする右ねじです。">
+  <meta itemprop="datePublished" content="2020-05-06T23:43:15+09:00">
+  <meta itemprop="dateModified" content="2020-05-06T23:43:15+09:00">
+  <meta itemprop="wordCount" content="78">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-78d89315d695ff06571f.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-57349485f72f3ad7fea8.jpg">
+  <meta itemprop="image" content="https://img-a.udemycdn.com/course/480x270/700544_109b_2.jpg">
+  <meta itemprop="image" content="https://lh3.googleusercontent.com/ZPHYzdEtMaxzaez8TiGNbHqN0aJANwbv1fq55MFLkttSm7L9lxPMc-Z8KXTOE4lGezU2sb7Gr6nJACoMp74AzRE=s0?1588772828.6">
+  <meta itemprop="image" content="https://img-a.udemycdn.com/course/480x270/2170164_3e6f.jpg">
+  <meta itemprop="keywords" content="日常">
+
+      <header>
+        <h1 itemprop="headline">2020年のGWの成果報告</h1>
+        <div class="text-sm">
+          
+            Wednesday, May 6, 2020
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Wednesday, May 6, 2020
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=2020%E5%B9%B4%E3%81%AEGW%E3%81%AE%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-05-06-golden-week-2020-projects%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-05-06-golden-week-2020-projects%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=2020%E5%B9%B4%E3%81%AEGW%E3%81%AE%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-05-06-golden-week-2020-projects%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>このGWは例年より騒々しい日が少なかった気がする右ねじです。</p>
+<p>この休みの期間に僕はどれくらいリフレッシュできたか、休めたかを振り返ってみましょう。</p>
+<p>5/1の夜</p>
+<p>ブログを2本書いた。</p>
+<p><a href="/images/wordpress-78d89315d695ff06571f.jpg"><img src="/images/wordpress-78d89315d695ff06571f.jpg"><strong>現実であつまれどうぶつの森 在宅ワーク改善と生活編</strong>どうも僕です。みなさん、自粛生活楽しんでますか？右ねじです。誰かが言ってました、「家にいるだけで人類に貢献できてる」。そう考えるとなんか少し楽しくなってきますよね。勇者は魔王を倒すために旅をするものだwww.honestdesireinc.com</a></p>
+<p><a href="/images/wordpress-57349485f72f3ad7fea8.jpg"><img src="/images/wordpress-57349485f72f3ad7fea8.jpg"><strong>現実であつまれどうぶつの森 君は一体何になりたいの編</strong>続きまして僕です。ここからめちゃくちゃ長くなりましたので分けました。右ねじです。きっと皆さんには「何がしたいのこいつ」という感情しか想起させないだろうけど、僕はむしろここからが楽しかったというパートでwww.honestdesireinc.com</a></p>
+<p>これだけ好きなものを好きなだけ買って、いろいろやったのに10万円いってなかったのは意外だった。僕は実は経済的な趣味を持っていたのかもしれない。</p>
+<p>5/2<br>
+アンチャーテッド 黄金刀と消えた船団を4時間遊ぶ。</p>
+<p>仕事に行く(夜勤)。</p>
+<p>待機時間に勉強をした。</p>
+<p><a href="https://www.udemy.com/course/kitohito0002/" target="_blank"><img src="https://img-a.udemycdn.com/course/480x270/700544_109b_2.jpg"><strong>UXデザイン講座 UXデザイン基礎入門</strong>Web、アプリを始めとする、ユーザー視点での製品開発の基本となるUXデザイン、ユーザビリティ、人間中心設計といった考え方の基礎を学ぶwww.udemy.com</a></p>
+<p><a href="https://learndigital.withgoogle.com/digitalworkshop-jp/course/digital-marketing" target="_blank"><img src="https://lh3.googleusercontent.com/ZPHYzdEtMaxzaez8TiGNbHqN0aJANwbv1fq55MFLkttSm7L9lxPMc-Z8KXTOE4lGezU2sb7Gr6nJACoMp74AzRE=s0?1588772828.6"><strong>デジタル マーケティングの基礎</strong>Interactive Advertising Bureau（IAB）公認のこの無料コースでは、デジタル マーケティングの基礎を学習します。すべて Google のトレーナーが作成した 26 のモジュールで構成されており、知識を実践に活かすための豊富な演習と実例が用意されています。learndigital.withgoogle.com</a></p>
+<p>↑Googleの方は最後に認定試験があり、80%正解していないと合格できないのだが、試験終了後に間違えたところの復習ができないのと、深夜に受講してたから内容ほぼ覚えてないのと、一度不合格になると再受験まで10時間あいだを開けないといけないため、結局4回くらい受けなおして5/6に合格した。75％→77％→77％→82%だった。</p>
+<p>5/3</p>
+<p>仕事が終わったのが午前6時、12時にはたくみと<a href="https://tabelog.com/tokyo/A1304/A130402/13060913/" target="_blank"><strong>から味処 粧</strong></a>に行く予定だったので絶対起きれないと思い、「悪いけど起きれないと思うから迎えにきて」とLINEしていたが、アラーム通り11時に起きれた。</p>
+<p>たくみはLINEみてなかった。</p>
+<p>飲み放題付き、おまかせコースで４,000円だったが、明らかに胃袋の容量を無視して食べた。孫がくるからと奮発して、刺身付きの奮発した食事を場に攻撃表示してくるグランドマザー祖母のようだった。</p>
+<p>意外なことに、そこから帰ってもあまり眠たくならず、アンチャーテッド 黄金刀と消えた船団を遊んで、LINE越しに人と夕飯を食べた。</p>
+<p>本当に、無駄にお金を使わない、正しい結論になってよかった。</p>
+<p>5/4</p>
+<p>アンチャーテッド 黄金刀と消えた船団をクリアした。</p>
+<p>今回はゾンビではないけど動きの速いゴリラみたいな敵が出てきて嫌だった。しかも実はそいつら理性失った現地住民が着ぐるみみたいなの着ていて、それがゴリラに見えていただけだった。</p>
+<p>アンチャーテッド 砂漠に眠るアトランティスをプレイした。</p>
+<p>スーパーに行った。鶏胸肉1kgと牛豚挽肉を買ってきたので、鶏胸肉は角煮っぽく煮込んで、牛豚挽肉は餃子の皮があったので餃子にした。餃子は26個できたので、10個を食べて残りは冷凍してある。あと賞味期限を過ぎた卵があったので茹で卵にして、味玉。</p>
+<p>夜だらだらしながら気づいたのだけど、さすがに髭が伸びてきた。これだけ長ければ毛抜きで抜いても痛くないだろうと抜いていたら、口の上半分が無くなった。</p>
+<p>5/5</p>
+<p>映画「JOKER」を観た。うーんなんというか、感情移入できるポイントが無かった。可哀想だとも思わないし、そういうこともあるのかもなぁと思ったくらいだった。世の中の評判がすっごく高いというか、鬱屈とするような言いっぷりだったから明るい午前中に観たんだけど、そこまで暗い？</p>
+<p>観終わってから髭の残りを抜いた。下半分もほぼ無くなったが、左側は利き手の逆なので少し抜きづらい。ちょっと残った。</p>
+<p>鶏胸肉を食べて昼寝したら、3時間ちょっと寝ていた。僕が昼間に寝れることはかなりレア。</p>
+<p>アンチャーテッド 砂漠に眠るアトランティスをプレイした。確か7割くらいのところまで行った気がする。</p>
+<p>夜、チキステと企みの相談をした。何とか手軽に無料でやろうと思っていた。</p>
+<p>5/6</p>
+<p>朝マック終了まで8分というところから購入間に合った。</p>
+<p>Googleデータマーケティングの基礎にやっと合格した。その勢いのまま、次の勉強を始めた。</p>
+<p><a href="https://www.udemy.com/course/aws-associate/" target="_blank"><img src="https://img-a.udemycdn.com/course/480x270/2170164_3e6f.jpg"><strong>これだけでOK！ AWS 認定ソリューションアーキテクト – アソシエイト試験突破講座（SAA-C02試験対応版）</strong>【SAA-C02試験版にアップデート】アソシエイト試験突破に必要な経験と知識を600ページ以上の理論学習、20サービス以上のハンズオン、3回分の模擬テストで獲得していきます！ 網羅的にAWSを利用していく基礎力を身に着けることが可能です！www.udemy.com</a></p>
+<p>これ、一応各地テストセンターがまだ生きてるので、とりあえず受講を進めておこうと思ったけど…22時間って長すぎる。正気とは思えない。</p>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">集中キレートレモン</p>&mdash; 右ねじ (@Rightscrew) <a href="https://x.com/Rightscrew/status/1257942943513509889?ref_src=twsrc%5Etfw">May 6, 2020</a></blockquote>
+
+<script defer src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+<p>最後の方、アタメン・チキステとの企みの話の方が面白くなってきたので、いいところでやめました。</p>
+<p>夕飯に最後の鶏胸肉とカップラーメンを食べた。味付玉子はあまり味が染みて無かった。</p>
+<p>この5日間で、</p>
+<p>ゲームは1本クリア</p>
+<p>映画1本視聴</p>
+<p>勉強 タスク2つ終了、Progateの1コースも終わらせた</p>
+<p>断捨離して出たゴミは捨てた</p>
+<p>これ書いてて思い出したので、これから資源ゴミを出しに行ってきます。</p>
+<p>みなさんのGWはどんな感じだったか、コメント欄で教えてください。</p>
+<p>高評価・Twitterのフォローもよろしく、さようなら。</p>
+<p>通知もオンにしてね。</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

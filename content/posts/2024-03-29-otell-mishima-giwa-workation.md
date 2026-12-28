@@ -4,7 +4,7 @@ date: 2024-03-29T17:40:10+09:00
 draft: false
 toc: true
 tags: ["三島","ワーケーション","Otell","アンバサダー"]
-cover: "images/Otell-giwa-workation.jpg"
+cover: "/images/Otell-giwa-workation.jpg"
 images:
   - "images/Otell-giwa-workation.jpg"
 ---

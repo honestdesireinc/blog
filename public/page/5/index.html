@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja-jp"
   x-data
-  :class="$store.darkMode.isDark() ? 'dark' : 'light'"
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
   :data-theme="$store.darkMode.theme()">
   <head>
     <meta charset="UTF-8">
@@ -9,20 +9,39 @@
     <title>Home | 右ねじの法則 -それ、いいね。-</title>
 
     
+  
 
-<link rel="canonical" href="https://www.rightscrew.com/" />
+    
+
+
+
+  
+    
+  
+
+<link rel="canonical" href="https://www.rightscrew.com/page/5/" />
+
+
 
 
 
 <meta name="author" content="右ねじ" />
+
 <meta name="description" content="" />
+
 
 
 
 <meta name="generator" content="Hugo 0.158.0">
 
 
-<meta property="og:url" content="https://www.rightscrew.com/">
+
+
+  
+  
+  
+
+<meta property="og:url" content="https://www.rightscrew.com/page/5/">
   <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
   <meta property="og:title" content="右ねじの法則 -それ、いいね。-">
   <meta property="og:locale" content="ja_jp">
@@ -59,9 +78,10 @@
         const theme = isDark ? window.darkTheme : window.lightTheme
 
         document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
       })()
     </script>
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.15.12/dist/cdn.min.js" integrity="sha256-V7N9fK6aJ9ll/a5K3MhEJF39xAfmVa7oXc//OggDaj8=" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
   </head>
 
   <body x-data="{
@@ -76,16 +96,22 @@
   <div class="container flex justify-between px-4">
   
     <section class="flex items-center gap-2">
-      <div class="avatar cursor-pointer hover:avatar-online" @click="flip = !flip" title="Flip it!">
-        <div class="w-12 h-12 rounded-full select-none">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
           <img src="/logo.png" alt="右ねじの法則" />
-        </div>
-      </div>
+        </span>
+      
+      </button>
+      
 
       
       <div>
         
-        <a href="https://www.rightscrew.com/" class="text-lg font-semibold cursor-pointer">
+        <a href="/" class="text-lg font-semibold cursor-pointer">
           右ねじの法則
         </a>
         
@@ -99,11 +125,28 @@
     
     
 
+    
+
     <div class="dropdown dropdown-end sm:hidden">
-      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="Select an option">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
         <ion-icon name="menu" class="text-2xl"></ion-icon>
       </div>
       <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
         
 
 
@@ -112,10 +155,8 @@
 
 
 
-<li>
-  <div role="link" tabindex="0" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" title="About">
-    <ion-icon name="information-circle"></ion-icon>About</div>
-</li>
+        
+        
 
 
 
@@ -123,24 +164,8 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        
+        
 <li>
   <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
     <ion-icon name="archive"></ion-icon>
@@ -149,8 +174,8 @@
 </li>
 
 
-
-
+        
+        
 <li>
   <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
     <ion-icon name="grid"></ion-icon>
@@ -159,8 +184,8 @@
 </li>
 
 
-
-
+        
+        
 <li>
   <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
     <ion-icon name="pricetags"></ion-icon>
@@ -169,10 +194,7 @@
 </li>
 
 
-
-
-
-
+        
       </ul>
     </div>
     <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
@@ -183,8 +205,7 @@
 
 
 
-
-<div role="link" tabindex="0" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" title="About">About</div>
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
 
 
 
@@ -232,8 +253,6 @@
       
 
       
-
-      
     </section>
   </div>
 </nav>
@@ -241,14 +260,14 @@
 
     <div class="flip-container" :class="{ 'flip-it': flip }">
       <div class="flipper">
-        <div class="front">
+        <div class="front" :inert="flip">
           <div class="container">
             
 
 
 
 
-<div class="dream-grid opacity-0">
+<div class="dream-grid flex-wrap items-start md:flex">
   
   <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
     <div class="card bg-base-100 hover:bg-base-content/10 shadow-xl cursor-pointer dark:border dark:border-base-content/30">
@@ -291,7 +310,7 @@
       
 
       <div class="flex items-center">
-        <ion-icon name="time" class="mr-1"></ion-icon>
+        <ion-icon name="time" class="me-1"></ion-icon>
         <span>1 minute read</span>
       </div>
     </div>
@@ -308,7 +327,7 @@
     
     <picture>
       <source srcset="/images/default1_hu_72bf42c2b515f50e.webp" type="image/webp" />
-      <img src="/images/default1.jpg" alt="/images/default1.jpg" />
+      <img src="/images/default1.jpg" alt="/images/default1.jpg" width="640" height="512" />
     </picture>
     
   </figure>
@@ -345,7 +364,7 @@
       
 
       <div class="flex items-center">
-        <ion-icon name="time" class="mr-1"></ion-icon>
+        <ion-icon name="time" class="me-1"></ion-icon>
         <span>1 minute read</span>
       </div>
     </div>
@@ -371,7 +390,7 @@
 
     <p class="date text-base-content/60">
       
-        Sunday, Apr 4, 2021
+        Sunday, April 4, 2021
       
     </p>
 
@@ -395,7 +414,7 @@
       
 
       <div class="flex items-center">
-        <ion-icon name="time" class="mr-1"></ion-icon>
+        <ion-icon name="time" class="me-1"></ion-icon>
         <span>2 minute read</span>
       </div>
     </div>
@@ -421,7 +440,7 @@
 
     <p class="date text-base-content/60">
       
-        Sunday, Mar 28, 2021
+        Sunday, March 28, 2021
       
     </p>
 
@@ -445,7 +464,7 @@
       
 
       <div class="flex items-center">
-        <ion-icon name="time" class="mr-1"></ion-icon>
+        <ion-icon name="time" class="me-1"></ion-icon>
         <span>1 minute read</span>
       </div>
     </div>
@@ -471,7 +490,7 @@
 
     <p class="date text-base-content/60">
       
-        Saturday, Mar 6, 2021
+        Saturday, March 6, 2021
       
     </p>
 
@@ -495,7 +514,7 @@
       
 
       <div class="flex items-center">
-        <ion-icon name="time" class="mr-1"></ion-icon>
+        <ion-icon name="time" class="me-1"></ion-icon>
         <span>1 minute read</span>
       </div>
     </div>
@@ -521,7 +540,7 @@
 
     <p class="date text-base-content/60">
       
-        Thursday, Feb 18, 2021
+        Thursday, February 18, 2021
       
     </p>
 
@@ -545,7 +564,7 @@
       
 
       <div class="flex items-center">
-        <ion-icon name="time" class="mr-1"></ion-icon>
+        <ion-icon name="time" class="me-1"></ion-icon>
         <span>1 minute read</span>
       </div>
     </div>
@@ -571,7 +590,7 @@
 
     <p class="date text-base-content/60">
       
-        Saturday, Feb 13, 2021
+        Saturday, February 13, 2021
       
     </p>
 
@@ -595,7 +614,7 @@
       
 
       <div class="flex items-center">
-        <ion-icon name="time" class="mr-1"></ion-icon>
+        <ion-icon name="time" class="me-1"></ion-icon>
         <span>1 minute read</span>
       </div>
     </div>
@@ -612,7 +631,7 @@
     
     <picture>
       <source srcset="/images/default2_hu_ea41f07a1c55cfd8.webp" type="image/webp" />
-      <img src="/images/default2.jpg" alt="/images/default2.jpg" />
+      <img src="/images/default2.jpg" alt="/images/default2.jpg" width="640" height="443" />
     </picture>
     
   </figure>
@@ -625,7 +644,7 @@
 
     <p class="date text-base-content/60">
       
-        Saturday, Jan 23, 2021
+        Saturday, January 23, 2021
       
     </p>
 
@@ -649,7 +668,7 @@
       
 
       <div class="flex items-center">
-        <ion-icon name="time" class="mr-1"></ion-icon>
+        <ion-icon name="time" class="me-1"></ion-icon>
         <span>1 minute read</span>
       </div>
     </div>
@@ -675,7 +694,7 @@
 
     <p class="date text-base-content/60">
       
-        Tuesday, Jan 5, 2021
+        Tuesday, January 5, 2021
       
     </p>
 
@@ -699,7 +718,7 @@
       
 
       <div class="flex items-center">
-        <ion-icon name="time" class="mr-1"></ion-icon>
+        <ion-icon name="time" class="me-1"></ion-icon>
         <span>1 minute read</span>
       </div>
     </div>
@@ -716,7 +735,7 @@
     
     <picture>
       <source srcset="/images/default2_hu_ea41f07a1c55cfd8.webp" type="image/webp" />
-      <img src="/images/default2.jpg" alt="/images/default2.jpg" />
+      <img src="/images/default2.jpg" alt="/images/default2.jpg" width="640" height="443" />
     </picture>
     
   </figure>
@@ -729,7 +748,7 @@
 
     <p class="date text-base-content/60">
       
-        Friday, Jan 1, 2021
+        Friday, January 1, 2021
       
     </p>
 
@@ -753,7 +772,7 @@
       
 
       <div class="flex items-center">
-        <ion-icon name="time" class="mr-1"></ion-icon>
+        <ion-icon name="time" class="me-1"></ion-icon>
         <span>1 minute read</span>
       </div>
     </div>
@@ -769,12 +788,12 @@
 <div class="flex justify-center mt-8">
   <div class="join grid grid-cols-2">
   
-  <a href="/page/4/" title=Previous&#32;page class="join-item btn btn-outline btn-sm">
+  <a href="/page/4/" title=Previous&#32;page class="join-item btn btn-sm">
     Previous page
   </a>
   
   
-  <a href="/page/6/" title="Next page" class="join-item btn btn-outline btn-sm">
+  <a href="/page/6/" title="Next page" class="join-item btn btn-sm">
     Next page
   </a>
   
@@ -796,21 +815,22 @@
   
 
   
+  
+  
   <p class="text-sm">
     🌱
     <span class="text-base-content/60">
-      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme
-      <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.</span
-    >
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
   </p>
   
 </div>
 
   <div
   x-data="{ icons: [
-    { name: 'sunny', status: 'n' },
-    { name: 'moon', status: 'y' },
-    { name: 'desktop', status: 'auto' }
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
   ] }"
   class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
 >
@@ -818,7 +838,7 @@
     <div
       role="button"
       tabindex="0"
-      :aria-label="'Select ' + icon.name + ' mode'"
+      :aria-label="icon.label"
       class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
       :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
       @click="$store.darkMode.toggle(icon.status)"
@@ -838,8 +858,7 @@
           </div>
         </div>
         
-        <div class="back">
-        
+        <div class="back" inert :inert="!flip">
           <div class="container">
             
               <div class="dream-grid dream-grid-about">
@@ -941,8 +960,6 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
   
 
   
-
-  
 </div>
 
             
@@ -958,21 +975,22 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
   
 
   
+  
+  
   <p class="text-sm">
     🌱
     <span class="text-base-content/60">
-      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme
-      <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.</span
-    >
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
   </p>
   
 </div>
 
   <div
   x-data="{ icons: [
-    { name: 'sunny', status: 'n' },
-    { name: 'moon', status: 'y' },
-    { name: 'desktop', status: 'auto' }
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
   ] }"
   class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
 >
@@ -980,7 +998,7 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
     <div
       role="button"
       tabindex="0"
-      :aria-label="'Select ' + icon.name + ' mode'"
+      :aria-label="icon.label"
       class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
       :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
       @click="$store.darkMode.toggle(icon.status)"
@@ -999,6 +1017,7 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
 
           </div>
         </div>
+        
       </div>
     </div>
 
@@ -1049,6 +1068,6 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
       </script>
     
 
-    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.0.13/dist/ionicons/ionicons.esm.js" integrity="sha256-46Vf2l/aX0tBSf2YXcaYMxF7JVJl30zn8Y9L9zZNXMA=" crossorigin="anonymous"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
   </body>
 </html>

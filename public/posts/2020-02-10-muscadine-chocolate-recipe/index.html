@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>令和のバレンタインは、二層チョコの食感を楽しめる「ムスカディーヌ」を作ってみよう | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2020-02-10-muscadine-chocolate-recipe/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="
+" />
+
+
+<meta name="keywords" content="お菓子作り,料理,レポ">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2020-02-10-muscadine-chocolate-recipe/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="令和のバレンタインは、二層チョコの食感を楽しめる「ムスカディーヌ」を作ってみよう">
+  <meta property="og:description" content="">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-02-10T00:23:41+09:00">
+    <meta property="article:modified_time" content="2020-02-10T00:23:41+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-a846cdaaeca977d1df5d.jpg">
+    <meta property="og:image" content="https://www.instagram.com/p/B8WUph6p7Nf/media?size=l">
+    <meta property="og:image" content="https://www.instagram.com/p/B8WUqoXp0ti/media?size=l">
+    <meta property="og:image" content="https://www.instagram.com/p/B8WUrlrp0kl/media?size=l">
+    <meta property="og:image" content="https://www.instagram.com/p/B8WUvFuJk-U/media?size=l">
+    <meta property="og:image" content="https://www.instagram.com/p/B8WUwDGpQnz/media?size=l">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-a846cdaaeca977d1df5d.jpg">
+  <meta name="twitter:title" content="令和のバレンタインは、二層チョコの食感を楽しめる「ムスカディーヌ」を作ってみよう">
+  <meta name="twitter:description" content="">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="令和のバレンタインは、二層チョコの食感を楽しめる「ムスカディーヌ」を作ってみよう">
+  <meta itemprop="description" content="">
+  <meta itemprop="datePublished" content="2020-02-10T00:23:41+09:00">
+  <meta itemprop="dateModified" content="2020-02-10T00:23:41+09:00">
+  <meta itemprop="wordCount" content="88">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-a846cdaaeca977d1df5d.jpg">
+  <meta itemprop="image" content="https://www.instagram.com/p/B8WUph6p7Nf/media?size=l">
+  <meta itemprop="image" content="https://www.instagram.com/p/B8WUqoXp0ti/media?size=l">
+  <meta itemprop="image" content="https://www.instagram.com/p/B8WUrlrp0kl/media?size=l">
+  <meta itemprop="image" content="https://www.instagram.com/p/B8WUvFuJk-U/media?size=l">
+  <meta itemprop="image" content="https://www.instagram.com/p/B8WUwDGpQnz/media?size=l">
+  <meta itemprop="keywords" content="お菓子作り,料理,レポ">
+
+      <header>
+        <h1 itemprop="headline">令和のバレンタインは、二層チョコの食感を楽しめる「ムスカディーヌ」を作ってみよう</h1>
+        <div class="text-sm">
+          
+            Monday, February 10, 2020
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Monday, February 10, 2020
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E4%BB%A4%E5%92%8C%E3%81%AE%E3%83%90%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3%E3%81%AF%E3%80%81%E4%BA%8C%E5%B1%A4%E3%83%81%E3%83%A7%E3%82%B3%E3%81%AE%E9%A3%9F%E6%84%9F%E3%82%92%E6%A5%BD%E3%81%97%E3%82%81%E3%82%8B%E3%80%8C%E3%83%A0%E3%82%B9%E3%82%AB%E3%83%87%E3%82%A3%E3%83%BC%E3%83%8C%E3%80%8D%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-02-10-muscadine-chocolate-recipe%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-02-10-muscadine-chocolate-recipe%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E4%BB%A4%E5%92%8C%E3%81%AE%E3%83%90%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3%E3%81%AF%E3%80%81%E4%BA%8C%E5%B1%A4%E3%83%81%E3%83%A7%E3%82%B3%E3%81%AE%E9%A3%9F%E6%84%9F%E3%82%92%E6%A5%BD%E3%81%97%E3%82%81%E3%82%8B%E3%80%8C%E3%83%A0%E3%82%B9%E3%82%AB%E3%83%87%E3%82%A3%E3%83%BC%E3%83%8C%E3%80%8D%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-02-10-muscadine-chocolate-recipe%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p><img src="/images/wordpress-a846cdaaeca977d1df5d.jpg"></p>
+<p>右ねじです。</p>
+<p>昨日オタ友と飲んでいたらバレンタインの話になりまして、「ごめん何も用意してないや～」と言った所、**「じゃあ私の食べたいチョコを作ってよ」**と言われました。小6女子か。去年やった、ショコラティエのやつを交換～みたいなOLみたいなやつとの温度差よ。</p>
+<p>そんでまぁバレンタインも近い(あと5日)ので「準備とかあるのでレシピ早めにください」と言ったら速攻で雑誌のレシピ写真が送られてきた。<strong>ずっと携帯に入れてるくらい食べたかったのかよ。</strong></p>
+<p>それが**「ムスカディーヌ」**のレシピでした。ガナッシュをパリパリのチョコでコーティングしたものだそうです。</p>
+<p>クックパッドとかに作例あるかな～と思って調べたけど、インターネット上にレシピが見当たらなかったので、作ったレシピを共有します。これからバレンタインの準備をしようと思っているあなた、建国記念の日に2時間くらいで作れますのでぜひやってみてください！</p>
+<p><strong>材料</strong></p>
+<p>〇ガナッシュ部分</p>
+<ul>
+<li>クリーム 50g</li>
+<li>クーベルチュールチョコレート 90g</li>
+<li>カカオマス 10g</li>
+<li>ラム酒 大さじ0.5</li>
+</ul>
+<p>〇コーティング用</p>
+<ul>
+<li>クーベルチュールチョコレート 300g<br>
+(塗るものだし味を混ぜたりしないので量は200~300gくらいアバウトでOK)</li>
+<li>ココアパウダー 適量</li>
+<li>粉砂糖 適量</li>
+</ul>
+<p><strong>必要な調理器具</strong></p>
+<ul>
+<li>片手鍋</li>
+<li>ヘラ</li>
+<li>ボウル(大と中)</li>
+<li>ふるい(ココアと粉砂糖の2種にするなら2つ)</li>
+<li>クッキングシート</li>
+<li>まな板</li>
+<li>包丁</li>
+<li>絞り袋・口金</li>
+<li>温度計</li>
+</ul>
+<p><strong>事前準備</strong></p>
+<p>①クーベルチュールチョコレートは細かく刻む必要があるけど、コーティング用のほうは「溶けやすい」やつを選べば時間はかかるけどちゃんとテンパリングできる</p>
+<p>②ココアパウダー・粉砂糖はバットに広げておいて、コーティングした後そこに置くことで全面的につけることができる。やりたければそれでやってもいいと思う。僕は作ってみた結果甘くなりすぎると思うので、上から振りかけるだけでいいと思う。</p>
+<p>③キッチンの近くに2~3か所、クッキングシートを広げておくと、コーティングしたチョコを置けて良い。</p>
+<h3 id="まずガナッシュを作る">まずガナッシュを作る</h3>
+<p>①クーベルチュールチョコレートを刻む</p>
+<p><img src="https://www.instagram.com/p/B8WUph6p7Nf/media?size=l"></p>
+<p>まとめたチョコを、大きめの包丁を使って刻んでいく。包丁の背に体重をかけると一気に刻めます。</p>
+<p><img src="https://www.instagram.com/p/B8WUqoXp0ti/media?size=l"></p>
+<p>【お菓子作りあるある】途中から雑になる</p>
+<p><img src="https://www.instagram.com/p/B8WUrlrp0kl/media?size=l"></p>
+<p>カカオマスと合わせてボウルに入れておく、のだけどカカオマスがなかったのでココアパウダーを入れました。</p>
+<p>②生クリームを鍋に入れ、中火にかける。</p>
+<p><img src="https://www.instagram.com/p/B8WUvFuJk-U/media?size=l"></p>
+<p>③沸騰してきたら火を止めて、刻んだクーベルチュールチョコレートとカカオマスを入れて、へらで混ぜる。</p>
+<p><img src="https://www.instagram.com/p/B8WUwDGpQnz/media?size=l"></p>
+<p>戦闘が始まっちゃった</p>
+<p><img src="https://www.instagram.com/p/B8WUxRkpsOE/media?size=l"></p>
+<p>鍋を触ってちょっとあったかいかな？ってぐらいになるまで、よく混ぜます。このちょいぬるの状態にすることを「粗熱をとる」と言うらしいです。<strong>ぬるくする</strong>でいいだろ。</p>
+<p>④ラム酒を入れて混ぜる</p>
+<p><img src="https://www.instagram.com/p/B8WUuBFpBgC/media?size=l"></p>
+<p>去年使ったラム酒が残ってました。強い酒だから大丈夫っしょ。</p>
+<p><a href="/images/wordpress-3f1102d433a18bd8c56d.jpg"><img src="/images/wordpress-3f1102d433a18bd8c56d.jpg"><strong>【平成の総決算】バレンタインデーに手作りチョコマフィンを贈る</strong>日本には、国民全体がチョコに踊らされる日というのがあります。2月14日、バレンタインデーです。普段恋人やお世話になっている人、友人にチョコを贈りあう日ですが、普段の人間関係がチョコに身をやつして可視化www.honestdesireinc.com</a></p>
+<p>⑤十分に冷えると粘りが出てくるので、絞り袋に口金をセットし、クッキングシートに棒状に絞り出す</p>
+<p><img src="https://www.instagram.com/p/B8WaUXPpXpH/media?size=l"></p>
+<p>十分に冷えないと↑の一番下のように、ひらた～く出てしまいます。絞り出した順で言うと上から3241です。徐々にうまくできるようになっていった。</p>
+<p>余談ですが、片手鍋から絞り袋にチョコを移すとき、<strong>誰かと協力してやったほうがいいです。<strong>ひとりでやると絞り袋からチョコがはみ出していったとき、絞り袋の形を固定できていないから、徐々にチョコが狙いを外していくのに</strong>成すすべがなくなる。</strong></p>
+<p><img src="https://www.instagram.com/p/B8WaVUiJNJi/media?size=l"></p>
+<p>格闘した後のまな板</p>
+<p><img src="https://www.instagram.com/p/B8WaXRBJAya/media?size=l"></p>
+<p>格闘の爪痕</p>
+<p>こうしてできたガナッシュが冷えて固まるまでの間に、コーティング用のチョコを用意する。テンパリングです。レッツテンパーリィング。</p>
+<h3 id="コーティング用チョコのテンパリング">コーティング用チョコのテンパリング</h3>
+<p>⑥50℃のお湯をボウル(大)に入れ、それでチョコを入れたボウル(中)を湯せんする</p>
+<p><img src="https://www.instagram.com/p/B8Wbf9XJ6is/media?size=l"></p>
+<p>私の家はお風呂の給湯器と台所のお湯の温度が連動していて、そこで60℃のお湯を作ることができるので、それでチョコを湯せんしていきます。温度計は天ぷら用ですが、100℃までの間が20℃ごとに線が入っているので、今これはたぶん30℃くらい。それを見ながら、40~45℃を保ちつつ、ヘラでかき混ぜていくと徐々にチョコが溶けていきます。</p>
+<p><img src="https://www.instagram.com/p/B8WUzoHpvIA/media?size=l"></p>
+<p>まぜながら、お湯の温度が下がってきたらお湯を変える。</p>
+<p><img src="https://www.instagram.com/p/B8WU0u5JjHU/media?size=l"></p>
+<p>完全に溶けた</p>
+<p>⑦水で冷やす</p>
+<p>今度は水をボウル(大)に入れて、チョコが25℃になるまで冷やします。</p>
+<p><img src="https://www.instagram.com/p/B8WU136p7KY/media?size=l"></p>
+<p>⑧25℃まで冷えたら、また50℃のお湯で湯せんし、29℃まで上げる</p>
+<p>これで準備が整いました。</p>
+<h3 id="ガナッシュにコーティングする">ガナッシュにコーティングする</h3>
+<p>コーティングは2度やります。</p>
+<p>⑨手のひらにコーティング用チョコを乗せ、そのうえでガナッシュを転がして一度コーティングする</p>
+<p><img src="https://www.instagram.com/p/B8WU5aIJNoC/media?size=l"></p>
+<p>これにガナッシュを置いてコロコロ、まんべんなくついたら一旦クッキングシートに置いて固まるのを待ちます。</p>
+<p><img src="https://www.instagram.com/p/B8WU6hUJ2FK/media?size=l"></p>
+<p>⑩固まったら、ボウルの中に入れてフォークで転がし、全体にコーティングしてまたクッキングシートに置く</p>
+<p>⑪今度は固まる前にココアパウダーか粉砂糖をふるってかける</p>
+<p><img src="https://www.instagram.com/p/B8WU8hZJ_gl/media?size=l"></p>
+<p><img src="https://www.instagram.com/p/B8WU9WtJyyT/media?size=l"></p>
+<p>しっかり固まったら完成！</p>
+<p><img src="https://www.instagram.com/p/B8WU_suJ7Js/media?size=l"></p>
+<p><img src="https://www.instagram.com/p/B8WU-djpRX4/media?size=l"></p>
+<p>ちょっと枯山水っぽい。</p>
+<p>全体にまぶさなくてもこれで十分甘いです。</p>
+<p>まさかちゃんとそれっぽく作れると思っていなかったので、包むための箱とかの準備ができていませんでした。</p>
+<p>一旦冷蔵庫にしまっておき、明日ラッピング用品を買いに行こうと思います。</p>
+<p>思ったより難しい工程はないですね。きれいに塗らないといけないとか、決まった形じゃないといけないとかは、正直2回コーティングしているので自然と丸くなります。</p>
+<p>食べてみるとパリッという食感と、しっとりとラム酒の香りがきいたチョコを楽しめます。こうしてまた一つ美味しいものを知ってしまったな…。</p>
+<p>みなさんもぜひ作ってみてください。</p>
+<iframe frameborder="0" marginheight="0" marginwidth="0" scrolling="no" src="//rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&amp;bc1=000000&amp;IS2=1&amp;bg1=FFFFFF&amp;fc1=000000&amp;lc1=0000FF&amp;t=rightscrew-22&amp;language=ja_JP&amp;o=9&amp;p=8&amp;l=as4&amp;m=amazon&amp;f=ifr&amp;ref=as_ss_li_til&amp;asins=B07K5DYZKS&amp;linkId=6fac175747dbd245c789e7a8e2b7dfe6" style="width:120px;height:240px;"></iframe>
+<iframe frameborder="0" marginheight="0" marginwidth="0" scrolling="no" src="//rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&amp;bc1=000000&amp;IS2=1&amp;bg1=FFFFFF&amp;fc1=000000&amp;lc1=0000FF&amp;t=rightscrew-22&amp;language=ja_JP&amp;o=9&amp;p=8&amp;l=as4&amp;m=amazon&amp;f=ifr&amp;ref=as_ss_li_til&amp;asins=B00PBNOYQC&amp;linkId=8f88ab05a9356ff68c29a671cd181609" style="width:120px;height:240px;"></iframe>
+<iframe frameborder="0" marginheight="0" marginwidth="0" scrolling="no" src="//rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&amp;bc1=000000&amp;IS2=1&amp;bg1=FFFFFF&amp;fc1=000000&amp;lc1=0000FF&amp;t=rightscrew-22&amp;language=ja_JP&amp;o=9&amp;p=8&amp;l=as4&amp;m=amazon&amp;f=ifr&amp;ref=as_ss_li_til&amp;asins=B00Z5WW6KA&amp;linkId=8c7ba9b4edd6fb4540d2fb1b70e6650c" style="width:120px;height:240px;"></iframe>
+<iframe frameborder="0" marginheight="0" marginwidth="0" scrolling="no" src="//rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&amp;bc1=000000&amp;IS2=1&amp;bg1=FFFFFF&amp;fc1=000000&amp;lc1=0000FF&amp;t=rightscrew-22&amp;language=ja_JP&amp;o=9&amp;p=8&amp;l=as4&amp;m=amazon&amp;f=ifr&amp;ref=as_ss_li_til&amp;asins=B005ISXE6G&amp;linkId=4c3afd1d41b65170576c3cabf43502d6" style="width:120px;height:240px;"></iframe>
+<p>・良かったらいいね、RTお願いします。</p>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">令和のバレンタインは、二層チョコの食感を楽しめる「ムスカディーヌ」を作ってみよう <a href="https://t.co/quxvGmRx2q">https://t.co/quxvGmRx2q</a> <a href="https://x.com/hashtag/%E3%83%90%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3%E3%83%87%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw">#バレンタインデー</a></p>&mdash; 右ねじ (@Rightscrew) <a href="https://x.com/Rightscrew/status/1226527294765666305?ref_src=twsrc%5Etfw">February 9, 2020</a></blockquote>
+
+<script defer src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

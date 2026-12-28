@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DELL on 右ねじの法則 -それ、いいね。-</title>
+    <link>https://www.rightscrew.com/categories/dell/</link>
+    <description>Recent content in DELL on 右ねじの法則 -それ、いいね。-</description>
+    <generator>Hugo</generator>
+    <language>ja-jp</language>
+    <lastBuildDate>Sat, 21 Mar 2020 23:33:31 +0900</lastBuildDate>
+    <atom:link href="https://www.rightscrew.com/categories/dell/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ALIENWARE STORE AKIBAに行ってみた</title>
+      <link>https://www.rightscrew.com/posts/2020-03-21-alienware-store-akiba-visit/</link>
+      <pubDate>Sat, 21 Mar 2020 23:33:31 +0900</pubDate>
+      <guid>https://www.rightscrew.com/posts/2020-03-21-alienware-store-akiba-visit/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://www.rightscrew.com/images/wordpress-11769e7ad7292dd81ac6.jpg&#34;&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>コロナで自粛されるライブ、どうにかできないか考えてみた</title>
+      <link>https://www.rightscrew.com/posts/2020-03-08-live-streaming-concerts-pandemic/</link>
+      <pubDate>Sun, 08 Mar 2020 21:16:56 +0900</pubDate>
+      <guid>https://www.rightscrew.com/posts/2020-03-08-live-streaming-concerts-pandemic/</guid>
+      <description>&lt;p&gt;右ねじです。知ってましたかそうですよね。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>パソコンメーカーは、スマホ用サイトに力を入れよう。</title>
+      <link>https://www.rightscrew.com/posts/2020-03-07-pc-makers-mobile-websites/</link>
+      <pubDate>Sat, 07 Mar 2020 02:06:50 +0900</pubDate>
+      <guid>https://www.rightscrew.com/posts/2020-03-07-pc-makers-mobile-websites/</guid>
+      <description>&lt;p&gt;右ねじです。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>「新しいPCほしいからオススメ教えて」って言うときになにを教えてほしいか、言われた僕が何を考えているかを解説します</title>
+      <link>https://www.rightscrew.com/posts/2019-08-05-how-to-choose-a-new-pc/</link>
+      <pubDate>Mon, 05 Aug 2019 13:03:34 +0900</pubDate>
+      <guid>https://www.rightscrew.com/posts/2019-08-05-how-to-choose-a-new-pc/</guid>
+      <description>&lt;p&gt;どうも右ねじです。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Windows機でAngularアプリのビルド環境を構築する(Node.js,npm,angularcliのインストール)</title>
+      <link>https://www.rightscrew.com/posts/2019-07-05-windows-angular-build-environment/</link>
+      <pubDate>Fri, 05 Jul 2019 11:28:51 +0900</pubDate>
+      <guid>https://www.rightscrew.com/posts/2019-07-05-windows-angular-build-environment/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://www.rightscrew.com/images/wordpress-36a258115d787b1c2284.png&#34;&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

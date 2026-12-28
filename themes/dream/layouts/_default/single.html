@@ -45,11 +45,11 @@
 
       <header>
         <h1 itemprop="headline">{{ .Title }}</h1>
-        <p class="text-sm">
+        <div class="text-sm">
           {{ if site.Params.Experimental.jsDate }}
             <span data-format="luxon">{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}</span>
           {{ else }}
-            {{ .Date | time.Format "Monday, Jan 2, 2006" }}
+            {{ .Date | time.Format ":date_full" }}
           {{ end }}
 
           | <span>{{ .ReadingTime }}{{ T "minuteRead" .ReadingTime }}</span>
@@ -59,14 +59,19 @@
               {{ if site.Params.Experimental.jsDate }}
                 <span data-format="luxon">{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}</span>
               {{ else }}
-                {{ .Lastmod | time.Format "Monday, Jan 2, 2006" }}
+                {{ .Lastmod | time.Format ":date_full" }}
               {{ end }}
             </span>
           {{ end }}
-        </p>
+        </div>
+        {{ if site.Params.showPostTaxonomies }}
+          {{ with partial "post-taxonomies.html" . }}
+            <div class="mt-2 flex flex-wrap items-center gap-1 text-sm [&>.badge]:min-h-6 [&>.badge]:py-px">{{ . }}</div>
+          {{ end }}
+        {{ end }}
 
         {{ $hasAuthor := or .Params.author site.Params.author }}
-        <div class="flex justify-between">
+        <div class="flex justify-between mt-2">
           {{ if $hasAuthor }}
             {{ partial "author.html" (dict "Params" .Params "template" "single") }}
           {{ end }}
@@ -96,9 +101,9 @@
 
       {{ if site.Params.showPrevNextPost }}
       <div class="divider"></div>
-      <div class="flex flex-col md:flex-row justify-between gap-4 py-4">
+      <div class="flex flex-col md:flex-row justify-between gap-4">
         {{ with .NextInSection }}
-        <a role="button" class="btn btn-outline h-12" href="{{ .RelPermalink }}" title="{{ .Title }}">
+        <a role="button" class="btn h-12" href="{{ .RelPermalink }}" title="{{ .Title }}">
           <ion-icon name="chevron-back"></ion-icon>
           <div class="inline-flex flex-col items-start">
             <span class="text-base-content/60 text-xs font-normal">{{ T "prevPage" }}</span>
@@ -110,7 +115,7 @@
         {{ end }}
 
         {{ with .PrevInSection }}
-        <a role="button" class="btn btn-outline h-12" href="{{ .RelPermalink }}" title="{{ .Title }}">
+        <a role="button" class="btn h-12" href="{{ .RelPermalink }}" title="{{ .Title }}">
           <div class="inline-flex flex-col items-end">
             <span class="text-base-content/60 text-xs font-normal">{{ T "nextPage" }}</span>
             <span class="max-w-48 truncate">{{ .LinkTitle }}</span>
@@ -183,7 +188,7 @@
     {{ partialCached "medium-zoom.html" . }}
   {{ else }}
     <script type="module">
-      import mediumZoom from 'https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/+esm';
+      import mediumZoom from 'https://cdn.jsdelivr.net/npm/medium-zoom@1.1.2/+esm';
       mediumZoom('#dream-single-post-content img', {
         background: 'oklch(var(--b1))',
         margin: 24,

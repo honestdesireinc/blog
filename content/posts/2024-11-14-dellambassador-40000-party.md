@@ -4,7 +4,7 @@ date: 2024-11-14T21:43:11+09:00
 draft: false
 toc: true
 tags: ["デルアンバサダー", "DELL"]
-cover: images/dellambassador40000.jpeg
+cover: /images/dellambassador40000.jpeg
 images:
   - "images/dellambassador40000.jpeg"
 ---

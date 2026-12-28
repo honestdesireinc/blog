@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja-jp"
   x-data
-  :class="$store.darkMode.isDark() ? 'dark' : 'light'"
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
   :data-theme="$store.darkMode.theme()">
   <head>
     <meta charset="UTF-8">
@@ -12,17 +12,30 @@
 All Categories | 右ねじの法則 -それ、いいね。-</title>
 
     
+  
+
+    
+
+
+
+  
 
 <link rel="canonical" href="https://www.rightscrew.com/categories/" />
 
 
 
+
+
 <meta name="author" content="右ねじ" />
+
 <meta name="description" content="" />
 
 
 
+
 <meta name="generator" content="Hugo 0.158.0">
+
+
 
 
 <meta property="og:url" content="https://www.rightscrew.com/categories/">
@@ -62,9 +75,10 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
         const theme = isDark ? window.darkTheme : window.lightTheme
 
         document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
       })()
     </script>
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.15.12/dist/cdn.min.js" integrity="sha256-V7N9fK6aJ9ll/a5K3MhEJF39xAfmVa7oXc//OggDaj8=" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
   </head>
 
   <body x-data="{
@@ -79,16 +93,22 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
   <div class="container flex justify-between px-4">
   
     <section class="flex items-center gap-2">
-      <div class="avatar cursor-pointer hover:avatar-online" @click="flip = !flip" title="Flip it!">
-        <div class="w-12 h-12 rounded-full select-none">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
           <img src="/logo.png" alt="右ねじの法則" />
-        </div>
-      </div>
+        </span>
+      
+      </button>
+      
 
       
       <div>
         
-        <a href="https://www.rightscrew.com/" class="text-lg font-semibold cursor-pointer">
+        <a href="/" class="text-lg font-semibold cursor-pointer">
           右ねじの法則
         </a>
         
@@ -102,11 +122,28 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
     
     
 
+    
+
     <div class="dropdown dropdown-end sm:hidden">
-      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="Select an option">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
         <ion-icon name="menu" class="text-2xl"></ion-icon>
       </div>
       <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
         
 
 
@@ -115,10 +152,8 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
 
 
 
-<li>
-  <div role="link" tabindex="0" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" title="About">
-    <ion-icon name="information-circle"></ion-icon>About</div>
-</li>
+        
+        
 
 
 
@@ -126,24 +161,8 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        
+        
 <li>
   <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
     <ion-icon name="archive"></ion-icon>
@@ -152,8 +171,8 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
 </li>
 
 
-
-
+        
+        
 <li>
   <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
     <ion-icon name="grid"></ion-icon>
@@ -162,8 +181,8 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
 </li>
 
 
-
-
+        
+        
 <li>
   <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
     <ion-icon name="pricetags"></ion-icon>
@@ -172,10 +191,7 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
 </li>
 
 
-
-
-
-
+        
       </ul>
     </div>
     <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
@@ -186,8 +202,7 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
 
 
 
-
-<div role="link" tabindex="0" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" title="About">About</div>
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
 
 
 
@@ -235,8 +250,6 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
       
 
       
-
-      
     </section>
   </div>
 </nav>
@@ -244,32 +257,670 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
 
     <div class="flip-container" :class="{ 'flip-it': flip }">
       <div class="flipper">
-        <div class="front">
+        <div class="front" :inert="flip">
           <div class="container">
             
+  
+  
+  
+  
+  
 
 
-<div class="flex flex-col md:flex-row mt-4">
+<main>
 
-  <div class="md:basis-[200px] lg:basis-[300px] p-4 prose dark:prose-invert">
-    <h1 class="text-2xl">All Categories</h1>
-    <p class="text-sm">2 categories</p>
-    <div class="flex flex-wrap gap-4 mt-6">
-      
-      <a href="/categories/%E3%82%A2%E3%83%97%E3%83%AA/%E3%83%84%E3%83%BC%E3%83%AB/" class="badge h-6 no-underline hover:badge-primary">
-        アプリ/ツール
-      </a>
-      
-      <a href="/categories/%E3%83%87%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%90%E3%82%B5%E3%83%80%E3%83%BC/" class="badge h-6 no-underline hover:badge-primary">
-        デルアンバサダー
-      </a>
-      
+  <header class="p-4">
+    <nav class="breadcrumbs text-sm text-base-content/75" aria-label="Breadcrumb">
+      <ol class="flex-wrap gap-y-1 whitespace-normal">
+        <li><a href="/">Home</a></li>
+        
+        <li class="wrap-anywhere" aria-current="page">All Categories</li>
+      </ol>
+    </nav>
+    <div class="flex flex-wrap items-baseline gap-x-4 gap-y-2">
+      <h1 class="text-2xl font-bold wrap-anywhere">All Categories</h1>
+      <p class="text-sm text-base-content/75">70 categories</p>
     </div>
-  </div>
-  
-  <div class="divider divider-vertical md:divider-horizontal px-4 md:px-0"></div>
-  
-  <div class="flex-1">
+    
+    
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+    <div class="flex flex-wrap gap-2 mt-4 prose dark:prose-invert max-w-none">
+      
+<a
+  href="/categories/%23%E5%B9%B8%E7%A6%8F%E6%B4%97%E8%84%B3/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  #幸福洗脳
+</a>
+
+<a
+  href="/categories/adsense/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  AdSense
+</a>
+
+<a
+  href="/categories/alienware/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  ALIENWARE
+</a>
+
+<a
+  href="/categories/amebaownd/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  Amebaownd
+</a>
+
+<a
+  href="/categories/angular/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  Angular
+</a>
+
+<a
+  href="/categories/art/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  Art
+</a>
+
+<a
+  href="/categories/attachement/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  Attachement
+</a>
+
+<a
+  href="/categories/candk/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  Candk
+</a>
+
+<a
+  href="/categories/dell/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  DELL
+</a>
+
+<a
+  href="/categories/design/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  Design
+</a>
+
+<a
+  href="/categories/disney-deluxe/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  Disney Deluxe
+</a>
+
+<a
+  href="/categories/diy/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  DIY
+</a>
+
+<a
+  href="/categories/dr.mi-ke/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  Dr.Mi-Ke
+</a>
+
+<a
+  href="/categories/faust/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  FAUST
+</a>
+
+<a
+  href="/categories/inspic-rec/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  Inspic Rec
+</a>
+
+<a
+  href="/categories/inspic-zv-123/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  Inspic Zv-123
+</a>
+
+<a
+  href="/categories/it/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  IT
+</a>
+
+<a
+  href="/categories/kgb/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  KGB
+</a>
+
+<a
+  href="/categories/lomo/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  LOMO
+</a>
+
+<a
+  href="/categories/photo/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  Photo
+</a>
+
+<a
+  href="/categories/playstationplus/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  PlayStationPlus
+</a>
+
+<a
+  href="/categories/python/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  Python
+</a>
+
+<a
+  href="/categories/radiofish/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  RADIOFISH
+</a>
+
+<a
+  href="/categories/raspberry-pi/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  Raspberry Pi
+</a>
+
+<a
+  href="/categories/saku%E3%83%93%E3%83%BC%E3%83%AB/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  Sakuビール
+</a>
+
+<a
+  href="/categories/snowman/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  SnowMan
+</a>
+
+<a
+  href="/categories/sony/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  SONY
+</a>
+
+<a
+  href="/categories/ubereats/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  UberEats
+</a>
+
+<a
+  href="/categories/xeno/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  XENO
+</a>
+
+<a
+  href="/categories/%E3%82%A2%E3%82%A8%E3%83%AD%E3%83%95%E3%83%AD%E3%83%BC%E3%83%88/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  アエロフロート
+</a>
+
+<a
+  href="/categories/%E3%82%A2%E3%83%97%E3%83%AA/%E3%83%84%E3%83%BC%E3%83%AB/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  アプリ/ツール
+</a>
+
+<a
+  href="/categories/%E3%82%A8%E3%82%B9%E3%83%88%E3%83%8B%E3%82%A2/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  エストニア
+</a>
+
+<a
+  href="/categories/%E3%82%AA%E3%83%A0%E3%83%A9%E3%82%A4%E3%82%B9/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  オムライス
+</a>
+
+<a
+  href="/categories/%E3%81%8A%E8%8F%93%E5%AD%90%E4%BD%9C%E3%82%8A/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  お菓子作り
+</a>
+
+<a
+  href="/categories/%E3%82%AB%E3%83%95%E3%82%A7/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  カフェ
+</a>
+
+<a
+  href="/categories/%E3%82%AB%E3%83%A1%E3%83%A9/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  カメラ
+</a>
+
+<a
+  href="/categories/%E3%82%AD%E3%83%A4%E3%83%8E%E3%83%B3/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  キヤノン
+</a>
+
+<a
+  href="/categories/%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  キャンプ
+</a>
+
+<a
+  href="/categories/%E3%82%B1%E3%83%BC%E3%82%AD/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  ケーキ
+</a>
+
+<a
+  href="/categories/%E3%82%B2%E3%83%BC%E3%83%A0/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  ゲーム
+</a>
+
+<a
+  href="/categories/%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  コーヒー
+</a>
+
+<a
+  href="/categories/%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  ショートショート
+</a>
+
+<a
+  href="/categories/%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  スポーツ
+</a>
+
+<a
+  href="/categories/%E3%82%BD%E3%83%93%E3%82%A8%E3%83%88%E9%80%A3%E9%82%A6/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  ソビエト連邦
+</a>
+
+<a
+  href="/categories/%E3%83%87%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%90%E3%82%B5%E3%83%80%E3%83%BC/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  デルアンバサダー
+</a>
+
+<a
+  href="/categories/%E3%81%A7%E3%82%93%E3%81%B1%E7%B5%84.inc/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  でんぱ組.inc
+</a>
+
+<a
+  href="/categories/%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  パソコン
+</a>
+
+<a
+  href="/categories/%E3%83%95%E3%82%A3%E3%83%AB%E3%83%A0%E3%82%AB%E3%83%A1%E3%83%A9/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  フィルムカメラ
+</a>
+
+<a
+  href="/categories/%E3%83%9E%E3%83%B3%E3%82%AC/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  マンガ
+</a>
+
+<a
+  href="/categories/%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E3%81%A4%E3%81%91%E9%BA%BA%E3%81%BE%E3%81%9C%E3%81%9D%E3%81%B0/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  ラーメン・つけ麺・まぜそば
+</a>
+
+<a
+  href="/categories/%E3%83%A9%E3%82%A4%E3%83%96/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  ライブ
+</a>
+
+<a
+  href="/categories/%E3%83%A9%E3%83%B3%E3%83%81/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  ランチ
+</a>
+
+<a
+  href="/categories/%E3%83%AC%E3%83%9D/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  レポ
+</a>
+
+<a
+  href="/categories/%E4%B9%83%E6%9C%A8%E5%9D%8246/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  乃木坂46
+</a>
+
+<a
+  href="/categories/%E4%BB%A3%E5%AE%98%E5%B1%B1/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  代官山
+</a>
+
+<a
+  href="/categories/%E5%86%99%E7%9C%9F/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  写真
+</a>
+
+<a
+  href="/categories/%E5%A4%A2%E7%9C%A0%E3%81%AD%E3%82%80/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  夢眠ねむ
+</a>
+
+<a
+  href="/categories/%E5%A6%84%E6%83%B3/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  妄想
+</a>
+
+<a
+  href="/categories/%E6%80%9D%E8%80%83/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  思考
+</a>
+
+<a
+  href="/categories/%E6%81%B5%E6%AF%94%E5%AF%BF/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  恵比寿
+</a>
+
+<a
+  href="/categories/%E6%96%99%E7%90%86/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  料理
+</a>
+
+<a
+  href="/categories/%E6%97%85%E3%83%AC%E3%83%9D/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  旅レポ
+</a>
+
+<a
+  href="/categories/%E6%97%85%E8%A1%8C/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  旅行
+</a>
+
+<a
+  href="/categories/%E6%97%A5%E5%B8%B8/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  日常
+</a>
+
+<a
+  href="/categories/%E6%9C%AA%E5%88%86%E9%A1%9E/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  未分類
+</a>
+
+<a
+  href="/categories/%E6%A5%BD%E5%A4%A9%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  楽天モバイル
+</a>
+
+<a
+  href="/categories/%E7%8C%AE%E8%A1%80/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  献血
+</a>
+
+<a
+  href="/categories/%E9%A3%9F%E3%81%B9%E3%81%9F%E3%83%AD%E3%82%B0/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  食べたログ
+</a>
+
+<a
+  href="/categories/%E9%A3%B2%E3%81%BF%E5%B1%8B/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  飲み屋
+</a>
+
+<a
+  href="/categories/%E9%A3%B2%E3%82%93%E3%81%A0%E3%83%AD%E3%82%B0/"
+  class="badge h-auto min-h-8 py-0.5 no-underline wrap-anywhere hover:badge-primary"
+>
+  飲んだログ
+</a>
+
+
+    </div>
+    
+  </header>
+  <div>
     
 
     
@@ -292,7 +943,7 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
 
     <p class="date text-base-content/60">
       
-        Saturday, Apr 4, 2026
+        Saturday, April 4, 2026
       
     </p>
 
@@ -318,7 +969,7 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
       
 
       <div class="flex items-center">
-        <ion-icon name="time" class="mr-1"></ion-icon>
+        <ion-icon name="time" class="me-1"></ion-icon>
         <span>1 minute read</span>
       </div>
     </div>
@@ -344,7 +995,7 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
 
     <p class="date text-base-content/60">
       
-        Tuesday, Dec 9, 2025
+        Tuesday, December 9, 2025
       
     </p>
 
@@ -370,7 +1021,7 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
       
 
       <div class="flex items-center">
-        <ion-icon name="time" class="mr-1"></ion-icon>
+        <ion-icon name="time" class="me-1"></ion-icon>
         <span>1 minute read</span>
       </div>
     </div>
@@ -396,7 +1047,7 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
 
     <p class="date text-base-content/60">
       
-        Sunday, Dec 7, 2025
+        Sunday, December 7, 2025
       
     </p>
 
@@ -422,7 +1073,381 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
       
 
       <div class="flex items-center">
-        <ion-icon name="time" class="mr-1"></ion-icon>
+        <ion-icon name="time" class="me-1"></ion-icon>
+        <span>1 minute read</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-full md:w-1/2 lg:w-1/3 p-4 dream-column">
+          <div class="card bg-base-100 hover:bg-base-content/10 shadow-xl cursor-pointer dark:border dark:border-base-content/30">
+  
+  <figure>
+    
+    
+    <picture>
+      <source srcset="/images/default4_hu_bad46f0a2f8b1835.webp" type="image/webp" />
+      <img src="/images/default4.jpg" alt="/images/default4.jpg" width="640" height="426" />
+    </picture>
+    
+  </figure>
+  
+
+  <div class="card-body">
+    <h2 class="card-title">
+      <a class="after:absolute after:inset-0" href="/posts/2020-12-08-curry-and-rice/">Curry and rice</a>
+    </h2>
+
+    <p class="date text-base-content/60">
+      
+        Tuesday, December 8, 2020
+      
+    </p>
+
+    <p class="[&_a]:font-medium [&_a]:underline z-10">私の家へと続く夕飯の匂いは、焼き魚、鍋、何かの煮物。そして我が家の隣がカレー。</p>
+
+    
+    <div class="card-actions justify-between items-center mt-4">
+      
+        <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+      
+
+      <div class="flex items-center">
+        <ion-icon name="time" class="me-1"></ion-icon>
+        <span>1 minute read</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-full md:w-1/2 lg:w-1/3 p-4 dream-column">
+          <div class="card bg-base-100 hover:bg-base-content/10 shadow-xl cursor-pointer dark:border dark:border-base-content/30">
+  
+  <figure>
+    
+    <img src="/images/wordpress-7dd35cfcbedd4923d8c0.jpg" alt="カメラを買いに行ったら店員さんとの値引きタイトルマッチが始まった SONY α7C &#43; SEL35F18F" />
+    
+  </figure>
+  
+
+  <div class="card-body">
+    <h2 class="card-title">
+      <a class="after:absolute after:inset-0" href="/posts/2020-12-05-sony-a7c-price-negotiation/">カメラを買いに行ったら店員さんとの値引きタイトルマッチが始まった SONY α7C &#43; SEL35F18F</a>
+    </h2>
+
+    <p class="date text-base-content/60">
+      
+        Saturday, December 5, 2020
+      
+    </p>
+
+    <p class="[&_a]:font-medium [&_a]:underline z-10">右ねじです。</p>
+
+    
+    <div class="card-actions justify-between items-center mt-4">
+      
+        <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+      
+
+      <div class="flex items-center">
+        <ion-icon name="time" class="me-1"></ion-icon>
+        <span>1 minute read</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-full md:w-1/2 lg:w-1/3 p-4 dream-column">
+          <div class="card bg-base-100 hover:bg-base-content/10 shadow-xl cursor-pointer dark:border dark:border-base-content/30">
+  
+  <figure>
+    
+    <img src="/images/wordpress-7fd66593efe3a5035905.jpg" alt="エクストリームドライブインライブレポ　C&amp;K移動式遊園地～ぼくらはどこへでも行ける～ &#34;続 種まき編&#34; in 栃木" />
+    
+  </figure>
+  
+
+  <div class="card-body">
+    <h2 class="card-title">
+      <a class="after:absolute after:inset-0" href="/posts/2020-12-01-ck-drive-in-concert-tochigi/">エクストリームドライブインライブレポ　C&amp;K移動式遊園地～ぼくらはどこへでも行ける～ &#34;続 種まき編&#34; in 栃木</a>
+    </h2>
+
+    <p class="date text-base-content/60">
+      
+        Tuesday, December 1, 2020
+      
+    </p>
+
+    <p class="[&_a]:font-medium [&_a]:underline z-10"><blockquote class="twitter-tweet"><p lang="ja" dir="ltr">これをまとめるとブログになる</p>&mdash; 右ねじ (@Rightscrew) <a href="https://x.com/Rightscrew/status/1332713388523196416?ref_src=twsrc%5Etfw">November 28, 2020</a></blockquote>
+
+<script defer src="https://platform.x.com/widgets.js" charset="utf-8"></script></p>
+
+    
+    <div class="card-actions justify-between items-center mt-4">
+      
+        <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+      
+
+      <div class="flex items-center">
+        <ion-icon name="time" class="me-1"></ion-icon>
+        <span>1 minute read</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-full md:w-1/2 lg:w-1/3 p-4 dream-column">
+          <div class="card bg-base-100 hover:bg-base-content/10 shadow-xl cursor-pointer dark:border dark:border-base-content/30">
+  
+  <figure>
+    
+    
+    <picture>
+      <source srcset="/images/default2_hu_ea41f07a1c55cfd8.webp" type="image/webp" />
+      <img src="/images/default2.jpg" alt="/images/default2.jpg" width="640" height="443" />
+    </picture>
+    
+  </figure>
+  
+
+  <div class="card-body">
+    <h2 class="card-title">
+      <a class="after:absolute after:inset-0" href="/posts/2020-10-29-home-baking-recipes/">風雲お菓子抄</a>
+    </h2>
+
+    <p class="date text-base-content/60">
+      
+        Thursday, October 29, 2020
+      
+    </p>
+
+    <p class="[&_a]:font-medium [&_a]:underline z-10">「邪魔するぞ」</p>
+
+    
+    <div class="card-actions justify-between items-center mt-4">
+      
+        <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+      
+
+      <div class="flex items-center">
+        <ion-icon name="time" class="me-1"></ion-icon>
+        <span>1 minute read</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-full md:w-1/2 lg:w-1/3 p-4 dream-column">
+          <div class="card bg-base-100 hover:bg-base-content/10 shadow-xl cursor-pointer dark:border dark:border-base-content/30">
+  
+  <figure>
+    
+    <img src="/images/wordpress-72420234ebd747a5d5b9.jpg" alt="それはまるでお月さまのような" />
+    
+  </figure>
+  
+
+  <div class="card-body">
+    <h2 class="card-title">
+      <a class="after:absolute after:inset-0" href="/posts/2020-10-29-like-the-moon/">それはまるでお月さまのような</a>
+    </h2>
+
+    <p class="date text-base-content/60">
+      
+        Thursday, October 29, 2020
+      
+    </p>
+
+    <p class="[&_a]:font-medium [&_a]:underline z-10">♪~ ﾊﾟﾝ ﾊﾟﾊﾟﾊﾟﾊﾟﾝ ﾊﾟﾊﾟﾊﾟﾊﾟﾝ ﾊﾟﾊﾟﾊﾟﾊﾟﾝ ﾊﾟﾝ</p>
+
+    
+    <div class="card-actions justify-between items-center mt-4">
+      
+        <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+      
+
+      <div class="flex items-center">
+        <ion-icon name="time" class="me-1"></ion-icon>
+        <span>1 minute read</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-full md:w-1/2 lg:w-1/3 p-4 dream-column">
+          <div class="card bg-base-100 hover:bg-base-content/10 shadow-xl cursor-pointer dark:border dark:border-base-content/30">
+  
+  <figure>
+    
+    <img src="/images/wordpress-1f4f67251cd5735f6536.jpg" alt="空き容量が少なくなった時のSSD・HDDの選び方" />
+    
+  </figure>
+  
+
+  <div class="card-body">
+    <h2 class="card-title">
+      <a class="after:absolute after:inset-0" href="/posts/2020-10-19-ssd-hdd-storage-upgrade-guide/">空き容量が少なくなった時のSSD・HDDの選び方</a>
+    </h2>
+
+    <p class="date text-base-content/60">
+      
+        Monday, October 19, 2020
+      
+    </p>
+
+    <p class="[&_a]:font-medium [&_a]:underline z-10">お財布の紐がメダパニかかってる、右ねじです。</p>
+
+    
+    <div class="card-actions justify-between items-center mt-4">
+      
+        <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+      
+
+      <div class="flex items-center">
+        <ion-icon name="time" class="me-1"></ion-icon>
+        <span>1 minute read</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-full md:w-1/2 lg:w-1/3 p-4 dream-column">
+          <div class="card bg-base-100 hover:bg-base-content/10 shadow-xl cursor-pointer dark:border dark:border-base-content/30">
+  
+  <figure>
+    
+    <img src="/images/wordpress-9276646088ee6ac4f544.jpg" alt="Ruby silverとAWS SAA-C02合格したけど、勉強したくないなと思ってしまった話。" />
+    
+  </figure>
+  
+
+  <div class="card-body">
+    <h2 class="card-title">
+      <a class="after:absolute after:inset-0" href="/posts/2020-10-05-ruby-silver-aws-saa-exam-results/">Ruby silverとAWS SAA-C02合格したけど、勉強したくないなと思ってしまった話。</a>
+    </h2>
+
+    <p class="date text-base-content/60">
+      
+        Monday, October 5, 2020
+      
+    </p>
+
+    <p class="[&_a]:font-medium [&_a]:underline z-10">らっしゃっせー、右ねじです。</p>
+
+    
+    <div class="card-actions justify-between items-center mt-4">
+      
+        <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+      
+
+      <div class="flex items-center">
+        <ion-icon name="time" class="me-1"></ion-icon>
         <span>1 minute read</span>
       </div>
     </div>
@@ -435,8 +1460,24 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
     
 
     
-  </div>
+    <div class="flex justify-center pt-8">
+      <div class="join grid grid-cols-2">
+  
+  <button class="join-item btn btn-sm" disabled>
+    Previous page
+  </button>
+  
+  
+  <a href="/categories/page/2/" title="Next page" class="join-item btn btn-sm">
+    Next page
+  </a>
+  
 </div>
+
+    </div>
+    
+  </div>
+</main>
 
 
 
@@ -451,21 +1492,22 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
   
 
   
+  
+  
   <p class="text-sm">
     🌱
     <span class="text-base-content/60">
-      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme
-      <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.</span
-    >
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
   </p>
   
 </div>
 
   <div
   x-data="{ icons: [
-    { name: 'sunny', status: 'n' },
-    { name: 'moon', status: 'y' },
-    { name: 'desktop', status: 'auto' }
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
   ] }"
   class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
 >
@@ -473,7 +1515,7 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
     <div
       role="button"
       tabindex="0"
-      :aria-label="'Select ' + icon.name + ' mode'"
+      :aria-label="icon.label"
       class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
       :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
       @click="$store.darkMode.toggle(icon.status)"
@@ -493,8 +1535,7 @@ All Categories | 右ねじの法則 -それ、いいね。-</title>
           </div>
         </div>
         
-        <div class="back" data-nosnippet>
-        
+        <div class="back" inert :inert="!flip" data-nosnippet>
           <div class="container">
             
               <div class="dream-grid dream-grid-about">
@@ -596,8 +1637,6 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
   
 
   
-
-  
 </div>
 
             
@@ -613,21 +1652,22 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
   
 
   
+  
+  
   <p class="text-sm">
     🌱
     <span class="text-base-content/60">
-      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme
-      <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.</span
-    >
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
   </p>
   
 </div>
 
   <div
   x-data="{ icons: [
-    { name: 'sunny', status: 'n' },
-    { name: 'moon', status: 'y' },
-    { name: 'desktop', status: 'auto' }
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
   ] }"
   class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
 >
@@ -635,7 +1675,7 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
     <div
       role="button"
       tabindex="0"
-      :aria-label="'Select ' + icon.name + ' mode'"
+      :aria-label="icon.label"
       class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
       :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
       @click="$store.darkMode.toggle(icon.status)"
@@ -654,6 +1694,7 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
 
           </div>
         </div>
+        
       </div>
     </div>
 
@@ -704,6 +1745,6 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
       </script>
     
 
-    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.0.13/dist/ionicons/ionicons.esm.js" integrity="sha256-46Vf2l/aX0tBSf2YXcaYMxF7JVJl30zn8Y9L9zZNXMA=" crossorigin="anonymous"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
   </body>
 </html>

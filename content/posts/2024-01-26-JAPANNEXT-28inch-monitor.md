@@ -4,7 +4,7 @@ date: 2024-01-26T10:56:19+09:00
 draft: false
 toc: true
 tags: ["4Kモニター", "JAPANNEXT", "アンバサダー"]
-cover: images/JAPANNEXT_28inch_4k_monitor.png
+cover: /images/JAPANNEXT_28inch_4k_monitor.png
 images:
   - "images/JAPANNEXT_28inch_4k_monitor.png"
 ---

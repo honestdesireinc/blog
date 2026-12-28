@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>国民生活センターに法律相談したら、Pairsから返金されました | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2019-09-09-pairs-refund-consumer-center/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="Pairsに有料会員登録していて、自動更新された直後に解約したもったいない男、右ねじです。
+" />
+
+
+<meta name="keywords" content="IT,レポ,思考">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2019-09-09-pairs-refund-consumer-center/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="国民生活センターに法律相談したら、Pairsから返金されました">
+  <meta property="og:description" content="Pairsに有料会員登録していて、自動更新された直後に解約したもったいない男、右ねじです。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2019-09-09T09:46:03+09:00">
+    <meta property="article:modified_time" content="2019-09-09T09:46:03+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-75cefc3c87d9dbaa4c39.png">
+    <meta property="og:image" content="http://www.kokusen.go.jp/map/images/logo.jpg">
+    <meta property="og:image" content="http://www.kokusen.go.jp/soudan/images/logo.jpg">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-75cefc3c87d9dbaa4c39.png">
+  <meta name="twitter:title" content="国民生活センターに法律相談したら、Pairsから返金されました">
+  <meta name="twitter:description" content="Pairsに有料会員登録していて、自動更新された直後に解約したもったいない男、右ねじです。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="国民生活センターに法律相談したら、Pairsから返金されました">
+  <meta itemprop="description" content="Pairsに有料会員登録していて、自動更新された直後に解約したもったいない男、右ねじです。">
+  <meta itemprop="datePublished" content="2019-09-09T09:46:03+09:00">
+  <meta itemprop="dateModified" content="2019-09-09T09:46:03+09:00">
+  <meta itemprop="wordCount" content="95">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-75cefc3c87d9dbaa4c39.png">
+  <meta itemprop="image" content="http://www.kokusen.go.jp/map/images/logo.jpg">
+  <meta itemprop="image" content="http://www.kokusen.go.jp/soudan/images/logo.jpg">
+  <meta itemprop="keywords" content="IT,レポ,思考">
+
+      <header>
+        <h1 itemprop="headline">国民生活センターに法律相談したら、Pairsから返金されました</h1>
+        <div class="text-sm">
+          
+            Monday, September 9, 2019
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Monday, September 9, 2019
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E5%9B%BD%E6%B0%91%E7%94%9F%E6%B4%BB%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%AB%E6%B3%95%E5%BE%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%82%89%E3%80%81Pairs%E3%81%8B%E3%82%89%E8%BF%94%E9%87%91%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-09-09-pairs-refund-consumer-center%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-09-09-pairs-refund-consumer-center%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E5%9B%BD%E6%B0%91%E7%94%9F%E6%B4%BB%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%AB%E6%B3%95%E5%BE%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%82%89%E3%80%81Pairs%E3%81%8B%E3%82%89%E8%BF%94%E9%87%91%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-09-09-pairs-refund-consumer-center%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>Pairsに有料会員登録していて、自動更新された直後に解約したもったいない男、右ねじです。</p>
+<p><a href="/images/wordpress-75cefc3c87d9dbaa4c39.png"><img src="/images/wordpress-75cefc3c87d9dbaa4c39.png"><strong>【自業自得】Pairsをサブスクだと誤認していて、お金を払った直後に解約した話 #偽サブスク</strong>右ねじです。恥ずかしい話です。今日自分のメールボックスを見たら、こんなメールが来ていました。www.honestdesireinc.com</a></p>
+<p>できるビジネスマンなので結論から言うと、タイトルの通り返金されました。</p>
+<p>流れとしては、</p>
+<p>国民生活センターに相談</p>
+<p>↓</p>
+<p>Pairsに納得いっていない旨を問合せで送った</p>
+<p>↓</p>
+<p>消費者生活センターの法律相談の回答をもとにPairsに再度問合せ</p>
+<p>↓</p>
+<p>「お客様の状況を鑑み、 今回に限り下記の決済の取り消しを行いました。」</p>
+<p>です。</p>
+<p>払ってしまったものは仕方ない。｢高い勉強代だと思って｣諦めるしかない。</p>
+<p>せっかく勉強代払うなら、最大限勉強したいですよね！</p>
+<p>なのでこの機会に、訪問販売などが問題になる時に名前だけは聞いたことがある、｢国民生活センター｣および｢消費者生活センター｣を利用してみました。</p>
+<h3 id="国民生活センターと消費者生活センターって何が違うのどっちに言えばいいの">国民生活センターと消費者生活センターって何が違うの？どっちに言えばいいの？</h3>
+<p>国民生活センターは消費者庁の管轄する独立行政法人。<strong>国の組織</strong>に近いですね。「国民の生活安定のため、重要消費者紛争について法による解決のための手続を実施する」のだそうです。</p>
+<p>消費者生活センターは地方公共団体（<strong>都道府県・市町村</strong>）の設置する、消費者紛争に関する相談窓口＆消費に関する啓蒙活動を行う団体です。</p>
+<p>消費者生活センターとネットで検索すると国民生活センターがトップに出てきて、そこに全国統一ので案内番号である&quot;188番&quot;が紹介されています。</p>
+<p>警察や消防に電話するとき、最寄りの交番や病院に直接かける必要がないのと同じで、この188番にかけると、自動的に最寄りの消費者生活センターにつながるようになっています。</p>
+<p><a href="http://www.kokusen.go.jp/map/index.html" target="_blank"><img src="http://www.kokusen.go.jp/map/images/logo.jpg"><strong>全国の消費生活センター等_国民生活センター</strong>全国の消費生活センター等www.kokusen.go.jp</a></p>
+<p>僕がこの相談をしようとしたときは、ちょうどお昼休みの時間帯でした。</p>
+<p>おひるやすみは消費者生活センターが休憩の時間になっているようで、そんなときのために「国民生活センター」の方に<strong>お昼の消費生活相談窓口</strong>というものがあり、僕はそちらにかけました。</p>
+<p><a href="http://www.kokusen.go.jp/soudan/index.html" target="_blank"><img src="http://www.kokusen.go.jp/soudan/images/logo.jpg"><strong>お昼の消費生活相談窓口_国民生活センター</strong>お昼の消費生活相談窓口www.kokusen.go.jp</a></p>
+<h3 id="国民生活センターに相談">国民生活センターに相談</h3>
+<p>相談した内容は下記の通り。</p>
+<p><strong>状況説明</strong>：マッチングアプリの自動更新型の有料会員契約をしていて、契約をしていたことも忘れていたが本日更新分の決済がされた。そこで来年度分が請求されないように契約を解約した。すると</p>
+<p>①今年度の1年分を支払っているが、サービスが使えなくなった</p>
+<p>②①で支払った分は返金が不可であるとの表示があった（利用規約にも記載されていた）</p>
+<p><strong>相談内容</strong>：利用する期間を定めて契約をしたにもかかわらず、解約後即利用できなくなってしまうのはなぜなのか？</p>
+<p>相談員さんの整理により、<strong>利用規約が不当だと言えるかどうか</strong>を、弁護士への法律相談をすることになりました。あと、Pairsに「相談中なので請求を止められませんか？」と聞いてみましょうということになりました。</p>
+<h3 id="pairsに納得いっていない旨を問合せで送った">Pairsに納得いっていない旨を問合せで送った</h3>
+
+
+
+  <blockquote>
+    <p>有料会員サービスを契約していましたが、本日、更新の決済確認の通知があり、利用する予定が無くなっていたため解約しました。</p>
+<p>その際の理由にも書いたのですが、「一定の期間分の利用料金を支払ったにもかかわらず、解約をすると利用ができなくなる」部分につき、納得がいっておりません。</p>
+<p>ただ素人の私の意見をお伝えするのでは、お手を煩わせるのみとなるかと思いますため、消費者生活センターに相談したところ、御社利用規約の正当性につき法律相談するお手配をしていただきました。</p>
+<p>そのため、もし可能であればなのですが、</p>
+<p>①本日された請求につき、カード会社への請求を止めることができるのであれば、上記相談の結果正当であるとの判断となるまで請求を止めていただきたい</p>
+<p>②もし①が不可能である場合、上記相談の結果利用規約に正当性がないと判断された場合、決済された金額につき相談させていただきたい</p>
+<p>上記2点、ご対応いただけませんでしょうか。 お忙しいところ恐れ入りますが、何卒宜しくお願い致します。</p>
+
+  </blockquote>
+
+<p>正直返金とかはあきらめてるけど、一応問い合わせしてみる。でも前回のブログ書いたときに「正直脈うっすいよな」と思って、返答は不要ですってかぶせメールしました。法律相談で無理だよって言われると思ってな…</p>
+<h3 id="法律相談の回答契約金のうち帰ってこないお金は違約金だよ">法律相談の回答：契約金のうち、帰ってこないお金は違約金だよ</h3>
+<p>相談の翌週、国民生活センターからあらかじめ知らされていた番号から電話がかかってきました。</p>
+<p>法律相談は週のどこ、と決まっているそうで、相談時に言われていた予定通りの日でした。</p>
+<p>弁護士回答：契約を解除したとき、契約金が完全に返還されず一部が事業者に徴収されるのであれば、それは性質としては「<strong>違約金</strong>」にあたります。</p>
+<p>違約金は、消費者契約法第9条において、</p>
+
+
+
+  <blockquote>
+    <p>当該条項において設定された解除の事由、時期等の区分に応じ、当該消費者契約と同種の消費者契約の解除に伴い当該事業者に生ずべき平均的な損害の額を超えるもの 当該超える部分</p>
+
+  </blockquote>
+
+<p>については無効と定められています。</p>
+<p>不動産や保険のような特殊な契約は除いて、契約は当事者間で自由に締結をすることができます。（<a href="https://suumo.jp/yougo/k/keiyakujiyuunogensoku/" target="_blank">契約自由の原則</a>）これは一般法たる民法に定められています。ただ消費者契約法は、商売に関して情報格差がある事業者と消費者の契約において、「弱者たる消費者を保護する」ために作られた特別法です。この場合、特別法たる消費者契約法が適用されます。</p>
+<p>ということで、<strong>当該消費者契約と同種の消費者契約の解除に伴い当該事業者に生ずべき平均的な損害の額を超えるもの 当該超える部分</strong> があるかどうかを証明できれば、その部分については返還請求ができる（権利がある）ことになります。</p>
+<p>また相談員さんの勧めで、（消費者が証明するのは難しいので）素直に聞いてみちゃいましょう、ということになりました。なので、またPairsに問い合わせを送りました。</p>
+<h3 id="正直に聞いてみる">正直に聞いてみる</h3>
+
+
+
+  <blockquote>
+    <p>お世話になっております。以前問合せを送ったものです。</p>
+<p>本日、消費者生活センターからの回答があり、</p>
+<p>御社の利用規約にあります「利用料金は解約時に返金されない」という部分に関しまして</p>
+<p>消費者契約法第9条の「違約金」にあたるため、その金額が 「当該消費者契約と同種の消費者契約の解除に伴い当該事業者に生ずべき平均的な損害の額を超えるもの 当該超える部分」については無効となる、とのことでした。</p>
+<p><a href="https://elaws.e-gov.go.jp/search/elawsSearch/elaws" target="_blank">https://elaws.e-gov.go.jp/search/elawsSearch/elaws</a>_search/lsg0500/detail?lawId=412AC0000000061#68</p>
+<p>つきましては、「有料会員1年分の解除によって、御社に発生する費用」を教えていただけないでしょうか。</p>
+<p>お忙しい所、本業から離れる問合せで大変恐縮ではございますが、</p>
+<p>何卒宜しくお願い致します。</p>
+
+  </blockquote>
+
+<h3 id="特別に返金していただけることとなりました">特別に返金していただけることとなりました</h3>
+
+
+
+  <blockquote>
+    <p>お客様</p>
+<p>ご連絡ありがとうございます。 Pairsカスタマーサポートです。</p>
+<p>Pairsは解約にあたり、違約金が発生するサービスではございません。</p>
+<p>そのため、「有料会員1年分の解除によって、御社に発生する費用」はございません。</p>
+<p>なお、本来であれば、すでに完了した決済の キャンセル・返金を承ることはできません。</p>
+<p>しかしながら、このたびのお客様の状況を鑑み、 今回に限り下記の決済の取り消しを行いました。</p>
+<p>・2019/08/30 01:20:25 有料会員12ヶ月プラン ¥11,760 （クレジットカード決済）</p>
+<p>解約完了日時：2019/08/30 11:24:37</p>
+<p>次回以降、同様のお問い合わせいただきましても</p>
+<p>決済のキャンセル・返金を承ることができません。</p>
+<p>あらかじめご了承ください。</p>
+<p>ほかにもご不明な点がございましたら遠慮なくお問い合わせください。</p>
+
+  </blockquote>
+
+<p>感想：</p>
+<h1 id="言ってみるもんだなぁ">言ってみるもんだなぁ</h1>
+<h3 id="国民生活センターへのフィードバック">国民生活センターへのフィードバック</h3>
+<p>回答をいただけ、返金されることになった旨を、本日国民生活センターの担当者様へ伝えました。</p>
+<p>まぁ何と言おうとそれは弁護士さんも言うように違約金だけど、結果オーライですね！と喜んでくださいました。その通りだけど、よかった！結果オーライや！</p>
+<p>しかしPairsさんに認めてもらえたわけではないので、皆さんも納得がいかない部分があれば各自相談していただく必要があります。あきらめずに頑張ってみると、いいことがあるかもしれません。</p>
+<p>以上、前回のブログの結果報告でした。</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

@@ -4,7 +4,7 @@ date: 2024-01-25T17:31:51+09:00
 draft: false
 toc: true
 tags: ["モニターアーム", "JAPANNEXT", "アンバサダー"]
-cover: images/JAPANNEXT_monitor_arm.jpg
+cover: /images/JAPANNEXT_monitor_arm.jpg
 images:
   - "images/JAPANNEXT_monitor_arm.jpg"
 ---

@@ -1,6 +1,5 @@
 @import 'tailwindcss' source(none);
 
-@source "input.css";
 @source "../layouts";
 
 @plugin '@tailwindcss/typography';
@@ -16,8 +15,20 @@ html {
   scroll-behavior: smooth;
 }
 
-#disqus_thread iframe[src*='ads-iframe'] {
-  display: none;
+/* Disqus reads these colors but cannot parse OKLCH or OKLab. */
+:where(#disqus_thread, #disqus_recommendations) {
+  color-scheme: normal;
+  background-color: #fff;
+  color: #333c4d;
+}
+
+:where(.dark) :where(#disqus_thread, #disqus_recommendations) {
+  background-color: #171213;
+  color: #cbc9ca;
+}
+
+:where(#disqus_thread, #disqus_recommendations) a {
+  color: inherit;
 }
 
 #dream-global-bg {
@@ -81,6 +92,34 @@ html {
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .flip-container .flipper,
+  .flip-container .front,
+  .flip-container .back {
+    transition: none;
+  }
+}
+
+.dream-flip-avatar:focus-visible {
+  outline: 2px solid var(--color-base-content);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dream-flip-avatar > .dream-flip-avatar-face {
+    transform: perspective(120px) rotateY(0deg);
+    transition: transform 0.75s;
+  }
+
+  .dream-flip-avatar[aria-pressed="true"] > .dream-flip-avatar-face {
+    transform: perspective(120px) rotateY(180deg);
+  }
+}
+
 #TableOfContents {
   @apply sticky top-24;
 
@@ -99,8 +138,12 @@ html {
   }
 }
 
-#TableOfContents ul {
+#TableOfContents > ul {
   @apply menu menu-sm;
+}
+
+.prose pre:has(> code):not([dir]) {
+  direction: ltr;
 }
 
 .mermaid-panzoom {
@@ -117,7 +160,7 @@ html {
 }
 
 .mermaid-panzoom-reset {
-  @apply absolute z-1 right-2 bottom-2 opacity-0 pointer-events-none transition-opacity duration-150 ease-in-out;
+  @apply absolute z-1 end-2 bottom-2 opacity-0 pointer-events-none transition-opacity duration-150 ease-in-out;
 }
 
 .mermaid-panzoom:hover .mermaid-panzoom-reset,

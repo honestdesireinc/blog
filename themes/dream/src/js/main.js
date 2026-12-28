@@ -3,26 +3,36 @@ document.addEventListener('alpine:init', () => {
     init() {
       const isDark = window.localStorage.getItem('hugo-theme-dream-is-dark')
 
-      if (isDark) {
-        this.on = isDark
-      } else {
-        this.mql.addEventListener('change', (event) => {
-          this.on = event.matches ? 'y' : 'n'
-        })
+      this.on = isDark || 'auto'
+      this.systemDark = this.mql.matches
 
-        this.on = 'auto'
-      }
-
-      setTimeout(() => {
+      this.mql.addEventListener('change', (event) => {
+        this.systemDark = event.matches
+        this.changeSyntaxHighlightingTheme()
         this.setThemeForUtterances()
-      }, 6000) // Set a bigger timeout to make sure the utterances iframe is loaded.
+      })
+
+      window.addEventListener('message', (event) => {
+        const utterances = document.querySelector('iframe.utterances-frame')
+
+        if (
+          event.origin === 'https://utteranc.es' &&
+          event.source === utterances?.contentWindow &&
+          event.data?.type === 'resize'
+        ) {
+          this.setThemeForUtterances()
+        }
+      })
+
+      this.setThemeForUtterances()
     },
 
     mql: window.matchMedia('(prefers-color-scheme: dark)'),
     on: 'n',
+    systemDark: false,
 
     isDark() {
-      return this.on === 'auto' ? this.mql.matches : this.on === 'y'
+      return this.on === 'auto' ? this.systemDark : this.on === 'y'
     },
     theme() {
       return this.isDark() ? window.darkTheme : window.lightTheme
@@ -51,14 +61,14 @@ document.addEventListener('alpine:init', () => {
     },
 
     changeSyntaxHighlightingTheme() {
-      if (document.querySelector('#dream-single-post-main')) {
+      const stylesheet = document.querySelector('link[data-custom-syntax-highlighting]')
+
+      if (stylesheet) {
         const customSyntaxHighlightingUrl = this.isDark()
           ? window.customSyntaxHighlighting.dark
           : window.customSyntaxHighlighting.light
 
-        document
-          .querySelector('link[data-custom-syntax-highlighting]')
-          .setAttribute('href', customSyntaxHighlightingUrl)
+        stylesheet.setAttribute('href', customSyntaxHighlightingUrl)
       }
     },
 

@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>不安なとき、考え抜いた方がスッキリするという人もいるんです。 | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2020-04-23-thinking-through-anxiety/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="Long time no see(物理).右ねじです。
+" />
+
+
+<meta name="keywords" content="">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2020-04-23-thinking-through-anxiety/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="不安なとき、考え抜いた方がスッキリするという人もいるんです。">
+  <meta property="og:description" content="Long time no see(物理).右ねじです。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-04-23T16:41:58+09:00">
+    <meta property="article:modified_time" content="2020-04-23T16:41:58+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-73f37c71665c908486f7.jpg">
+    <meta property="og:image" content="https://www.jmedj.co.jp/journal/paper/assets/images/global/logo.png">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-73f37c71665c908486f7.jpg">
+  <meta name="twitter:title" content="不安なとき、考え抜いた方がスッキリするという人もいるんです。">
+  <meta name="twitter:description" content="Long time no see(物理).右ねじです。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="不安なとき、考え抜いた方がスッキリするという人もいるんです。">
+  <meta itemprop="description" content="Long time no see(物理).右ねじです。">
+  <meta itemprop="datePublished" content="2020-04-23T16:41:58+09:00">
+  <meta itemprop="dateModified" content="2020-04-23T16:41:58+09:00">
+  <meta itemprop="wordCount" content="43">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-73f37c71665c908486f7.jpg">
+  <meta itemprop="image" content="https://www.jmedj.co.jp/journal/paper/assets/images/global/logo.png">
+
+      <header>
+        <h1 itemprop="headline">不安なとき、考え抜いた方がスッキリするという人もいるんです。</h1>
+        <div class="text-sm">
+          
+            Thursday, April 23, 2020
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Thursday, April 23, 2020
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E4%B8%8D%E5%AE%89%E3%81%AA%E3%81%A8%E3%81%8D%E3%80%81%E8%80%83%E3%81%88%E6%8A%9C%E3%81%84%E3%81%9F%E6%96%B9%E3%81%8C%E3%82%B9%E3%83%83%E3%82%AD%E3%83%AA%E3%81%99%E3%82%8B%E3%81%A8%E3%81%84%E3%81%86%E4%BA%BA%E3%82%82%E3%81%84%E3%82%8B%E3%82%93%E3%81%A7%E3%81%99%E3%80%82&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-04-23-thinking-through-anxiety%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-04-23-thinking-through-anxiety%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E4%B8%8D%E5%AE%89%E3%81%AA%E3%81%A8%E3%81%8D%E3%80%81%E8%80%83%E3%81%88%E6%8A%9C%E3%81%84%E3%81%9F%E6%96%B9%E3%81%8C%E3%82%B9%E3%83%83%E3%82%AD%E3%83%AA%E3%81%99%E3%82%8B%E3%81%A8%E3%81%84%E3%81%86%E4%BA%BA%E3%82%82%E3%81%84%E3%82%8B%E3%82%93%E3%81%A7%E3%81%99%E3%80%82&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-04-23-thinking-through-anxiety%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>Long time no see(物理).右ねじです。</p>
+<p>ソーシャルディスタンスを取りながらあなたに話しかけています。</p>
+<p><img src="/images/wordpress-73f37c71665c908486f7.jpg"></p>
+<p>せっかく厚労省さんが自由に使っていいよと言ってるので使ってみましたが、主張が激しいですね。</p>
+<p>私たちは今、新型コロナウイルスの感染拡大を阻止するため、外出を自粛し、人と会う機会を削減することで、感染者と非感染者の接触を減らしています。根拠はともかく、全員がその方針に足並みを揃えることで初めて、意味があると僕は思っています。ですので、文句を言いながらでもなんだかんだちゃんと従うWe are 素晴らしいと思います。</p>
+<p>弊社も原則在宅勤務が命じられているので、私が家を出るのは本当に買い出しの時だけです。</p>
+<p>感染症・伝染病ってなぜあるんでしょうか？</p>
+<p>細菌・ウイルスが他の生物の体内に侵入し、増殖をする中で侵入された側の生物の体内に悪影響をもたらしている、とアバウトに理解しています。細菌・ウイルスは、より繁殖に適した、栄養のある場所への移動をしているだけで、他の生物を害するつもりは(それを考えるほどの思考回路を持ち合わせて)ないのでしょう。</p>
+<p>ただ、生物には各々の最適な体内環境というものがあり、それを害されない場合は単なる媒介者となり、害される場合は感染症として発症してしまうと、俯瞰してみるとそれだけの話だと思います。人間にも常在菌はありますから。</p>
+<p>生物がもつ本能というか、個人的な認識としては生物に備わっている第一優先の機能として、種の繁栄・拡大があると考えています。その視点では人類の進化・生息圏の拡大も、細菌やウイルスの感染も同じ目的を持っていると言えます。同じ目的に向かって凌ぎを削るライバル。</p>
+<p>そんなことを悠長に言ってられるフェーズはとうに過ぎていますね。ややもするとジャイアントキリング決められかねない状況になってきました。</p>
+<p>ここにきて僕というのはおかしな人間で、事実としてコロナの脅威はあるけど、「これもしウイルス対策を徹底することができたら、どういう未来になるだろう？」という方に興味が出てきてしまいました。</p>
+<p>日々死者が増え続けている状況で素人の妄想とは一体何を考えているんだ、面白がっていい題材じゃないだろうと言われたとしても、考えたくて仕方ないので妄想します。なぜなら僕にとっては必要だから。</p>
+<p>日本ではこの新型コロナウィルスに対して、社会的に距離を取り、手洗いうがいを徹底するという戦略をとっています。感染者との会話でウイルスが入った飛沫を摂取しない、ウイルスが付着した手やで粘膜を触れるなどをしない。とにかくウイルスを近づけない。</p>
+<p><strong>ぶっちゃけ人と人のソーシャルディスタンスと言いつつ、ウイルスとの距離をとるのが目的ですね。</strong></p>
+<p>この戦略は先に述べた、ウイルスの繁栄拡大を阻止することができそうです。</p>
+<p>寂しいかもしれないけど。</p>
+<p>人々は家に篭り、必要なものの買い出しをするときだけ家から出るか、通販を配達人と触れ合わずに頼んで、生命活動を維持する。新たな感染者を出さないように、自分が感染者にならないようにしながら、既に感染した人の治癒を待つ。</p>
+<p>全員が家に閉じこもることができれば、感覚的には感染者が増えなくなるはずです。</p>
+<p>さらに、最近話題の「アビガン」というのは、ウイルスが自己複製するときに使用する体内の物質に擬態し、複製させないようにするというものなのだそうです。そうするとウイルスの生存期間は24時間程度と言われていますので、薬でウイルスのコピーをさせない間に、ウイルスが寿命を迎えると言う寸法です。</p>
+<p><a href="https://www.jmedj.co.jp/journal/paper/detail.php?id=14305" target="_blank"><img src="https://www.jmedj.co.jp/journal/paper/assets/images/global/logo.png"><strong>緊急寄稿（2）新型コロナウイルス感染症（COVID-19）治療候補薬アビガンの特徴（白木公康）｜Web医事新報|日本医事新報社</strong>緊急寄稿（2）新型コロナウイルス感染症（COVID-19）治療候補薬アビガンの特徴（白木公康）www.jmedj.co.jp</a></p>
+<p>これもう人類勝ったやろ、と思いますが、この薬まだ認可されてない。タミフルみたいにインフルと診断されれば当然のように処方してもらう、ってことはできません。</p>
+<p>これがもし認可されるまでに時間がかかったら、どんなリスクがあるか？</p>
+<p>そりゃもう、</p>
+<p><strong>ウイルスが変異して、「これアビガンじゃん」ってバレて、複製するときに避けられちゃったら</strong>…時間をかけて開発したせっかくの薬が効かず、他の治療薬を開発しなければいけなくなります。</p>
+<p>イタリアなどでは感染者の一割以上が亡くなっていますから、全人類に感染した場合このウイルスは最終的に億単位の人類を死に追いやるかもしれません。</p>
+<p>そうしたら、ずっと家で自粛か、もう諦めて通常通り触れ合うかです。ただ死の危険性があるとわかっていながら、市中へ出るのは誰もが嫌でしょう。</p>
+<p>アビガンが効かなくなってしまったら、我々はずっと引きこもり。</p>
+<p>生殖行為は家族以外の人と触れ合うため、危険を伴うものになります。出生率が下がる。</p>
+<p>今はZoom合コンと言う新しい出会い方も生まれているようですが、結局触れ合うことができないと、子供は生まれませんので。</p>
+<p>日本人は緩やかに、絶滅に向かっていくことになりますね。</p>
+<p>だからこそ、今私たちは全員が感染拡大を防止する行動を取らないといけないのだと思います。</p>
+<p>このソーシャルディスタンス戦略は、単に感染者を減らして今生きている人類を助けるだけではないんですね。</p>
+<p>治療法が確立されるまで時間を稼いだり、感染を重ねる中でウイルスが変異する可能性を極力減らす効果も目論んでいて、それができないと人類滅ぶかもと思って取り組むと、より気が引き締まるのではないでしょうか。</p>
+<p>日々流れている情報を受け止めて、噛み砕いて、どうなるのかなぁと考えてみたら、</p>
+<p>自分が何をしなきゃいけないか、はっきりした気がします。</p>
+<p>情報が少なくて不安になるのは仕方ないと思います。ストレスにもなると思います。</p>
+<p>僕と言う人間は、気になったことがあるまま眠れないので、よく考えたらスッキリしました。</p>
+<p>あなたはどうですか？</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruby silverとAWS SAA-C02合格したけど、勉強したくないなと思ってしまった話。 | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2020-10-05-ruby-silver-aws-saa-exam-results/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="らっしゃっせー、右ねじです。
+" />
+
+
+<meta name="keywords" content="IT,レポ">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2020-10-05-ruby-silver-aws-saa-exam-results/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="Ruby silverとAWS SAA-C02合格したけど、勉強したくないなと思ってしまった話。">
+  <meta property="og:description" content="らっしゃっせー、右ねじです。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-10-05T15:07:51+09:00">
+    <meta property="article:modified_time" content="2020-10-05T15:07:51+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-9276646088ee6ac4f544.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-6519a5491f03f795c041.png">
+    <meta property="og:image" content="https://img-a.udemycdn.com/course/480x270/2170164_3e6f.jpg?NkshbLhsWR1CY5YpxR1VhYHxc8s3k4EwklFwJ09rD3mzPJFmjM7i3vBegCea76hXij7a0J1HFtLIZppObi9Ze3d0U4xbXaI2_g8Bwy54b6IOGgawMx6c8oNEXalJCw">
+    <meta property="og:image" content="https://img-a.udemycdn.com/course/480x270/2325976_1625.jpg?50UTa4May9er8lYK_tqFDzUGHhumgAFCIxjTqRFH7-kxjsjqVC-9QT969yL29e42GHtmNbUX0NIHWkXX6Kp0D1-W2q288sJcwRbxf3xPxn_gTCdsHJi8UAEONsicIA">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-9276646088ee6ac4f544.jpg">
+  <meta name="twitter:title" content="Ruby silverとAWS SAA-C02合格したけど、勉強したくないなと思ってしまった話。">
+  <meta name="twitter:description" content="らっしゃっせー、右ねじです。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="Ruby silverとAWS SAA-C02合格したけど、勉強したくないなと思ってしまった話。">
+  <meta itemprop="description" content="らっしゃっせー、右ねじです。">
+  <meta itemprop="datePublished" content="2020-10-05T15:07:51+09:00">
+  <meta itemprop="dateModified" content="2020-10-05T15:07:51+09:00">
+  <meta itemprop="wordCount" content="113">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-9276646088ee6ac4f544.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-6519a5491f03f795c041.png">
+  <meta itemprop="image" content="https://img-a.udemycdn.com/course/480x270/2170164_3e6f.jpg?NkshbLhsWR1CY5YpxR1VhYHxc8s3k4EwklFwJ09rD3mzPJFmjM7i3vBegCea76hXij7a0J1HFtLIZppObi9Ze3d0U4xbXaI2_g8Bwy54b6IOGgawMx6c8oNEXalJCw">
+  <meta itemprop="image" content="https://img-a.udemycdn.com/course/480x270/2325976_1625.jpg?50UTa4May9er8lYK_tqFDzUGHhumgAFCIxjTqRFH7-kxjsjqVC-9QT969yL29e42GHtmNbUX0NIHWkXX6Kp0D1-W2q288sJcwRbxf3xPxn_gTCdsHJi8UAEONsicIA">
+  <meta itemprop="keywords" content="IT,レポ">
+
+      <header>
+        <h1 itemprop="headline">Ruby silverとAWS SAA-C02合格したけど、勉強したくないなと思ってしまった話。</h1>
+        <div class="text-sm">
+          
+            Monday, October 5, 2020
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Monday, October 5, 2020
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=Ruby&#43;silver%E3%81%A8AWS&#43;SAA-C02%E5%90%88%E6%A0%BC%E3%81%97%E3%81%9F%E3%81%91%E3%81%A9%E3%80%81%E5%8B%89%E5%BC%B7%E3%81%97%E3%81%9F%E3%81%8F%E3%81%AA%E3%81%84%E3%81%AA%E3%81%A8%E6%80%9D%E3%81%A3%E3%81%A6%E3%81%97%E3%81%BE%E3%81%A3%E3%81%9F%E8%A9%B1%E3%80%82&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-10-05-ruby-silver-aws-saa-exam-results%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-10-05-ruby-silver-aws-saa-exam-results%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=Ruby&#43;silver%E3%81%A8AWS&#43;SAA-C02%E5%90%88%E6%A0%BC%E3%81%97%E3%81%9F%E3%81%91%E3%81%A9%E3%80%81%E5%8B%89%E5%BC%B7%E3%81%97%E3%81%9F%E3%81%8F%E3%81%AA%E3%81%84%E3%81%AA%E3%81%A8%E6%80%9D%E3%81%A3%E3%81%A6%E3%81%97%E3%81%BE%E3%81%A3%E3%81%9F%E8%A9%B1%E3%80%82&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-10-05-ruby-silver-aws-saa-exam-results%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>らっしゃっせー、右ねじです。</p>
+<h1 id="久しぶりに勉強の話"><strong>久しぶりに勉強の話</strong></h1>
+<ul>
+<li>弊社は元々自己啓発サポートの一環で、IPA系資格取得のサポート(通信講座受講料・合格時の奨励金)があった</li>
+<li>僕自身は基本情報技術者・情報セキュリティマネジメントは取得済み。応用情報を受験しようかと準備していた</li>
+<li>2020年に会社の方針が変わり、IT関連職の社員には、IPA系の資格よりも実務系の資格、要はクラウドサービスや言語ごとの認定資格を取得するようお達しがでた</li>
+<li>事前になんの資格を目指すかのアンケート（選択肢に「無し」はない）に基づいて、個人のタスクに資格取得が追加</li>
+<li>それに伴い、資格取得に向けた通信講座の受講料を会社が負担する、資格合格時には受験料を会社からキャッシュバックするのをプレ運用開始</li>
+<li>資格取得に向けた学習状況・資格取得状況は、プラス分のみ評価に影響する(ってことは、やらない人は相対的にマイナスじゃんね)</li>
+<li>ちなみに僕はRuby silver取りたいなんて希望してない。</li>
+</ul>
+<p><strong>そして、資格取得のための勉強時間は、勤務時間には含まない。</strong></p>
+<p>会社が出した金で会社の指示で勉強してるのに勤務時間に入らないの本当に納得がいかないので、僕なりの抵抗として暗記で時間をかけずに資格を取ってやることにした。</p>
+<h2 id="ruby技術者認定試験-silver">Ruby技術者認定試験 silver</h2>
+<p><img src="/images/wordpress-9276646088ee6ac4f544.jpg"></p>
+<p>勉強時間</p>
+<p>9/26：6時間</p>
+<p>9/27：6時間</p>
+<p>9/28 合格</p>
+<p>前提：RubyはやったことないけどRuby on Railsは少し触ったことがある。</p>
+<p>わかる人はわかると思うけど、Rubyだけ勉強したって何にもならない。</p>
+<p>しかもEOL過ぎたRuby2.1系の問題しか出ない。</p>
+<p>問題は文法とモジュールだけ覚えれば何とかなる。</p>
+<p>RExというRuby技術者認定試験用の問題集サイトがあって、そこが300問収録してるので、それを16周した。</p>
+<p>1回50問なので累計800問解いたことになる。</p>
+<p><a href="https://rex.libertyfish.co.jp/" target="_blank"><strong>REx - Ruby Examination</strong>RubyExaminationrex.libertyfish.co.jp</a></p>
+<p>ただ問題集1種類だけで試験に臨むのはさすがに怖かった(一応受験料が1.6kするし)のと、RExやっててわからなかったときに参照しようと思って参考書兼問題集を一冊買っていたので、最後はその問題集を解いた。</p>
+<iframe frameborder="0" marginheight="0" marginwidth="0" scrolling="no" src="//rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&amp;bc1=000000&amp;IS2=1&amp;bg1=FFFFFF&amp;fc1=000000&amp;lc1=0000FF&amp;t=rightscrew-22&amp;language=ja_JP&amp;o=9&amp;p=8&amp;l=as4&amp;m=amazon&amp;f=ifr&amp;ref=as_ss_li_til&amp;asins=B0756VF9Y3&amp;linkId=ddf1fc1b9dd00e035cb3db525b273cdd" style="width:120px;height:240px;"></iframe>
+<p>どちらかというと問題集のほうが難しく、RExで全くでなかった問題があった。</p>
+<p>実際の試験でも問題集の内容のほうが当たってた感じだったので、必ず問題集も解いておくべきだと思う。</p>
+<p>100点満点中、75点以上で合格のところ、80点だった。最低限の労力で取れた感がすごい。</p>
+<p>会社の援助でオンラインプログラミング学習ツールでもRubyを勉強してはいたけど、あんなものやっててもどのモジュールがどれと同じかなんて全然身につかない。</p>
+<p>ヒントを頼りに空気読んで文字打ち込むだけのツールだと思った。</p>
+<p>それよりも試験形式でひたすら問題を解いたほうが、間違えた時の脳への浸透率が高い。</p>
+<p>この勉強を始める直前に「資格試験を短期間で突破できるのか」という企画を思いついてサムネを作った。 ただ暗記なので、勉強中に配信できるものが特になく、作業用BGMと問題解いてる画面を出すだけになった。 昔テレビであったドラゴン桜的な企画って、めちゃくちゃ大変なんだなぁと思った。</p>
+<p><a href="https://www.youtube.com/watch?v=8PmonjNTwFk" target="_blank">https://www.youtube.com/watch?v=8PmonjNTwFk</a></p>
+<h2 id="aws-ソリューションアーキテクト-アソシエイト">AWS ソリューションアーキテクト アソシエイト</h2>
+<p>勉強時間</p>
+<p>10/3：3.5時間</p>
+<p>10/4：5時間</p>
+<p>10/5 合格</p>
+<p>前提：3年前にAWSで画像配信サービスのAWS管理だけ担当、去年AWS Cloud9を使うUdemy講座で少し触れた。</p>
+<p><img src="/images/wordpress-6519a5491f03f795c041.png"></p>
+<p>これは運が悪いことに、今年僕が受験する前に数年ぶりの試験内容アップデートがあったらしく、世に出ている参考書類が陳腐化していた。</p>
+<p>会社負担の通信講座は新バージョン対応だったのでまじめに勉強すれば多分大丈夫だったと思う。</p>
+<p>しかしまじめに勉強するのが目的ではないのでほぼ垂れ流し受講だった。</p>
+<p>けど、途中の小テストも全てクリアし、模擬試験も90%以上取れるように再テストして修了した。</p>
+<p><a href="https://www.udemy.com/course/aws-associate/" target="_blank"><img src="https://img-a.udemycdn.com/course/480x270/2170164_3e6f.jpg?NkshbLhsWR1CY5YpxR1VhYHxc8s3k4EwklFwJ09rD3mzPJFmjM7i3vBegCea76hXij7a0J1HFtLIZppObi9Ze3d0U4xbXaI2_g8Bwy54b6IOGgawMx6c8oNEXalJCw"><strong>これだけでOK！ AWS 認定ソリューションアーキテクト – アソシエイト試験突破講座（SAA-C02試験対応版）</strong>【SAA-C02試験版にアップデート】アソシエイト試験突破に必要な経験と知識を600ページ以上の理論学習、20サービス以上のハンズオン、3回分の模擬テストで獲得していきます！ 網羅的にAWSを利用していく基礎力を身に着けることが可能です！www.udemy.com</a></p>
+<p>たださすがにこれでは受かる気がしなかったので、自腹でもう一講座、6回分の模擬試験が入ったやつを受講した。</p>
+<p><a href="https://www.udemy.com/course/aws-knan/" target="_blank"><img src="https://img-a.udemycdn.com/course/480x270/2325976_1625.jpg?50UTa4May9er8lYK_tqFDzUGHhumgAFCIxjTqRFH7-kxjsjqVC-9QT969yL29e42GHtmNbUX0NIHWkXX6Kp0D1-W2q288sJcwRbxf3xPxn_gTCdsHJi8UAEONsicIA">**【SAA-C02版】AWS 認定ソリューションアーキテクト アソシエイト模擬試験問題集（6回分390問）**02版から頻出問題を増やし、出なくなった問題を削減してアップデートしたSAA-C02版模擬試験です。試験レベルで難易度の高めの問題などを中心に構成しており、今一歩合格が出来ていない方向けの最終仕上げとしての問題集です。www.udemy.com</a></p>
+<p>1~4回目まで受講した時点で4時間近くになってしまったので、最後に新バージョン対応問題だけ解いて、寝た。</p>
+<p>ちなみに模擬試験だけ受けているので、1回目は基本的に6割も取れない。</p>
+<p>回答解説を全問分おさらいして、再テストして90%以上とれたら次を受けるという進め方だった。</p>
+<p>翌朝、新バージョン対応問題を解いてみたら100%だったので、試験会場に向かいながら最後の5回目の模擬試験を解いていたが、正答率40%だった。</p>
+<p>おさらい途中で着いてしまったので勉強はそこまで。</p>
+<p>ぶっちゃけ実際の問題は模擬試験に出てきた内容とは結構違って、おいふざけんなと思いました。 いや、すみません、そりゃそうですよね。 いつでも受験できるテストな代わりに、試験後に問題を持ち帰ったり振り返ったりできないし、答え合わせとかもないので。</p>
+<p>実際の試験の問題設定がかなりふわっとした状況に対して、ソリューションアーキテクトとしてどうアドバイスすべきか？という内容が多かった。意図的に言葉足らずになっている感もありました。</p>
+<p>このへんは普段の仕事のときと同じく、「問題の根本はどこか？」を想像しながら話を聞くことだと思いました。</p>
+<p>これは個人の感想ですが、模擬試験とか受けてるときからメモを一切取らず、頭の中で構成を思い浮かべて解いていたおかげで、実際もほぼ文章読むだけで状況が把握できていた気がします。</p>
+<p>メモをとることもできますが、時間の無駄だし、どうしても書くうちに情報が乱雑になってしまうから、そこの修正とかに気を取られないで済んだ。</p>
+<p>手ごたえ的には40%くらいしか解けた気がしなかったので、「まぁこれも経験だ」と思って試験終了したら、画面に合格と出ていたので信じられなかった。</p>
+<p>暗記だから実際には役に立たないだろうと思ったけど、模擬試験から実務問題までかなりの割合で、</p>
+<ul>
+<li>ストレージとDBインスタンスタイプの選定</li>
+<li>サーバーレスのアプリケーション実行</li>
+<li>グローバルなコンテンツ配信</li>
+<li>オンプレ環境とAWSの接続・移行手段</li>
+</ul>
+<p>について問われていたので、その辺のことを考える上では「確かこんな機能があってこの組み合わせが最適だったな」ぐらいは覚えてしまった。</p>
+<p>会社のやり方にムカついてサボったつもりなのに 合格してたし、知識として役に立ってしまいそうだ。</p>
+<h2 id="なにはともあれもう勉強しなくてよくなったって考えているのが最悪だし最大の失敗"><strong>なにはともあれ、もう勉強しなくてよくなった。って考えているのが最悪だし最大の失敗。</strong></h2>
+<p>僕は何かやらなきゃいけないことが残っているのに、別のことに手を付けるというのが苦手。なんとなく気が引けて楽しめなくなる。</p>
+<p>そしてそれはこの、「業務時間外に勉強しろよ」という会社の方針のせいで休日を休日として楽しめなくなることに繋がっていて、早く何とかしたいけど勉強するのは癪で、なかなか手を出せずにいたので、今日までかかってしまった。</p>
+<p>本当に弊社、人をやる気にさせるのが下手なんだよ。</p>
+<p>何が一番腹が立つって、</p>
+<p>超忙しい業務を抱えてるのに業務時間を圧迫されて、</p>
+<p>こういう資格取得関係のチームに入れられて(正式な人事発令ではないから評価上なんのメリットもない)、</p>
+<p>会議のたびに色々提言してきたのに、その都度うやむやにされたことだ。</p>
+<p>結果的にこの資格取得カリキュラムは、僕にとって納得いかない、</p>
+<p>「個人のやる気を引き出せないもの」になってしまった。</p>
+<ul>
+<li>意見を聞く気がないなら会議に呼ぶな</li>
+<li>どうでもいい雑務をさせるためだけに兼務の人間しかいないチームを作るな</li>
+<li>忙しいっつってんのが聞こえないのか</li>
+</ul>
+<p>普段はいろいろ決定しないといけない仕事なので、こんなにいろいろ言っても何も反映されず何もよくなっていかない状況って初めて経験した。</p>
+<p>「仕事上の決定権がない」ってメンタルヘルス低下させる要因なんだよな、というのを身をもって実感した。</p>
+<p>推進しなければいけない立場にいたのに、多分社内で僕が一番モチベーションが低かった。</p>
+<p>こんなことから早く離れたい、終わらせたい、そう思ってしまった。</p>
+<p>数日間のプレッシャースタディで片づけることができたからよかったけど、これで不合格だったらまた勉強しないといけなかったんだと思うとぞっとする。</p>
+<p>納得がいってないことを無給で、自分で終わらせることができない勉強を合格するまでしなければいけないと思うと…</p>
+<p><strong>いややっぱ業務だろこれ。</strong></p>
+<p>会社への帰属意識とか、正義感・責任感みたいなものをふわっと掴んで、なんとなくやらなきゃいけない雰囲気。</p>
+<p>忖度なんて言う言葉が最近流行語になりましたけど、めくりをはがしたら書いてあったレベルでピッタリ合う状況。</p>
+<p>「はっきり言われてないけど、多分やらないといけないんだよな」っていうタスクって僕調べで最もメンタルヘルスによくない。</p>
+<p>皆さん楽しくない勉強をさせてしまい申し訳ない。</p>
+<p>でも僕はそうならないように、色々提言したけどすべて却下されたんです。</p>
+<p>恨むならあのファッキンアスホールを恨んでくれ。じゃあな。</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

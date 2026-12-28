@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五里霧中のもやもやをできる限り言語化した駄文だよ | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2019-12-27-putting-confused-thoughts-into-words/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="いまから駄文を書くよ。
+" />
+
+
+<meta name="keywords" content="思考">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2019-12-27-putting-confused-thoughts-into-words/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="五里霧中のもやもやをできる限り言語化した駄文だよ">
+  <meta property="og:description" content="いまから駄文を書くよ。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2019-12-27T01:12:38+09:00">
+    <meta property="article:modified_time" content="2019-12-27T01:12:38+09:00">
+    <meta property="og:image" content="https://www.instagram.com/p/B6is_TbJzdX/media?size=l">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.instagram.com/p/B6is_TbJzdX/media?size=l">
+  <meta name="twitter:title" content="五里霧中のもやもやをできる限り言語化した駄文だよ">
+  <meta name="twitter:description" content="いまから駄文を書くよ。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="五里霧中のもやもやをできる限り言語化した駄文だよ">
+  <meta itemprop="description" content="いまから駄文を書くよ。">
+  <meta itemprop="datePublished" content="2019-12-27T01:12:38+09:00">
+  <meta itemprop="dateModified" content="2019-12-27T01:12:38+09:00">
+  <meta itemprop="wordCount" content="75">
+  <meta itemprop="image" content="https://www.instagram.com/p/B6is_TbJzdX/media?size=l">
+  <meta itemprop="keywords" content="思考">
+
+      <header>
+        <h1 itemprop="headline">五里霧中のもやもやをできる限り言語化した駄文だよ</h1>
+        <div class="text-sm">
+          
+            Friday, December 27, 2019
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Friday, December 27, 2019
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E4%BA%94%E9%87%8C%E9%9C%A7%E4%B8%AD%E3%81%AE%E3%82%82%E3%82%84%E3%82%82%E3%82%84%E3%82%92%E3%81%A7%E3%81%8D%E3%82%8B%E9%99%90%E3%82%8A%E8%A8%80%E8%AA%9E%E5%8C%96%E3%81%97%E3%81%9F%E9%A7%84%E6%96%87%E3%81%A0%E3%82%88&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-12-27-putting-confused-thoughts-into-words%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-12-27-putting-confused-thoughts-into-words%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E4%BA%94%E9%87%8C%E9%9C%A7%E4%B8%AD%E3%81%AE%E3%82%82%E3%82%84%E3%82%82%E3%82%84%E3%82%92%E3%81%A7%E3%81%8D%E3%82%8B%E9%99%90%E3%82%8A%E8%A8%80%E8%AA%9E%E5%8C%96%E3%81%97%E3%81%9F%E9%A7%84%E6%96%87%E3%81%A0%E3%82%88&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-12-27-putting-confused-thoughts-into-words%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>いまから駄文を書くよ。</p>
+<p>右ねじです。</p>
+<p>もう駄文は始まっているよ。駄文だから、結論も新しい発見もないし、批評家もアドバイスもいらないよ。</p>
+<p>本当に考えても仕方のないことを考えてしまって、吐き出したいというだけでここに書いてるよ。そうだよここも駄文だよ。この記事は駄文から始まって駄文で終わるからオセロ式に全部駄文だよ。</p>
+<p>僕はオタクなわけだけど、なんのオタクかと聞かれるとはっきりと答えられないくらいには、色んなものがちょっとずつ好きだよ。<br>
+PCとかカメラが好きだし、アニメやアイドルも好きだし、映画や音楽、スポーツもキャンプも大好きだよ。</p>
+<p>色々な趣味を持つと、ひとつひとつに費やせる時間というのは、短くなっていくよ。<br>
+それがすべて自分の好きなタイミングで楽しめる趣味であればまだ融通がきくけど、<br>
+スポーツ観戦・アイドルや音楽のライブ・観劇等の「この瞬間にしかない」ものの場合は、その前後も含めたスケジューリングが必要なので、なおさら他のことをする時間は減るよ。友達が多い人は打ち上げもあるよ。これは言わなくても良かったかな。駄文だし気にしないよ。</p>
+<p>そしてフルタイムで働いている場合、基本的に平日は夕方まで何もできないし、ぶっちゃけ家に帰っても翌日仕事行くために体力を充電している状態だから、基本何もできないよ。</p>
+<p>土日は土日で洗濯したり掃除をしたりして、人によっては病院行ったり家族の面倒を見たりして、平日より忙しく過ごしたりしているよ。</p>
+<p>さらに今や30歳の平均年収が400万という水準になってきてるよ。仮に年2回、2ヶ月分のボーナスが出る会社だったとして額面で月25万、手取りは20万程度になるよ。そこから一人暮らしの場合は家賃水道光熱費食費消耗品費がかかって、仮にそれが14万円でおさまったとしよう。多分首都圏だったら、職場まで30分以内の電車通勤で妥協した感じだね。でもこれは例えばの話だから、首都圏でも14万円あれば基礎的な生活はできる、というところから始めよう。さあ残りの6万円、あごめん美容院とか服とかで1万くらい使っちゃうかもだから残り5万円ね。そういえば今月は飲み会が2回あったからそれで4万円になってたわ。で、貯金は？</p>
+<p>手元に残る「自由に使っていいお金」って、毎月ほんと大した額残らないんだなぁと、一人暮らしをしてみて思うわけですよ。実家住みでバイトしてる高校生の方が自由あるぞと。全く趣味がなければ一人暮らししても何とかなるだろうけど、逆に言えば趣味を楽しもうと思ったら実家に住む以外ないんじゃないかと思うよ。でも自立しないといけないと思ったから僕は一人暮らししてるよ。それもそれぞれの考え次第だよ。</p>
+<p>自由な時間と自由なお金が僕達にはあまり無いのが、現実なんだよ。それはもう受け入れるしかないんだよ。税金が高いとかではないと僕は思うよ。</p>
+
+
+
+  <blockquote>
+    <p>1990バブル崩壊</p>
+<p>1995阪神・淡路大震災（震度7）</p>
+<p>2001アメリカ同時多発テロ</p>
+<p>2004新潟中越地震（震度7）</p>
+<p>2008リーマンショック</p>
+<p>2011東日本震災（震度7）</p>
+<p>2015熊本地震（震度7）</p>
+
+  </blockquote>
+
+<p>こんなところに住んでたら、勤め先の企業が貯めこまなきゃと思うのは仕方ないよ。数年ごとに外部要因で業績に大きな打撃があったとしても、持ち直すまでの体力とも言えるんだから。このことを考えると、この国で働く上で大幅に給与を上げてもらうのは難しいと言う他ないよ。</p>
+<p>東京一極集中が何をきっかけで始まったかは知らないけど、地方都市が徐々にマーケットとして衰退していったとしたら、大企業も人もエンタメも東京に集まるのはある意味仕方がないと思うよ。そうして衰退した地方都市で存続するために地方の賃金が下がって、また一人東京へ出ていってマーケットが小さくなるよ。これをどうしたらいいか考えるのは、流石にもう奉仕の域だと思うよ。</p>
+<p>そして過密になった東京で働く人は安いベッドタウンから時間をかけて通勤するわけだよ。時間がまたなくなっていくよ。そんでもって企業から見ると「人手不足」なんですってよ。一人あたりの仕事量が増えていってまた自由時間がなくなるよ。そりゃ帰宅したOLもスマホいじりながら泣くってなもんだよ。</p>
+<p>ここからが駄文の本題だよ。</p>
+<p>働くのは正直楽しい時も楽しくない時もあるし、やらなくて生きていけるならやらないよ。</p>
+<p>僕達が自由な時間もお金も少ないこんな中で、それでも働く理由って何なの？って考えると、それは僕にとっては<strong>趣味の資金源</strong>、ということなんだよ。</p>
+<p>趣味は「お金と時間を使って良い思いをする」ものなんだよ。労働とは真逆の性質で、何よりも優先すべきものだと僕は思うよ。だからさっき手取りからいくら残るか計算したときに、本当は一番最初に「趣味に10万使う」とかを決めないといけないし、スケジュール帳は可能な限り趣味で埋めないといけないと思ってるよ。仕事とか貯金とかはその空いた時間余ったお金で考えればいいよ。</p>
+<p>大人になるまでにある程度構築した趣味が、社会人生活の活力になる。仕事のストレス発散に、趣味を楽しむ。</p>
+<p>趣味のためにお金が必要だったら仕事もがんばれるし、趣味でめちゃくちゃ楽しい思いができたら仕事で多少嫌なことがあっても受け流せる。</p>
+<p>この考え方はどうやら、僕だけがそうというわけじゃないみたいですね。良いですよね、趣味。</p>
+<p>で、そうなると恐れるべきは「趣味がなくなること」および「趣味の対象がなくなること」じゃないかなぁと思うんですよ。趣味がなくなった人は仕事を我慢できなくなったり、最悪人間を辞めちゃうかもしれない。極端な話ですが。</p>
+<p>一つの趣味がなくなるとき、その影響を受けるのが一人だったらまだいいですよ。でも、そんな職人タイプの趣味なかなかないわけで、100人200人とか、場合によっては数万人規模の「生きがい」と「働く理由」を失うリスクがあると考えたら結構怖くないですか？</p>
+<p>じゃあ今度は、趣味及び趣味の対象がなくならないためには、何が必要かを考えるわけですよ。</p>
+<p>趣味がなくなるという概念を体系的に整理すると、</p>
+<ul>
+<li>趣味の対象人物がいなくなる（引退とか）</li>
+<li>趣味を楽しむ仲間がいなくなる（不仲とか）</li>
+<li>趣味を続けるモチベーションがなくなる（評価されない・成果がでない）</li>
+<li>趣味に使える時間・お金がなくなる（負のスパイラルの結果）</li>
+</ul>
+<p>こんくらいであってほしい。これ以上なくていい。</p>
+<p>自分との勝負になる「趣味の仲間と揉めない」「趣味に疑問を持たない」「働きすぎない」はどうにかコントロールしたとしても、「趣味の対象人物が辞めない」これだけは自分にはどうにもできない。</p>
+<p>推しが居なくなるリスクは常にある。だからオタクは「推しは推せるうちに推せ」とか言う。推しって、生命の一部を我々に提供してくれているけど、本人も一度きりの人生を生きているわけだから…</p>
+<p>僕は自分の推しにはコンテンツを生み出すよりも、自分の人生を優先してほしいと思っていますよ。アイドルが恋愛をして幸せになるのも、スポーツ選手がより高いレベルのチームへ移籍するのも喜んで祝いたいと思う。でもいろんな考えの人もいるし、いろんなコンディションで、推しが居なくなったらヤバイぎりぎりの状態の人もいる。</p>
+<p>最大公約数的に全員がハッピーになるためには、推しが活動を続けるのに十分な資金と、モチベーションを与え続けて、活動を通して他で感じられないほど幸せになってくれるしかない。この世にあるエンタメはすべてこの支援の仕方が、必要経費や必要やる気を上回ったときにのみ存在することができる。だからもう、趣味に湯水のようにお金を使いたいオタクほど、「趣味以外の生活を効率よく無駄なくやる」「収入を上げる努力をする」という高度な頑張りをやるしかないんですよ。</p>
+<p>また、推しのモチベーションをアップさせるために、数字を作ってあげられるようになるためには、どうしたら良いんでしょうね。一人ひとりに合った刷り込み方をしないと逆効果なんだと思うけど、それをするためには一人ひとりと向き合っていた<strong>過去</strong>が必要になるので…推しのためになるオタクへの道は、一朝一夕にはいかないんだと思うよ。</p>
+<p>頑張って広めようとしても、結局広めたい相手も限られた時間とお金の中で趣味を楽しんでいるわけだから、その時間を邪魔せずに、スキマ時間にちょっとだけ見てみようかなと思ってもらえるような方法で、さり気なくそこに良さをおいておく以上のことはできないよね…。勧め方が悪いと推しの印象まで悪くなってしまうから。目障りにならない程度を見極めながら根気強くやって、その結果幸運にも、その人の趣味ビルボードに推しの名が上がっていくのを待つしかないんだよ。</p>
+<p>最終的にハマってくれなくても、推しも相手もあなたも悪くない、ということは認めないといけないよ。一人ひとりに最適な趣味はあって、それは自分自身にしか評価できないものだから。</p>
+<p>冷静に、ひとりひとりに合った勧め方を考えよう。</p>
+<p>で？っていう話なんだけど、駄文なんで許してください。</p>
+<p>なんでこんなことを考えたかと言うと、20年追いかけている浦和レッズと言う趣味に、自分の中でモチベーションが低下してきていたからです。</p>
+<p>推し始めてから10年くらいはどちらかと言うと強いクラブだったので、すべてが楽しかったし、サポーターが増えてたし、熱いサポートをモチベーションに選手が燃えて、優勝するような好循環があった。</p>
+<p>そこから先、5年くらいは優勝はできなかったり降格の危機があったりもした。</p>
+<p>そしてまたトーナメント戦は優勝できたりもしたけど、10年以上リーグ優勝できてないという負い目があって、クラブもサポーターも焦りがあったり、そのせいで後手後手の人員計画になったり、また降格の危機に瀕したりした。</p>
+<p>そんな様子を見ていて、20年見てきたクラブが明らかにぐらついている今、自分の推すモチベーションも揺らいできたんです。</p>
+<p>僕は浦和レッズが好きだけど、スポーツだから勝てない時もあると思うけど、前に進むきっかけが無いこの2019年は試合観戦に向かうのが本当に嫌だった。</p>
+<p>そんなときに「<a href="https://note.com/pepmisha" target="_blank">浦ビュー</a>」さんという戦術分析コンテンツがあって本当に良かったし、浦ビューさんが解説したSlackチームで、試合を見ながら議論したりACLの対策考えたりしたことで、「浦和レッズと言うコンテンツを楽しむ方法はまだ有った」と思ったのです。</p>
+<p>最終的に僕は、「勝つ浦和レッズ」が好きなんじゃなく、「サッカー」が好きなんだと趣味を再定義することにしました。浦和レッズじゃなくてもいい。サッカーは面白いから、日本代表でもJリーグクラブでも、面白いサッカーを見たい。その上で、愛着のある浦和レッズを応援することにします。</p>
+<p>だから僕は浦和レッズの試合観戦を通して、そこで起きているサッカーの面白いところを見出し、楽しんでいこうと思います。</p>
+<p>で！ごめんね長くて</p>
+<p>浦和レッズはサポーターが多いし、その中には言葉遣いが荒かったり、短気な人も多いです。僕の父も滅茶短気ですし。そういう人が、</p>
+<ul>
+<li>試合を見に行かず、グッズも買わず → 資金を注がない</li>
+<li>サポートせず → モチベーションを与えない</li>
+</ul>
+<p>となってしまうと推し（浦和レッズ）が継続できなくなる！という危機感を覚え、モヤモヤ悩んでいるんです。そのモヤモヤに、みなさんを巻き込んだのでした。</p>
+<p>浦和レッズにモチベーションを与えるには、サポーターができることは資金を注ぐことと、モチベーションを与えることをやらないといけません。僕は2020年はそれをやってから、趣味としての浦和レッズを楽しもうと思います。</p>
+<p>グッズを買い、スタジアムに行き、試合を声でサポートし、新規のサポーターが増えるために手段を講じ、クラブを支えたあとは、浦ビューSlackの皆さんと、実家の家族と、戦術分析を楽しむ。このルーティーンをやっていこうと。</p>
+<p>新規のサポーターを増やす（誰かをスタジアムに連れて行く）ためにも、戦術分析は重要になると思います。</p>
+<p>今僕は正直、「浦和レッズだから好き」ぐらいの語彙しかありませんが、浦和レッズが好きじゃない人からみたら、良さはどこにもありません。</p>
+<p>歌やアイドルの美貌のような、伝えやすい良さではないので、サッカー好きを増やすのはなかなか簡単なことではないなと、先日ふと思ったのでした。</p>
+<p>そんだけです。</p>
+<p>駄文はつづくよどこまでも、いつまでも</p>
+<p>また次の駄文でお会いしましょう。</p>
+<p><img src="https://www.instagram.com/p/B6is_TbJzdX/media?size=l"></p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

@@ -4,7 +4,7 @@ date: 2024-04-29T16:59:53+09:00
 draft: false
 toc: true
 tags: ["ウルトラワイドモニター", "JAPANNEXT", "アンバサダー"]
-cover: images/JAPANNEXT_37inch_curved.jpg
+cover: /images/JAPANNEXT_37inch_curved.jpg
 images:
   - "images/JAPANNEXT_37inch_curved.jpg"
 ---

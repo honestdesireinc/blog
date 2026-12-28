@@ -4,7 +4,7 @@ date: 2024-02-02T22:02:18+09:00
 draft: false
 toc: true
 tags: ["湯西川温泉","ワーケーション","Otell","アンバサダー"]
-cover: "images/Otell_Nikko_Yunishigawa.jpg"
+cover: "/images/Otell_Nikko_Yunishigawa.jpg"
 images:
   - "images/Otell_Nikko_Yunishigawa.jpg"
 ---

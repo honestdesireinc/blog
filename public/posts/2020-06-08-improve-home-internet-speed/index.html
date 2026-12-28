@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>家のネットの速度をどうにかしたかったからどうにかした | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2020-06-08-improve-home-internet-speed/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="
+" />
+
+
+<meta name="keywords" content="パソコン">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2020-06-08-improve-home-internet-speed/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="家のネットの速度をどうにかしたかったからどうにかした">
+  <meta property="og:description" content="">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-06-08T15:15:15+09:00">
+    <meta property="article:modified_time" content="2020-06-08T15:15:15+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-a72d68bce83d9ecee660.png">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-c9ad41cc3f468948d192.jpg">
+    <meta property="og:image" content="https://web116.jp/shop/hikari_r/sc_40ne2/shared/images/head/header_logo_116_ced.gif">
+    <meta property="og:image" content="https://flets-w.com/user/point-otoku/knowledge/wi-fi/assets/img/common/img_flets.svg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-36d859b425757d31e643.png">
+    <meta property="og:image" content="https://www.amazon.co.jp/%E3%80%90Amazon-co-jp-%E3%83%87%E3%83%A5%E3%82%A2%E3%83%AB%E3%83%90%E3%83%B3%E3%83%89-RT-AC59U-867Mbps-600Mbps/dp/B07Z82WB3V/1/batch/1/OP/A1VC38T7YXB528:355-9771472-7187339:HY98N9TSNS69P8YYEEYW$uedata=s:/%25E3%2580%2590Amazon-co-jp-%25E3%2583%2587%25E3%2583%25A5%25E3%2582%25A2%25E3%2583%25AB%25E3%2583%2590%25E3%2583%25B3%25E3%2583%2589-RT-AC59U-867Mbps-600Mbps/dp/B07Z82WB3V/uedata/unsticky/355-9771472-7187339/NoPageType/ntpoffrw%3Fstaticb&amp;id=HY98N9TSNS69P8YYEEYW&amp;pty=Error&amp;spty=PageNotFound&amp;pti=B079FDGH29:1000">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-a72d68bce83d9ecee660.png">
+  <meta name="twitter:title" content="家のネットの速度をどうにかしたかったからどうにかした">
+  <meta name="twitter:description" content="">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="家のネットの速度をどうにかしたかったからどうにかした">
+  <meta itemprop="description" content="">
+  <meta itemprop="datePublished" content="2020-06-08T15:15:15+09:00">
+  <meta itemprop="dateModified" content="2020-06-08T15:15:15+09:00">
+  <meta itemprop="wordCount" content="111">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-a72d68bce83d9ecee660.png">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-c9ad41cc3f468948d192.jpg">
+  <meta itemprop="image" content="https://web116.jp/shop/hikari_r/sc_40ne2/shared/images/head/header_logo_116_ced.gif">
+  <meta itemprop="image" content="https://flets-w.com/user/point-otoku/knowledge/wi-fi/assets/img/common/img_flets.svg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-36d859b425757d31e643.png">
+  <meta itemprop="image" content="https://www.amazon.co.jp/%E3%80%90Amazon-co-jp-%E3%83%87%E3%83%A5%E3%82%A2%E3%83%AB%E3%83%90%E3%83%B3%E3%83%89-RT-AC59U-867Mbps-600Mbps/dp/B07Z82WB3V/1/batch/1/OP/A1VC38T7YXB528:355-9771472-7187339:HY98N9TSNS69P8YYEEYW$uedata=s:/%25E3%2580%2590Amazon-co-jp-%25E3%2583%2587%25E3%2583%25A5%25E3%2582%25A2%25E3%2583%25AB%25E3%2583%2590%25E3%2583%25B3%25E3%2583%2589-RT-AC59U-867Mbps-600Mbps/dp/B07Z82WB3V/uedata/unsticky/355-9771472-7187339/NoPageType/ntpoffrw%3Fstaticb&amp;id=HY98N9TSNS69P8YYEEYW&amp;pty=Error&amp;spty=PageNotFound&amp;pti=B079FDGH29:1000">
+  <meta itemprop="keywords" content="パソコン">
+
+      <header>
+        <h1 itemprop="headline">家のネットの速度をどうにかしたかったからどうにかした</h1>
+        <div class="text-sm">
+          
+            Monday, June 8, 2020
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Monday, June 8, 2020
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E5%AE%B6%E3%81%AE%E3%83%8D%E3%83%83%E3%83%88%E3%81%AE%E9%80%9F%E5%BA%A6%E3%82%92%E3%81%A9%E3%81%86%E3%81%AB%E3%81%8B%E3%81%97%E3%81%9F%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%8B%E3%82%89%E3%81%A9%E3%81%86%E3%81%AB%E3%81%8B%E3%81%97%E3%81%9F&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-06-08-improve-home-internet-speed%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-06-08-improve-home-internet-speed%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E5%AE%B6%E3%81%AE%E3%83%8D%E3%83%83%E3%83%88%E3%81%AE%E9%80%9F%E5%BA%A6%E3%82%92%E3%81%A9%E3%81%86%E3%81%AB%E3%81%8B%E3%81%97%E3%81%9F%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%8B%E3%82%89%E3%81%A9%E3%81%86%E3%81%AB%E3%81%8B%E3%81%97%E3%81%9F&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-06-08-improve-home-internet-speed%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p><img src="/images/wordpress-a72d68bce83d9ecee660.png"></p>
+<p>ドゥオーモ右ねじです。</p>
+<p><a href="/images/wordpress-c9ad41cc3f468948d192.jpg"><img src="/images/wordpress-c9ad41cc3f468948d192.jpg"><strong>シエナ イタリア風に説明</strong>シエナ イタリア風に説明 [エンターテイメント] ようつべより転載www.nicovideo.jp</a></p>
+<p>今、毎日最低でも1～2時間ほどZoomでテレビ会議しています。</p>
+<p>うちはドコモ光の1Gbpsを契約しているのですが、どうもあまり速度が出なくて悩んでました。</p>
+<p>夕方とかがひどくて、<a href="https://www.speedtest.net/" target="_blank">Speedtest</a>で計測してみても2Mbpsとかだったんですよ。激遅。</p>
+<p>たまにPS4でゲームをダウンロードしようとすると、10GBとかあったりしますので何時間も待つ羽目になったりして最悪でしたね。</p>
+<p>ンで今はずっと家で仕事をしていて、Zoom MTGとかで速度遅くて快適に仕事できないのもダサいなと思い、解決してみることにしました。</p>
+<h3 id="1無線親機が11bgnだから遅いのか">1.無線親機が11b/g/nだから遅いのか</h3>
+<p>ネット回線を契約するときにレンタルした無線親機はこちら。</p>
+<p><a href="https://web116.jp/shop/hikari_r/sc_40ne2/sc_40ne2_00.html" target="_blank"><img src="https://web116.jp/shop/hikari_r/sc_40ne2/shared/images/head/header_logo_116_ced.gif"><strong>ひかり電話対応機器｜サポート情報｜通信機器トップ｜Web116.jp｜NTT東日本</strong>無線LAN機能内蔵タイプの「ひかり電話ルータ」です。本製品はNTT東日本の「ひかり電話」にご加入されたお客さまに、レンタルにてご提供させていただいております。web116.jp</a></p>
+<p>本体に書いてある通り、通信規格としては11b/g/n対応となっています。</p>
+<p>え、11n対応してんの？じゃあ結構速度出るはずじゃない？</p>
+<p><a href="https://flets-w.com/user/point-otoku/knowledge/wi-fi/wi-fi06.html" target="_blank"><img src="https://flets-w.com/user/point-otoku/knowledge/wi-fi/assets/img/common/img_flets.svg"><strong>IEEE802.「11b / 11g / 11a / 11n / 11ac / 11ad / 11ax」って何？｜ネットの知恵袋｜フレッツ光公式｜NTT西日本</strong>【ネットの知恵袋】＜Wi-Fi＞IEEE802.「11b / 11g / 11a / 11n / 11ac / 11ad / 11ax」って何？flets-w.com</a></p>
+<p>ほら、NTT西日本さんもこう言ってますよ。</p>
+<p>と思ってたけどダメでした。このSC-40NE「2」という端末のマニュアル見たら、規格の仕様が書いてありました。</p>
+<p><img src="/images/wordpress-36d859b425757d31e643.png"></p>
+<p>2.4GHz帯しか無く、伝送速度もMAXで300Mbpsですね。</p>
+<p>ただ規格値なので、実際はそんなに速度が出てなかったということです。</p>
+<p>では、この無線親機を変えればいいのかな？</p>
+<h3 id="2無線親機を変えたけど思うような速度が出ない">2.無線親機を変えたけど思うような速度が出ない</h3>
+<p>無線親機を購入してみました。買ったのはASUSのRT-AC59Uです。</p>
+<p><a href="https://www.amazon.co.jp/%E3%80%90Amazon-co-jp-%E3%83%87%E3%83%A5%E3%82%A2%E3%83%AB%E3%83%90%E3%83%B3%E3%83%89-RT-AC59U-867Mbps-600Mbps/dp/B07Z82WB3V" target="_blank"><img src="https://www.amazon.co.jp/%E3%80%90Amazon-co-jp-%E3%83%87%E3%83%A5%E3%82%A2%E3%83%AB%E3%83%90%E3%83%B3%E3%83%89-RT-AC59U-867Mbps-600Mbps/dp/B07Z82WB3V/1/batch/1/OP/A1VC38T7YXB528:355-9771472-7187339:HY98N9TSNS69P8YYEEYW$uedata=s:/%25E3%2580%2590Amazon-co-jp-%25E3%2583%2587%25E3%2583%25A5%25E3%2582%25A2%25E3%2583%25AB%25E3%2583%2590%25E3%2583%25B3%25E3%2583%2589-RT-AC59U-867Mbps-600Mbps/dp/B07Z82WB3V/uedata/unsticky/355-9771472-7187339/NoPageType/ntpoffrw%3Fstaticb&amp;id=HY98N9TSNS69P8YYEEYW&amp;pty=Error&amp;spty=PageNotFound&amp;pti=B079FDGH29:1000">**Amazon.co.jp： ASUS デュアルバンド WiFi 無線LAN ルーター RT-AC59U Black 867Mbps+600Mbps 最大15台 3LDK 2階建向け RT-AC59U(**Amazon.co.jp： ASUS デュアルバンド WiFi 無線LAN ルーター RT-AC59U Black 867Mbps+600Mbps 最大15台 3LDK 2階建向け RT-AC59U(B): パソコン・周辺機器www.amazon.co.jp</a></p>
+<p>11ac規格対応なので、5GHz帯の通信が867Mbpsまで、2.4GHz帯が600Mbpsまで。</p>
+<p>会社PCをはじめとして手持ちのPCはだいたい5GHz対応なので、それを使えば速度が改善するはずです。</p>
+<p>しかし、調子いい時でも40Mbpsくらいしか出ません。なぜ…なぜなの…なぜなのよぉ！！！</p>
+<p><a href="https://www.youtube.com/watch?v=1xhbATKOQsA" target="_blank">https://www.youtube.com/watch?v=1xhbATKOQsA</a></p>
+<p>一応ルーターのDNS設定とかもいじってみたけど、なかなか解決の糸口が見つかりませんでした。</p>
+<h3 id="3それはある日偶然ビックカメラで">3.それはある日偶然、ビックカメラで</h3>
+<p>うだうだ悩むのはやめて、まぁいっか！と気持ちを切り替えた僕は、PC周りをすっきりさせるためにUSBハブを買いにビッカメへ行きました。</p>
+<p>そこでたまたま無線ルーターコーナーを見たとき、この問題のことを思い出したのです。</p>
+<p>僕は正直諦めかけてましたが、回線自体は光で1Gbpsだし、無線親機も867Mbpsまで出るって言ってるのにその20分の1しか出ないのはなんでだろう…店頭で考えました。</p>
+<p>もうあと疑うとしたら回線と無線親機の間のLANケーブルくらい…とはいえそこってそんなに変わるもんでもないだろ…と思ってた僕に現実を突きつけるPOPが、ビックカメラに展示されていました。</p>
+<p>LANケーブルの種類によって、回線速度は大幅に変わるのです。</p>
+<p><a href="https://www2.elecom.co.jp/cable/lan/" target="_blank"><strong>LANケーブル | LANケーブル ページを移動します。 - エレコム株式会社 ELECOM</strong>LANケーブル | LANケーブル ページを移動します。 - エレコム株式会社 ELECOMwww2.elecom.co.jp</a></p>
+<p>ELECOMさんのページがわかりやすかったので張ります。</p>
+<p>要するに今使ってるLANケーブルがどれかによって、通信速度が全然変わってくるんだ！！</p>
+<p>パソコン大先生ですが知りませんでした。</p>
+<p>そしてこれを見て納得したのは、NTTの無線親機を使うとたまに100Mbps以上が出るのに、ASUSの無線親機を使うと40Mbpsくらいしか出なかったことです。</p>
+<p>もしかしたら、回線→ASUS間のLANケーブルがカテゴリー5のLANケーブルで、<strong>100Mbpsの制限</strong>があるんじゃないの？？</p>
+<p>その場でいろいろ考えた結果、まぁ10Gbpsの6Aでも十分だろうということで買って帰りました。</p>
+<p>現在の速度は、日中で安定して200~400Mbpsくらい、空いてる時間帯だと500Mbps以上が出るようになりました。</p>
+<p>YouTubeや動画配信を見たり、ゲームをダウンロードしたりするのには十分すぎる速度になって、非常に満足です。</p>
+<p>奮闘した時系列に沿って長々と書きましたが、僕が言いたいのはこの一言です。</p>
+<h2 id="無線lan親機を買うときに"><strong>無線LAN親機を買うときに、</strong></h2>
+<h2 id="lanケーブルもカテゴリー6aのを買ったほうがいい"><strong>LANケーブルもカテゴリー6Aのを買ったほうがいい</strong></h2>
+<p>以上、人柱系ブロガー右ねじがお送りしました。さようなら。</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

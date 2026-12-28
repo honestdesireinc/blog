@@ -1,16 +1,21 @@
 <!DOCTYPE html>
 <html lang="ja-jp"
   x-data
-  :class="$store.darkMode.isDark() ? 'dark' : 'light'"
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
   :data-theme="$store.darkMode.theme()">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Posts | 右ねじの法則 -それ、いいね。-</title>
+    <title>Archives | 右ねじの法則 -それ、いいね。-</title>
 
     
+    
+
+
 
 <link rel="canonical" href="https://www.rightscrew.com/posts/" />
+
+
 
 
 
@@ -23,6 +28,8 @@
 
 
 <meta name="generator" content="Hugo 0.158.0">
+
+
 
 
 <meta property="og:url" content="https://www.rightscrew.com/posts/">
@@ -62,9 +69,10 @@
         const theme = isDark ? window.darkTheme : window.lightTheme
 
         document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
       })()
     </script>
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.15.12/dist/cdn.min.js" integrity="sha256-V7N9fK6aJ9ll/a5K3MhEJF39xAfmVa7oXc//OggDaj8=" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
   </head>
 
   <body x-data="{
@@ -79,16 +87,22 @@
   <div class="container flex justify-between px-4">
   
     <section class="flex items-center gap-2">
-      <div class="avatar cursor-pointer hover:avatar-online" @click="flip = !flip" title="Flip it!">
-        <div class="w-12 h-12 rounded-full select-none">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
           <img src="/logo.png" alt="右ねじの法則" />
-        </div>
-      </div>
+        </span>
+      
+      </button>
+      
 
       
       <div>
         
-        <a href="https://www.rightscrew.com/" class="text-lg font-semibold cursor-pointer">
+        <a href="/" class="text-lg font-semibold cursor-pointer">
           右ねじの法則
         </a>
         
@@ -102,11 +116,28 @@
     
     
 
+    
+
     <div class="dropdown dropdown-end sm:hidden">
-      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="Select an option">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
         <ion-icon name="menu" class="text-2xl"></ion-icon>
       </div>
       <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
         
 
 
@@ -115,10 +146,8 @@
 
 
 
-<li>
-  <div role="link" tabindex="0" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" title="About">
-    <ion-icon name="information-circle"></ion-icon>About</div>
-</li>
+        
+        
 
 
 
@@ -126,24 +155,8 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        
+        
 <li>
   <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
     <ion-icon name="archive"></ion-icon>
@@ -152,8 +165,8 @@
 </li>
 
 
-
-
+        
+        
 <li>
   <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
     <ion-icon name="grid"></ion-icon>
@@ -162,8 +175,8 @@
 </li>
 
 
-
-
+        
+        
 <li>
   <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
     <ion-icon name="pricetags"></ion-icon>
@@ -172,10 +185,7 @@
 </li>
 
 
-
-
-
-
+        
       </ul>
     </div>
     <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
@@ -186,8 +196,7 @@
 
 
 
-
-<div role="link" tabindex="0" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" title="About">About</div>
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
 
 
 
@@ -235,8 +244,6 @@
       
 
       
-
-      
     </section>
   </div>
 </nav>
@@ -244,15 +251,13 @@
 
     <div class="flip-container" :class="{ 'flip-it': flip }">
       <div class="flipper">
-        <div class="front">
+        <div class="front" :inert="flip">
           <div class="container">
             
 
 <div class="mt-8 lg:mt-12 px-4">
   <div class="mx-auto prose dark:prose-invert">
-    <h1 class="text-3xl">
-      Posts
-    </h1>
+    <h1 class="text-3xl">Archives</h1>
     
   </div>
 
@@ -576,11 +581,51 @@
             </li>
             
             <li>
+              <a href="/posts/2020-12-08-curry-and-rice/">Curry and rice</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-12-05-sony-a7c-price-negotiation/">カメラを買いに行ったら店員さんとの値引きタイトルマッチが始まった SONY α7C &#43; SEL35F18F</a>
+            </li>
+            
+            <li>
               <a href="/posts/2020-12-01-dell-ambassador-newxps15-9500/">旅するクリエイターやDJ・DTMer向け最上級ノートパソコン New XPS 15(9500)</a>
             </li>
             
             <li>
+              <a href="/posts/2020-12-01-ck-drive-in-concert-tochigi/">エクストリームドライブインライブレポ　C&amp;K移動式遊園地～ぼくらはどこへでも行ける～ &#34;続 種まき編&#34; in 栃木</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-10-29-home-baking-recipes/">風雲お菓子抄</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-10-29-like-the-moon/">それはまるでお月さまのような</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-10-19-ssd-hdd-storage-upgrade-guide/">空き容量が少なくなった時のSSD・HDDの選び方</a>
+            </li>
+            
+            <li>
               <a href="/posts/2020-10-11-dell-ambassador-inspiron14ryzen/">こういうのでいいんだよPCを買った DELL Inspiron 14(5405)</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-10-05-ruby-silver-aws-saa-exam-results/">Ruby silverとAWS SAA-C02合格したけど、勉強したくないなと思ってしまった話。</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-09-05-home-address-sign-security/">防犯意識を高めつつ自宅がわかりやすいように、表札を活用してみよう</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-08-10-2020-second-quarter-recap/">なんだかんだ楽しい日々を過ごしていたらしい2020年2Q</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-07-17-grandfather-memorial-four-days/">四日後、祖父が灰になる。</a>
             </li>
             
             <li>
@@ -596,7 +641,79 @@
             </li>
             
             <li>
+              <a href="/posts/2020-06-29-goodbye-pc-case-after-12-years/">12年間ありがとう。さようならクソデカPCケース</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-06-15-pc-building-simulator-vs-reality/">Steamで買ったPC BUILD SIMULATORと現実の違い</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-06-08-improve-home-internet-speed/">家のネットの速度をどうにかしたかったからどうにかした</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-06-06-steam-games-undertale-ddlc-bunny-man/">SteamでUNDERTALEとドキドキ文芸部(Doki Doki Literature Club!)とSUPER BUNNY MAN</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-05-19-ps-plus-trails-of-cold-steel-uncharted/">PlayStationPlus 今月のフリープレイ(英雄伝説 閃の軌跡 I：改 -Thors Military Academy 1204-)と、アンチャーテッド 砂漠に眠るアトランティス</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-05-18-online-anger-and-empathy/">知らない誰かの怒りを見せないでほしい</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-05-08-duet-display-tablet-second-monitor/">iOS/AndroidタブレットをPCのサブモニターにする「DuetDisplay」を買ってたことを思い出した</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-05-06-golden-week-2020-projects/">2020年のGWの成果報告</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-05-01-real-life-animal-crossing-career/">現実であつまれどうぶつの森　君は一体何になりたいの編</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-05-01-real-life-animal-crossing-work-from-home/">現実であつまれどうぶつの森　在宅ワーク改善と生活編</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-04-25-ps-plus-shadow-of-the-colossus-uncharted/">PlayStationPlus 今月のフリープレイ(ワンダと巨像、アンチャーテッド エル・ドラドの秘宝)</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-04-23-thinking-through-anxiety/">不安なとき、考え抜いた方がスッキリするという人もいるんです。</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-04-19-2020-diary-stimulus-payment/">2020年4月19日の日記と10万円の使い道</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-04-12-recent-youtube-watchlist/">最近みたYoutubeの羅列</a>
+            </li>
+            
+            <li>
               <a href="/posts/2020-04-03-dell-ambassador-alienware-is-long-life/">ALIENWAREは何時でも何処でも何でもできて、長く使えるPCでした</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-04-01-prepare-for-working-from-home/">「家で働く」ための準備をして、リモートワークができる社会人になる</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-03-29-disney-movie-marathon/">【Disney Deluxe一ヵ月無料生活】ホーンテッドマンション、リメンバー・ミー、ベイマックス、ファインディング・ニモ、モアナと伝説の海</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-03-28-flash-fiction-closed-store/">過去の意味不明なショートショート①「廃店、シャッター」</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-03-21-alienware-store-akiba-visit/">ALIENWARE STORE AKIBAに行ってみた</a>
             </li>
             
             <li>
@@ -604,7 +721,55 @@
             </li>
             
             <li>
+              <a href="/posts/2020-03-16-disney-maleficent-20k-leagues/">【Disney Deluxe一ヵ月無料生活】マレフィセント、海底二万マイル</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-03-12-disney-cars-movie-review/">【Disney Deluxe一ヵ月無料生活】カーズ、カーズ2、カーズ クロスロード</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-03-08-live-streaming-concerts-pandemic/">コロナで自粛されるライブ、どうにかできないか考えてみた</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-03-07-pc-makers-mobile-websites/">パソコンメーカーは、スマホ用サイトに力を入れよう。</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-03-01-ps-plus-the-witness/">PlayStationPlus だいぶ前のフリープレイ(The Witness)</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-02-25-xeno-game-bar-review/">#エンタメ楽しむバー でXENOを楽しんできた</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-02-24-yakuza-like-a-dragon-review/">龍が如く7 光と闇の行方</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-02-10-muscadine-chocolate-recipe/">令和のバレンタインは、二層チョコの食感を楽しめる「ムスカディーヌ」を作ってみよう</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-02-09-comic-shopping-trip/">箕田海道厨の新刊買い道中</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-02-05-canon-inspic-zv-123-review/">撮ってプリントして貼って、写真を楽しもう。インスタントカメラプリンター Canon iNSPiC ZV-123</a>
+            </li>
+            
+            <li>
               <a href="/posts/2020-01-29-dell-ambassador-symposium/">第7回デルアンバサダー座談会に参加しました。</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-01-26-dr-mi-ke-kichijoji-live-2020/">Dr.Mi-Ke ひるおぺ！ 2020.1.26@吉祥寺シャッフル #ドクミケ  </a>
+            </li>
+            
+            <li>
+              <a href="/posts/2020-01-12-what-if-sausages-disappeared/">ソーセージが好きなのに、この世からなくなったらどうするよ？</a>
             </li>
             
           </ul>
@@ -624,7 +789,79 @@
           <ul>
             
             <li>
+              <a href="/posts/2019-12-31-2019-events-in-one-line/">2019のイベントを1行でまとめる</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-12-31-year-end-cleaning-rental-vs-house/">大掃除あれこれ　去年と今年と賃貸と一軒家</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-12-30-dr-mi-ke-shibuya-live/">Dr.Mi-Ke 超ひるおぺ！@渋谷UNDER DEER LOUNGE</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-12-27-putting-confused-thoughts-into-words/">五里霧中のもやもやをできる限り言語化した駄文だよ</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-12-20-canon-inspic-rec-wearable-camera/">Canonの身につける新スタイル &#34;アソビカメラ&#34; iNSPiC REC</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-12-14-ps-plus-unfinished-swan-finch-house/">PlayStationPlus だいぶ前のフリープレイ(The Unfinished Swan,フィンチ家の奇妙な屋敷でおきたこと)</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-12-05-canon-inspic-rec-review/">モニタなし、カラビナありの新スタイルカメラ　Canon iNSPiC REC タッチ&amp;トライレポート</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-12-02-certifications-and-study-2019/">2019年の資格取得と勉強まとめ</a>
+            </li>
+            
+            <li>
               <a href="/posts/2019-11-23-dell-ambassador-newxps13-2in1-7390/">KILLER CONTROL CENTERって知ってる？ New XPS 13 2-in-1(7390) 体験モニター</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-11-17-amebaownd-adsense-blogger-migration/">AmebaOwndでGoogleAdSenseを使いたかったら、一度Bloggerに引っ越そう</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-11-15-amebaownd-google-adsense/">自動広告を入れたいから、AmebaOwndにGoogle AdSense導入しました</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-11-12-sudden-mutation-vol-24-live/"> 突然変異vol.24〜だぶるの日SP〜　に結局行ってきた</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-11-11-faust-band-breakup/">FAUST解散したんですね。</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-11-07-ps-plus-abzu/">PlayStationPlus 今月のフリープレイ(ABZÛ)</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-11-05-ps-plus-batman-arkham-knight/">PlayStationPlus 今月のフリープレイ(バットマン：アーカム・ナイト)</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-10-16-rakuten-mobile-network-review/">『あなたが想像するより繋がらない』 #楽天モバイル無料サポータープログラム</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-10-09-best-omelet-rice-nagoya-necome/">「御馳走オムライス館　ネコ目」 が マイベストオムライスインナゴヤ</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-10-06-radiofish-nakata-profile/">RADIO FISHのNAKATAって結局なんなんだろう</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-09-15-ps-plus-free-games-september-2019/">PlayStationPlus 今月のフリープレイ(Detroit: Become Human, Caligula Overdose, Aegis Defenders)</a>
             </li>
             
             <li>
@@ -632,11 +869,95 @@
             </li>
             
             <li>
+              <a href="/posts/2019-09-09-pairs-refund-consumer-center/">国民生活センターに法律相談したら、Pairsから返金されました</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-08-30-pairs-subscription-refund-story/">【自業自得】Pairsをサブスクだと誤認していて、お金を払った直後に解約した話 #偽サブスク</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-08-24-suzuri-merch-store/">SUZURIにグッズを公開しました</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-08-16-how-to-choose-a-new-camera/">「新しいカメラほしいからオススメ教えて」って言うときになにを教えてほしいか、言われた僕が何を考えているかを解説します</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-08-05-how-to-choose-a-new-pc/">「新しいPCほしいからオススメ教えて」って言うときになにを教えてほしいか、言われた僕が何を考えているかを解説します</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-08-02-train-delay-alert-service/">電車遅延情報(β)というサービスをやっていました</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-07-25-smena-8m-soviet-film-camera/">Смена(Smena)-8M | レトロなルックスで油断させて160km/h投げ込む</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-07-24-chaika-ii-valentina-tereshkova/">ЧАЙКА(CHAIKA)-Ⅱ | ワレンチナ・テレシコワ</a>
+            </li>
+            
+            <li>
               <a href="/posts/2019-07-14-dell-ambassador-inspiron11-3180/">デルアンバサダー特典の特別購入プログラムでデルPCを買ってみた DELL Inspiron 11 3180</a>
             </li>
             
             <li>
+              <a href="/posts/2019-07-10-toyama-trip-day-2-himi/">富山旅行2日目 FF外から失礼します氷見市・富山市</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-07-07-ck-toyama-mairo-concert-2019/">#CandK 日本全国CK地元化計画～地元です。地元じゃなくても、地元ですツアー2019～ キタキタキタ━━━━(゜∀゜)━━━━!!チューブに来たー!!＠富山MAIRO に行ったよ</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-07-05-slackdeck-multiple-workspaces/">複数ワークスペース持ちが感涙したslackdeck！～うちの上司が喜んでます～</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-07-05-windows-angular-build-environment/">Windows機でAngularアプリのビルド環境を構築する(Node.js,npm,angularcliのインストール)</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-06-29-estonia-trip-final-day/">リフレッシュ休暇でゆったり #エストニア 旅行 ~最終日 さよならエストニア、あと僕はマジで僕を信用するな編~</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-06-23-estonia-trip-day-4-kgb-museum/">リフレッシュ休暇でゆったり #エストニア 旅行 ~4日目 KGBが監視する世界と爆買い日本人と化した僕編~</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-06-21-estonia-trip-day-3-telliskivi/">リフレッシュ休暇でゆったり #エストニア 旅行 ~3日目 最先端デザインの街テリスキビとやらかし編~</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-06-20-estonia-trip-day-2-tallinn-old-town/">リフレッシュ休暇でゆったり #エストニア 旅行 ~2日目 段差はあるけどつまづかないタリン旧市街編~</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-06-18-estonia-trip-day-1-moscow/">リフレッシュ休暇でゆったり #エストニア 旅行 ~1日目 焦燥のモスクワ一泊編~</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-06-09-gamified-exercise-weight-loss/">ダイエットに必要なのは、ゲーム性のある運動だと思う #UberEats</a>
+            </li>
+            
+            <li>
               <a href="/posts/2019-05-23-dell-ambassador-dellmobileconnect/">Dell Mobile Connectって凄くない？凄いよ！ </a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-05-23-design-festa-49-review/">Design Festa #49 に行ってきました | CAFE TERVE!</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-05-15-bike-delivery-earn-rental-cost/">自転車を借りて自転車配達して自転車代を稼いでみる</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-05-04-tricolor-flag-woodblock-print/">Tricolor Flag Woodblock | TI&#39;NY TAITO × SODA BAR</a>
             </li>
             
             <li>
@@ -645,6 +966,502 @@
             
             <li>
               <a href="/posts/2019-04-27-dellambassador-start/">デルアンバサダー プログラム New XPS体験モニターに当選しました。</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-04-22-estonia-travel-hachiya/">2度目の北欧「エストニア編」 | 八屋</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-04-15-telliskivi-tallinn-estonia-guide/">#エストニア旅行 テリスキビにイクベキ | CROSSROAD BAKERY</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-04-08-smena-2-camera-review/">Смена2を使ってみてもらいたい | まぜそば 三ツ星</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-03-25-dempagumi-memmi-graduation-concert/">でんぱ組.inc コスモツアー2019 in 日本武道館 夢眠ねむ卒業公演</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-03-24-estonia-no-one-left-alone/">Ei ole Üksi Ükski maa 誰も独りにしない国 | 備屋珈琲店</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-03-11-tandoor-indian-restaurant/">Beer in the kichen | インド料理 タンドゥール</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-03-05-sabar-daikanyama-visit/">居候開始 | SABAR代官山</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-02-24-smena-2-film-experiments/">Смена-2 | 実験と店番と恵比寿ビヤホール</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-02-18-homemade-valentine-chocolate-muffins/">【平成の総決算】バレンタインデーに手作りチョコマフィンを贈る</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-02-11-smena-2-seeing-the-unseen/">Смена-2 | 見えてないものを撮る面白さ</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-02-09-happy-part-time-job/">幸福なアルバイト</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-02-08-smena-2-film-photography-tips/">Смена-2で写真を撮るのが難しい</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-02-05-smena-2-soviet-film-camera/">Смена-2 | 旧ソ連製のカメラを、エストニアからお迎えしました</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-01-21-nogizaka46-blood-donation/">乃木坂46グッズもらえるし、20代のうちに一回は献血行っといた方がいいかも。 #乃木坂46 #献血</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-01-05-camping-gear-2018/">2018年に買ったキャンプ用品まとめ</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2019-01-01-new-year-2019/">2019.1.1</a>
+            </li>
+            
+          </ul>
+        </div>
+        <hr class="dark:bg-base-content" />
+      </li>
+      
+      <li class="[--timeline-col-start:64px]">
+        <hr class="dark:bg-base-content" />
+        <div class="timeline-start justify-self-start!">
+          <div class="text-lg font-semibold">2018</div>
+        </div>
+        <div class="timeline-middle flex items-center mx-8 my-2">
+          <ion-icon name="time"></ion-icon>
+        </div>
+        <div class="timeline-end timeline-box dark:border-base-content/60 prose dark:prose-invert my-8 text-sm">
+          <ul>
+            
+            <li>
+              <a href="/posts/2018-12-31-2018-blog-test/">2018年テスト</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-12-15-takizawa-kabuki-review/">東京都28歳男性が滝沢歌舞伎を観た	</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-11-13-ai-is-not-genius/">AIは秀才に過ぎなかった</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-10-30-fish-grill-cookie-baking/">魚焼きグリルでクッキーを焼いてみたら上手くできて、浮かれた話 #happyhalloween</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-10-10-ck-tokyo-dome-city-hall-2018/">C&amp;K 日本全国CK地元化計画2018.10.8@TOKYO DOME CITY HALL #candk</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-10-03-walk-yamanote-line/">徒歩で、ひとりで、山手線一周</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-09-29-raspberry-pi-iot-alarm-clock/">ラズパイで「絶対に起きれるIoT目覚まし時計」を作ってみた</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-09-22-radiofish-newton-tokyo-2018/">RADIO FISH TOUR 2018 &#34;NEWTON&#34; 東京 #RADIOFISH #NEWTONツアー #NEWTONツアー東京</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-09-20-shibuya-stream-hall-access/">渋谷ストリームホールへの行き方をまとめてみた</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-09-13-radiofish-newton-nagoya-2018/">RADIO FISH TOUR 2018 &#34;NEWTON&#34; 名古屋 #RADIOFISH #NEWTONツアー</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-09-08-lost-property-walking-guide/">落とされもの探索ウォーキングのすゝめ</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-08-19-line-android-photo-gif-sharing/">Android版LINE、複数画像を共有する時にGIFを作成できるようになってた</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-08-17-radiofish-ticket-fan-resale/">RADIOFISHのライブチケットをファンから買ったひとりです</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-08-16-kizaki-lake-camping-food/">長野県木崎湖キャンプ（ほぼ飯）</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-07-16-beginner-camping/">にわかキャンプ道</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-06-30-why-visit-sado-island/">佐渡に行かない？なぜ行かない？こんなに言ってるのに？</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-06-28-malaysia-pickpocket-encounter/">マレーシアで野生のスリに出会いました</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-06-27-logitech-keys-to-go-review/">Logicool Keys-to-goを買ったよ</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-04-07-urawa-reds-j1-rounds-5-6-coach-change/">2018年J1第5節・6節の浦和レッズと監督交代について感じたこと #urawareds 【やったね】</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-03-24-consistency-is-trending/">継続は力なりの継続ってブームですよね</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-03-23-urawa-reds-statement/">お気持ち発表がありました #urawareds</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-03-19-urawa-reds-j1-rounds-3-4-2018/">2018年J1第3節・第4節の浦和レッズについて #urawareds</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-03-11-v-varen-nagasaki-review/">V・ファーレン長崎と長崎県が良かったという話 #urawareds #vvaren</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2018-03-04-urawa-reds-j1-rounds-1-2-2018/">J1第1節・第2節の浦和レッズについて #urawareds</a>
+            </li>
+            
+          </ul>
+        </div>
+        <hr class="dark:bg-base-content" />
+      </li>
+      
+      <li class="[--timeline-col-start:64px]">
+        <hr class="dark:bg-base-content" />
+        <div class="timeline-start justify-self-start!">
+          <div class="text-lg font-semibold">2017</div>
+        </div>
+        <div class="timeline-middle flex items-center mx-8 my-2">
+          <ion-icon name="time"></ion-icon>
+        </div>
+        <div class="timeline-end timeline-box dark:border-base-content/60 prose dark:prose-invert my-8 text-sm">
+          <ul>
+            
+            <li>
+              <a href="/posts/2017-12-30-year-end-2017/">ゆく2017年</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2017-11-16-line-stickers-made/">LINEスタンプを作りました</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2017-09-24-birthday-2017/">生誕2017</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2017-09-17-jamiroquai-budokan-2017/">Jamiroquai来日追加公演_20170916 @日本武道館</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2017-09-10-crazy-taxi/">クレイジータクシー</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2017-09-10-edo-kiriko-glassmaking/">ものつくり実績：江戸切子</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2017-09-10-swallows-10-run-game/">10点取るぞスワローズ</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2017-07-18-dreams-continue/">夢の続き</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2017-07-11-life-update-2017/">経験値上昇中（今は2017年です）</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2017-05-28-more-home-cooking/">Re:飯作ってばっかりやな</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2017-02-20-everyday-home-cooking/">飯作ってばっかやな</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2017-01-30-hamburg-to-calzone/">ハンバーグからカルツォーネ</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2017-01-10-dempagumi-live-shirt-dye/">でんぱ組.incのライブにいざなわれ、シャツを染めた</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2017-01-09-pokemon-pottery-and-crab/">誘惑に負けてポケモンを買いろくろを回し蟹を食べた</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2017-01-02-year-end-2016-new-year-2017/">ゆく2016年、来る2017年</a>
+            </li>
+            
+          </ul>
+        </div>
+        <hr class="dark:bg-base-content" />
+      </li>
+      
+      <li class="[--timeline-col-start:64px]">
+        <hr class="dark:bg-base-content" />
+        <div class="timeline-start justify-self-start!">
+          <div class="text-lg font-semibold">2016</div>
+        </div>
+        <div class="timeline-middle flex items-center mx-8 my-2">
+          <ion-icon name="time"></ion-icon>
+        </div>
+        <div class="timeline-end timeline-box dark:border-base-content/60 prose dark:prose-invert my-8 text-sm">
+          <ul>
+            
+            <li>
+              <a href="/posts/2016-11-03-the-dakishimeruzu-love-letter/">THE 抱きしめるズ / ラブレター</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2016-09-28-life-settings/">人生おすすめ設定</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2016-09-16-analog-weblog-lifelog/">lifelogの落日を待つアナログびいきのweblog</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2016-09-10-sagan-tosu-away-trip/">佐賀ん鳥栖に代理で行ってきた時のこと</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2016-09-06-ueda-rapid-river-run/">そうだ、旅に出ようという瞬間　長野県上田市爆水RUN</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2016-09-06-urawa-reds-blog-launch/">浦和レッズのowndができたときに考えたこと</a>
+            </li>
+            
+          </ul>
+        </div>
+        <hr class="dark:bg-base-content" />
+      </li>
+      
+      <li class="[--timeline-col-start:64px]">
+        <hr class="dark:bg-base-content" />
+        <div class="timeline-start justify-self-start!">
+          <div class="text-lg font-semibold">2015</div>
+        </div>
+        <div class="timeline-middle flex items-center mx-8 my-2">
+          <ion-icon name="time"></ion-icon>
+        </div>
+        <div class="timeline-end timeline-box dark:border-base-content/60 prose dark:prose-invert my-8 text-sm">
+          <ul>
+            
+            <li>
+              <a href="/posts/2015-08-17-soba-restaurant-senba/">そば処 仙波</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2015-07-08-life-update-2015/">近況</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2015-01-31-ikebukuro-dot-restaurant/">池袋 .（ドット）に行きました</a>
+            </li>
+            
+          </ul>
+        </div>
+        <hr class="dark:bg-base-content" />
+      </li>
+      
+      <li class="[--timeline-col-start:64px]">
+        <hr class="dark:bg-base-content" />
+        <div class="timeline-start justify-self-start!">
+          <div class="text-lg font-semibold">2014</div>
+        </div>
+        <div class="timeline-middle flex items-center mx-8 my-2">
+          <ion-icon name="time"></ion-icon>
+        </div>
+        <div class="timeline-end timeline-box dark:border-base-content/60 prose dark:prose-invert my-8 text-sm">
+          <ul>
+            
+            <li>
+              <a href="/posts/2014-09-08-ync-rvs-s/">YNC RvsS</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2014-08-30-sanyo-travel/">山陽たび</a>
+            </li>
+            
+          </ul>
+        </div>
+        <hr class="dark:bg-base-content" />
+      </li>
+      
+      <li class="[--timeline-col-start:64px]">
+        <hr class="dark:bg-base-content" />
+        <div class="timeline-start justify-self-start!">
+          <div class="text-lg font-semibold">2012</div>
+        </div>
+        <div class="timeline-middle flex items-center mx-8 my-2">
+          <ion-icon name="time"></ion-icon>
+        </div>
+        <div class="timeline-end timeline-box dark:border-base-content/60 prose dark:prose-invert my-8 text-sm">
+          <ul>
+            
+            <li>
+              <a href="/posts/2012-05-13-choices/">チョイス</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2012-05-05-audio-setup/">オーディオセット</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2012-03-10-akutagawa-prize-and-life/">芥川賞と、最近</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2012-01-11-daylight/">daylight</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2012-01-11-bakery-cafe-delices-mitaka/">Bakery cafe delices 三鷹</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2012-01-03-new-year/">新年</a>
+            </li>
+            
+          </ul>
+        </div>
+        <hr class="dark:bg-base-content" />
+      </li>
+      
+      <li class="[--timeline-col-start:64px]">
+        <hr class="dark:bg-base-content" />
+        <div class="timeline-start justify-self-start!">
+          <div class="text-lg font-semibold">2011</div>
+        </div>
+        <div class="timeline-middle flex items-center mx-8 my-2">
+          <ion-icon name="time"></ion-icon>
+        </div>
+        <div class="timeline-end timeline-box dark:border-base-content/60 prose dark:prose-invert my-8 text-sm">
+          <ul>
+            
+            <li>
+              <a href="/posts/2011-12-29-lunch-cafe-and-movie/">お昼とカフェと映画</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-12-27-recent-food-and-drinks/">最近食べたり飲んだりしたもの</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-12-27-kind-house-omiya/">Kind House 大宮西口店</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-12-27-ebisu-baccarat-illumination/">Baccarat ETERNAL LIGHTS -歓びのかたち- 恵比寿ガーデンプレイス イルミネーション</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-12-27-heartwarming-pricing/">心温まる料金設定</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-12-15-heartwarming-moments/">ほっこりネタ</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-12-10-drinks-log/">飲んだログ</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-12-09-midori-kitchen-ueno/">みどりのキッチン　上野駅エキュート</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-12-05-stress-relief/">ストレス発散！</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-12-02-christmas-illumination/">クリスマス点灯式</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-11-28-cafe-lotta-shoinjinja/">cafe lotta ：　松陰神社前</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-11-28-seasons/">季節</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-11-25-night-baseball/">ナイター</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-11-25-playgrounds-and-parks/">遊具・公園</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-11-24-miniature-world/">ミニチュアの世界</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-11-24-vitality/">生命力！</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-11-24-il-chianti-ovest-ikebukuro/">IL CHIANTI OVEST 池袋</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-11-23-ikebukuro-west-exit/">池袋西口</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-11-23-the-road/">道</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-11-23-milk/">ミルク</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-11-22-world-in-confusion/">混乱してるときの視界</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-11-21-photo-spots/">スポット</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-11-20-far-and-near/">遠くと近く</a>
+            </li>
+            
+            <li>
+              <a href="/posts/2011-11-20-tokyo-bar-akabane-ecute/">東京バル 赤羽エキュート</a>
             </li>
             
           </ul>
@@ -688,21 +1505,22 @@
   
 
   
+  
+  
   <p class="text-sm">
     🌱
     <span class="text-base-content/60">
-      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme
-      <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.</span
-    >
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
   </p>
   
 </div>
 
   <div
   x-data="{ icons: [
-    { name: 'sunny', status: 'n' },
-    { name: 'moon', status: 'y' },
-    { name: 'desktop', status: 'auto' }
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
   ] }"
   class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
 >
@@ -710,7 +1528,7 @@
     <div
       role="button"
       tabindex="0"
-      :aria-label="'Select ' + icon.name + ' mode'"
+      :aria-label="icon.label"
       class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
       :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
       @click="$store.darkMode.toggle(icon.status)"
@@ -730,8 +1548,7 @@
           </div>
         </div>
         
-        <div class="back" data-nosnippet>
-        
+        <div class="back" inert :inert="!flip" data-nosnippet>
           <div class="container">
             
               <div class="dream-grid dream-grid-about">
@@ -833,8 +1650,6 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
   
 
   
-
-  
 </div>
 
             
@@ -850,21 +1665,22 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
   
 
   
+  
+  
   <p class="text-sm">
     🌱
     <span class="text-base-content/60">
-      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme
-      <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.</span
-    >
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
   </p>
   
 </div>
 
   <div
   x-data="{ icons: [
-    { name: 'sunny', status: 'n' },
-    { name: 'moon', status: 'y' },
-    { name: 'desktop', status: 'auto' }
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
   ] }"
   class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
 >
@@ -872,7 +1688,7 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
     <div
       role="button"
       tabindex="0"
-      :aria-label="'Select ' + icon.name + ' mode'"
+      :aria-label="icon.label"
       class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
       :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
       @click="$store.darkMode.toggle(icon.status)"
@@ -891,6 +1707,7 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
 
           </div>
         </div>
+        
       </div>
     </div>
 
@@ -937,6 +1754,6 @@ DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアン�
       </script>
     
 
-    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.0.13/dist/ionicons/ionicons.esm.js" integrity="sha256-46Vf2l/aX0tBSf2YXcaYMxF7JVJl30zn8Y9L9zZNXMA=" crossorigin="anonymous"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
   </body>
 </html>

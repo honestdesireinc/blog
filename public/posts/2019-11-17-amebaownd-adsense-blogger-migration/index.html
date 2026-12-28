@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AmebaOwndでGoogleAdSenseを使いたかったら、一度Bloggerに引っ越そう | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2019-11-17-amebaownd-adsense-blogger-migration/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="
+" />
+
+
+<meta name="keywords" content="Amebaownd,パソコン,IT,レポ,AdSense">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2019-11-17-amebaownd-adsense-blogger-migration/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="AmebaOwndでGoogleAdSenseを使いたかったら、一度Bloggerに引っ越そう">
+  <meta property="og:description" content="">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2019-11-17T16:23:24+09:00">
+    <meta property="article:modified_time" content="2019-11-17T16:23:24+09:00">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-884a6d99ebc7640436a9.jpg">
+    <meta property="og:image" content="https://ayaito.net/wp-content/uploads/2018/12/ic_1243-1.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-b8590db4966d52ab0693.gif">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-ce8c0486ea6dfeda75b9.jpg">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-90a51f0ce056399e4dec.png">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-57bf4f3a11d4f00d83f0.jpg">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.rightscrew.com/images/wordpress-884a6d99ebc7640436a9.jpg">
+  <meta name="twitter:title" content="AmebaOwndでGoogleAdSenseを使いたかったら、一度Bloggerに引っ越そう">
+  <meta name="twitter:description" content="">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="AmebaOwndでGoogleAdSenseを使いたかったら、一度Bloggerに引っ越そう">
+  <meta itemprop="description" content="">
+  <meta itemprop="datePublished" content="2019-11-17T16:23:24+09:00">
+  <meta itemprop="dateModified" content="2019-11-17T16:23:24+09:00">
+  <meta itemprop="wordCount" content="198">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-884a6d99ebc7640436a9.jpg">
+  <meta itemprop="image" content="https://ayaito.net/wp-content/uploads/2018/12/ic_1243-1.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-b8590db4966d52ab0693.gif">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-ce8c0486ea6dfeda75b9.jpg">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-90a51f0ce056399e4dec.png">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-57bf4f3a11d4f00d83f0.jpg">
+  <meta itemprop="keywords" content="Amebaownd,パソコン,IT,レポ,AdSense">
+
+      <header>
+        <h1 itemprop="headline">AmebaOwndでGoogleAdSenseを使いたかったら、一度Bloggerに引っ越そう</h1>
+        <div class="text-sm">
+          
+            Sunday, November 17, 2019
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Sunday, November 17, 2019
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=AmebaOwnd%E3%81%A7GoogleAdSense%E3%82%92%E4%BD%BF%E3%81%84%E3%81%9F%E3%81%8B%E3%81%A3%E3%81%9F%E3%82%89%E3%80%81%E4%B8%80%E5%BA%A6Blogger%E3%81%AB%E5%BC%95%E3%81%A3%E8%B6%8A%E3%81%9D%E3%81%86&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-11-17-amebaownd-adsense-blogger-migration%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-11-17-amebaownd-adsense-blogger-migration%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=AmebaOwnd%E3%81%A7GoogleAdSense%E3%82%92%E4%BD%BF%E3%81%84%E3%81%9F%E3%81%8B%E3%81%A3%E3%81%9F%E3%82%89%E3%80%81%E4%B8%80%E5%BA%A6Blogger%E3%81%AB%E5%BC%95%E3%81%A3%E8%B6%8A%E3%81%9D%E3%81%86&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2019-11-17-amebaownd-adsense-blogger-migration%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p><img src="/images/wordpress-884a6d99ebc7640436a9.jpg"></p>
+<p>右ねじです。</p>
+<p>おそらくAmebaOwndでAdSense申請できない問題に悩む人が検索で来ると思うので、今回のブログはタイトルがすべてです。 ここにたどり着いてどうにかしようとしている貴方なら、結構大変だけど取り組むと信じています。頑張ってください。</p>
+<p>僕は自分で検索しつつ設定していってみたのですが、どうも情報が散乱しているので、どこか一か所にまとめたものがあったほうが良いと思いこの記事を作成しています。多くの先達のおかげで僕も広告を設置することができました。皆様ありがとうございました。</p>
+<p>なぜBlogger？をいうと、独自ドメインが使えて、GoogleAdsenseの自動広告を設置できるから。</p>
+<p>独自ドメイン設定したBloggerでAdSense申請を通して、同じドメインをAmebaOwndにも設定すれば、広告が出せるようになります。</p>
+<p>AmebaOwndのおしゃれさ・使いやすさは捨てがたいけど、広告設置したい…！という方は試してみてください。</p>
+<p>・流れの説明</p>
+<p>①今使っているブログからとにかくMT形式でエクスポートする</p>
+<p>②MT→Blogger形式に変換</p>
+<p>③Bloggerにブログ作成して、xmlファイルをインポート</p>
+<p>④サブドメイン取って適用</p>
+<p>⑤記事が潤沢な状態でAdSenseに申請</p>
+<p>⑥AdSenseにBloggerのURLを登録する</p>
+<p>⑦AdSenseでAmebaOwnd用の広告コードを作成して、好きなところに配置する</p>
+<h3 id="今使っているブログからとにかくmt形式でエクスポートする">①今使っているブログからとにかくMT形式でエクスポートする</h3>
+<p>MT形式は、ブログの標準的な出力形式らしいです。</p>
+<p>「自分の使っているブログサービスの名前 出力 MT形式」とかでGoogleで検索して、やり方は調べてください。</p>
+<p>AmebaOwndにしか記事がないよ～～っていう人は、2019年現在AmebaOwndは出力機能がないので、自力でコピー＆ペーストしていくしかないです。その場合は④まで飛ばしていいです。</p>
+<p>アメブロの人も出力機能がないのですが、FC2ブログに「アメブロからの引っ越しサポート機能」があるので、一度FC2ブログに引っ越してから、FC2ブログでMT形式にエクスポートすることができます。</p>
+<p>解説されているブログがありました。結構な数のブログサービスに対応しているみたいです。</p>
+<p><a href="https://ayaito.net/wordpress/manual/1243/" target="_blank"><img src="https://ayaito.net/wp-content/uploads/2018/12/ic_1243-1.jpg"><strong>アメブロからWordpressへの移行手順（FC2経由版) | 綾糸.net</strong> アメブロには、エクスポート機能がありません。 無料ツールを使ってのお引越し方法がよく紹介されていますが、現在そのツールでは不可能です。 有料のツールを使うか、FC2を&hellip;ayaito.net</a></p>
+<p>livedoorブログ、はてなブログ、Seesaaブログは設定からMT形式で出力できたはずです。よかったですね！</p>
+<p>注意点としては、元々あったブログは消してはいけません。あとでそこからAmebaOwndに記事の引っ越しができたりしますので。 元々のブログ→Blogger→AmebaOwndと引っ越していきます。</p>
+<h3 id="mtblogger形式に変換">②MT→Blogger形式に変換</h3>
+<p>BloggerはMT形式のインポートができないので、Blogger形式に変換する必要があります。</p>
+<p>そしてさらに、時刻の取り扱い方も違うので変換が必要です。</p>
+<p>1.時刻の変換</p>
+<p>ダウンロードしたMT形式のファイルの中身を、メモ帳などで開いてから全選択→コピーして、こちらのサイトに張り付けて「変換」ボタンを押す。</p>
+<p><a href="/images/wordpress-b8590db4966d52ab0693.gif"><img src="/images/wordpress-b8590db4966d52ab0693.gif"><strong>Blogger ブログ移行用、MovableType 形式のエクスポートデータの日付を変換するツール</strong>GAE/J とか、JavaScript とか、Blogger の仕様のこととか。プログラム関連の備忘録です。programming.kuribo.info</a></p>
+<p>変換結果が出てくるので、「全選択」ボタンを押してから、変換結果の上で右クリック→「コピー」して、メモ帳などに張り付けて、別名でTXT形式で保存する。</p>
+<p>2.Blogger形式への変換</p>
+<p><a href="/images/wordpress-ce8c0486ea6dfeda75b9.jpg"><img src="/images/wordpress-ce8c0486ea6dfeda75b9.jpg"><strong>MT形式ファイルをBlogger形式に変換する</strong>関東圏で勤務中のシステムエンジニアのＩＴ系ブログです。blog.aristo-solutions.net</a></p>
+<p>こちらのサイトが詳しいのですが、ステップは2つです。</p>
+<p>(1)Python2をインストール</p>
+<p>これも詳しいブログがあります。</p>
+<p><a href="/images/wordpress-90a51f0ce056399e4dec.png"><img src="/images/wordpress-90a51f0ce056399e4dec.png"><strong>Python 2.7のインストール - python.jp</strong>Python2 でしか利用できない古いモジュールやアプリケーションを使用する場合、Pyton3 と Python2 の両方をインストールして、併用できます。 パッケージのダウンロード https://www.python.org/downloads/windows/ より、Python 2.7 パッケージをダウンロードします。 画面の一番下に、ダウンロード可能なファイルが表示されます。インストールするWindowsが32bit版なら Windows x86 MSI installer 64bit版なら Windows x86-64 MSI installerwww.python.jp</a></p>
+<p>・どれをダウンロードすればいいかよくわからない人向け</p>
+<p>Windowsで、32bitOSの場合は <a href="https://www.python.org/ftp/python/2.7.17/python-2.7.17.msi" target="_blank">これ</a></p>
+<p>Windowsで、64bitOSの場合は <a href="https://www.python.org/ftp/python/2.7.17/python-2.7.17.msi" target="_blank">これ</a></p>
+<p>インストール後の確認で、Windowsキー→「コマンドプロンプト」を起動→下のコマンドを入力</p>
+
+
+
+  <blockquote>
+    <p>python &ndash;version</p>
+
+  </blockquote>
+
+<p>しても、Python 2.なんちゃら～～と出ない場合は、Pathの設定が必要です。</p>
+<p><a href="https://www.javadrive.jp/python/install/index3.html" target="_blank">こちら</a> を参考にPathの設定をしてください。</p>
+<p>(2)google-blog-converters-appengineでMT形式→Blogger形式に変換</p>
+<p>こちらの記事に従って、実施してみてください。</p>
+<p><a href="/images/wordpress-57bf4f3a11d4f00d83f0.jpg"><img src="/images/wordpress-57bf4f3a11d4f00d83f0.jpg"><strong>google-blog-converters-appengine解析記録</strong>関東圏で勤務中のシステムエンジニアのＩＴ系ブログです。blog.aristo-solutions.net</a></p>
+<p>XMLファイルができていればOK！</p>
+<h3 id="bloggerにブログ作成してxmlファイルをインポート">③Bloggerにブログ作成して、xmlファイルをインポート</h3>
+<p>BloggerはGoogleの運営するブログサービスです。そのためGoogleアナリティクスやSearchConsole、AdSenseとの連携ができるようになっています。</p>
+<p><a href="https://www.blogger.com" target="_blank"><img src="https://www.blogger.com/about/jQrLB0S1fjOjqnJ145d0OBbOHHIR9nce1lnjzGL2YCvDK8ocxIZOM6wR3GNJLw=d">**Blogger.com - Create a unique and beautiful blog. It’s easy and free.**Publish your passions your way. Whether you’d like to share your knowledge, experiences or the latest news, create a unique and beautiful blog for free.www.blogger.com</a></p>
+<p>Bloggerでブログを作成して、管理画面を開き、「設定」→「その他」→「コンテンツのインポート」で先ほどのXMLをインポートすると、元々のブログの記事をBloggerに投稿することができます。</p>
+<h3 id="サブドメイン取って適用">④サブドメイン取って適用</h3>
+<p>AmebaOwndで使おうと思っているドメインを取得して、CNAMEにBlogger用のサブドメインを登録しましょう。</p>
+<p>もしまだドメインを取っていないのであれば、とりあえずお名前.comとかで取得されることから始めてください。</p>
+<p>この工程も、丁寧に解説されているブログ記事があります。</p>
+<p><a href="https://agousa.com/blogger-onamae-domain/" target="_blank"><img src="https://agousa.com/wp-content/uploads/2018/11/blogger-onamae-domain-1.png"><strong>丁寧に解説！Bloggerでお名前.comの独自ドメインを設定する方法</strong>Blogger（ブロガー）に、お名前.comで取得した独自ドメインを設定する方法を紹介します。無料ブログでも独自ドメインの設定はぜひやっておきましょう。初心者でもわかりやすいように画像つきで説明していきます。agousa.com</a></p>
+<h3 id="記事が潤沢な状態でadsenseに申請">⑤記事が潤沢な状態でAdSenseに申請</h3>
+<p>Bloggerに独自ドメイン＆記事がそこそこあるブログができたら、GoogleAdSenseにアカウントを作成して、審査申請をします。</p>
+<p>Bloggerをやっている場合は、Googleが勝手に仮の審査をしておいてくれますので、記事がある程度あればただ待つだけです。</p>
+<p>僕はもともと50件以上投稿があったブログを移管したうえで、500文字ほどの記事を3つ書きました</p>
+<p>すると数日で、以下のようなメールが届きます。</p>
+<p><img src="/images/wordpress-884a6d99ebc7640436a9.jpg"></p>
+<p>おめでとうございます！Bloggerを開いて設定をしましょう。</p>
+<h3 id="adsenseにbloggerのurlを登録する">⑥AdSenseにBloggerのURLを登録する</h3>
+<p>管理画面に「収益」というところがあると思います。そこで「AdSense に申し込む」というボタンを押すだけです。</p>
+<p>そこから先は、AdSenseでの登録作業が必要になります。</p>
+<p><a href="https://support.google.com/adsense/answer/1269077?hl=en" target="_blank"><img src="https://support.google.com/adsense/answer/1269077/djaIkLnbwYMPGqs5ApyjzRDWdUL0Dx2Ih_hOcePjwqbwDUIzHztM2UY_E6L56hplYG3f=w18-h18"><strong>Advertise on your blog - AdSense Help</strong>With Blogger, you can make money with your blog by showing AdSense and other ads on your pages. Note: Advertising on adult blogs is prohibited. Learn more about thesupport.google.com</a></p>
+<p>Googleの手順書に従い作業をすれば、後日ご自宅にAdSenseから郵便が届き、晴れて審査完了となります。</p>
+<p>GoogleAdSenseの審査が完了したら、試しにBloggerに広告を置いてみましょう。</p>
+<p>AdSenseの「サイト」→「サイトの追加」で、</p>
+<p>・取得したドメイン名（このブログなら、honestdesireinc.com)を作成</p>
+<p>・Blogger用のサブドメイン（お名前.comに登録したやつ）を作成</p>
+<p>追加ができたら、「広告」→「サマリー」で、ドメイン名選択→サブドメインのBloggerのURLを選択し、一番右の鉛筆マークから広告の設定をしましょう。</p>
+<p>（Bloggerの場合は自動広告を設置するのが一番楽だと思います）</p>
+<p>問題なく反映されたら、自分のAmebaOwndにも広告が設置できます。</p>
+<h3 id="adsenseでamebaownd用の広告コードを作成し好きなところに配置する">⑦AdSenseでAmebaOwnd用の広告コードを作成し、好きなところに配置する</h3>
+<p>AmebaOwndは残念ながら、自動でサイト全体に広告を入れてくれる機能は使えないので、入れられるポイントを見極めつつ入れていきましょう。</p>
+<p>AdSenseで、「広告」→「サマリー」→「広告ユニットごと」から、タイプの違う広告を入れられます。</p>
+<p>簡単なのは、記事でもトップページでも、場所やサイズを選ばず使える「ディスプレイ広告」です。</p>
+<p>広告に名前を付けて、「作成」ボタンを押すとHTMLのコードを取得できます。</p>
+<p>それをコピーして、AmebaOwndの「HTMLの挿入」機能を使って広告を設置していきます。</p>
+<p>AmebaOwnd</p>
+<p>・トップページに入れたい場合は、管理画面の「ページの編集」からページを選択し、「HTML」のブロックを好きなところに置いて、先ほどのHTMLのコードを張り付けて保存</p>
+<p>・記事に入れたいときは、管理画面の「カスタマイズ」→「ブログ記事」</p>
+<p>・サイドバーに入れたいときは管理画面の「カスタマイズ」→「サイドバー」</p>
+<p>これで広告が設置されるはずです。おめでとう！</p>
+<p>この記事が役に立ったと思ったら、最後まで貴方が頑張った証拠だと思いますので、ご自分へのご褒美に甘いものやコーヒーなんかを買いに行ってください。</p>
+<p>それでは。</p>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

@@ -7,31 +7,45 @@ caution = "Prudence"
 
 home = "Accueil"
 backToHome = "Retour à l'accueil"
+pageNotFound = "Page introuvable"
+pageNotFoundDescription = "L'adresse est peut-être incorrecte ou la page a peut-être été déplacée ou supprimée."
 flip = "Retourner !"
 about = "À propos"
 search = "Rechercher"
 prevPage = "Page précédente"
 nextPage = "Page suivante"
+moreNavigationOptions = "Autres options de navigation"
+breadcrumb = "Fil d’Ariane"
 
 archives = "Archives"
 allCategories = "Toutes les catégories"
 allTags = "Toutes les étiquettes"
+categories = "Catégories"
+tags = "Étiquettes"
 
 updatedAt = "Mis à jour le"
 socialLinks = "Liens sociaux"
+email = "Adresse e-mail"
+shareOn = "Partager sur {{ .Platform }}"
+resetDiagramZoom = "Réinitialiser le zoom du diagramme"
+resetZoom = "Réinitialiser le zoom"
+footerPoweredBy = "Propulsé par {{ .Hugo }} avec le thème {{ .Dream }}."
+selectLightMode = "Utiliser le mode clair"
+selectDarkMode = "Utiliser le mode sombre"
+selectSystemMode = "Suivre les paramètres du système"
 
 [minuteRead]
 one = " minute de lecture"
 other = " minutes de lecture"
 
 [article]
-one = "1 article"
+one = "{{ .Count }} article"
 other = "{{ .Count }} articles"
 
 [category]
-one = "1 catégorie"
+one = "{{ .Count }} catégorie"
 other = "{{ .Count }} catégories"
 
 [tag]
-one = "1 étiquette"
+one = "{{ .Count }} étiquette"
 other = "{{ .Count }} étiquettes"

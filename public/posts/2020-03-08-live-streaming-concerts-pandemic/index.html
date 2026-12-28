@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="ja-jp"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>コロナで自粛されるライブ、どうにかできないか考えてみた | 右ねじの法則 -それ、いいね。-</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://www.rightscrew.com/posts/2020-03-08-live-streaming-concerts-pandemic/" />
+
+
+
+
+
+<meta name="author" content="右ねじ" />
+<meta name="description" content="右ねじです。知ってましたかそうですよね。
+" />
+
+
+<meta name="keywords" content="ALIENWARE,パソコン,デルアンバサダー,DELL,IT,レポ">
+
+
+
+<meta name="generator" content="Hugo 0.158.0">
+
+
+
+
+<meta property="og:url" content="https://www.rightscrew.com/posts/2020-03-08-live-streaming-concerts-pandemic/">
+  <meta property="og:site_name" content="右ねじの法則 -それ、いいね。-">
+  <meta property="og:title" content="コロナで自粛されるライブ、どうにかできないか考えてみた">
+  <meta property="og:description" content="右ねじです。知ってましたかそうですよね。">
+  <meta property="og:locale" content="ja_jp">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-03-08T21:16:56+09:00">
+    <meta property="article:modified_time" content="2020-03-08T21:16:56+09:00">
+    <meta property="og:image" content="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/199917/e5e12f29977f799e579329269ec6c857_354db21dba5b209c72f6761da0d385ed.png">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-123f58ce1cd1bb5d618f.png">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-329b7e9edf8f8c243e65.png">
+    <meta property="og:image" content="https://www.rightscrew.com/images/wordpress-78b3dedf177f70bdd557.png">
+    <meta property="og:image" content="https://www.instagram.com/p/B9ebLNApomP/media?size=l">
+    <meta property="og:image" content="https://www.instagram.com/p/B9ebJZQpro2/media?size=l">
+
+
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/199917/e5e12f29977f799e579329269ec6c857_354db21dba5b209c72f6761da0d385ed.png">
+  <meta name="twitter:title" content="コロナで自粛されるライブ、どうにかできないか考えてみた">
+  <meta name="twitter:description" content="右ねじです。知ってましたかそうですよね。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+
+    <script>
+      window.lightTheme = 'emerald'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="Flip it!" aria-label="Flip it!" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/logo.png" alt="右ねじの法則" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          右ねじの法則
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">それ、いいね。</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="More navigation options">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+<li>
+  <button type="button" class="inline-flex items-center p-2 cursor-pointer" @click="flip = !flip" :aria-pressed="flip" title="About">
+    <ion-icon name="information-circle"></ion-icon>About</button>
+</li>
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+
+
+
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="Archives">
+    <ion-icon name="archive"></ion-icon>
+    Archives
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="All Categories">
+    <ion-icon name="grid"></ion-icon>
+    All Categories
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/tags" title="All Tags">
+    <ion-icon name="pricetags"></ion-icon>
+    All Tags
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+<button type="button" class="text-sm font-semibold cursor-pointer hover:underline" @click="flip = !flip" :aria-pressed="flip" title="About">About</button>
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="Archives">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="All Categories">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/tags" title="All Tags">
+  <ion-icon class="group-hover:text-primary-content" name="pricetags"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+  <meta itemprop="name" content="コロナで自粛されるライブ、どうにかできないか考えてみた">
+  <meta itemprop="description" content="右ねじです。知ってましたかそうですよね。">
+  <meta itemprop="datePublished" content="2020-03-08T21:16:56+09:00">
+  <meta itemprop="dateModified" content="2020-03-08T21:16:56+09:00">
+  <meta itemprop="wordCount" content="117">
+  <meta itemprop="image" content="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/199917/e5e12f29977f799e579329269ec6c857_354db21dba5b209c72f6761da0d385ed.png">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-123f58ce1cd1bb5d618f.png">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-329b7e9edf8f8c243e65.png">
+  <meta itemprop="image" content="https://www.rightscrew.com/images/wordpress-78b3dedf177f70bdd557.png">
+  <meta itemprop="image" content="https://www.instagram.com/p/B9ebLNApomP/media?size=l">
+  <meta itemprop="image" content="https://www.instagram.com/p/B9ebJZQpro2/media?size=l">
+  <meta itemprop="keywords" content="ALIENWARE,パソコン,デルアンバサダー,DELL,IT,レポ">
+
+      <header>
+        <h1 itemprop="headline">コロナで自粛されるライブ、どうにかできないか考えてみた</h1>
+        <div class="text-sm">
+          
+            Sunday, March 8, 2020
+          
+
+          | <span>1 minute read</span>
+
+          
+            | <span>Updated at
+              
+                Sunday, March 8, 2020
+              
+            </span>
+          
+        </div>
+        
+
+        
+        <div class="flex justify-between mt-2">
+          
+            <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    
+      <span itemprop="name">右ねじ</span>
+    
+  
+  </span>
+</div>
+
+          
+
+          <div class="flex items-center gap-2">
+  
+  
+
+  
+  
+  
+  
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://x.com/intent/post?text=%E3%82%B3%E3%83%AD%E3%83%8A%E3%81%A7%E8%87%AA%E7%B2%9B%E3%81%95%E3%82%8C%E3%82%8B%E3%83%A9%E3%82%A4%E3%83%96%E3%80%81%E3%81%A9%E3%81%86%E3%81%AB%E3%81%8B%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%81%8B%E8%80%83%E3%81%88%E3%81%A6%E3%81%BF%E3%81%9F&amp;url=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-03-08-live-streaming-concerts-pandemic%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on X" aria-label="Share on X">
+      <ion-icon class="group-hover:text-primary-content scale-90" name="logo-x"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-03-08-live-streaming-concerts-pandemic%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on Facebook" aria-label="Share on Facebook">
+      <ion-icon class="group-hover:text-primary-content" name="logo-facebook"></ion-icon>
+    </a>
+  
+    
+    <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary"
+      href="https://wa.me/?text=%E3%82%B3%E3%83%AD%E3%83%8A%E3%81%A7%E8%87%AA%E7%B2%9B%E3%81%95%E3%82%8C%E3%82%8B%E3%83%A9%E3%82%A4%E3%83%96%E3%80%81%E3%81%A9%E3%81%86%E3%81%AB%E3%81%8B%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%81%8B%E8%80%83%E3%81%88%E3%81%A6%E3%81%BF%E3%81%9F&#43;https%3A%2F%2Fwww.rightscrew.com%2Fposts%2F2020-03-08-live-streaming-concerts-pandemic%2F" target="_blank" rel="noopener noreferrer"
+      title="Share on WhatsApp" aria-label="Share on WhatsApp">
+      <ion-icon class="group-hover:text-primary-content" name="logo-whatsapp"></ion-icon>
+    </a>
+  
+
+  
+  
+</div>
+
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+
+        <p>右ねじです。知ってましたかそうですよね。</p>
+<p>近頃、例の新型のあんちくしょうの流行に伴い、様々な興行が自粛されております。</p>
+<p>換気されてない密閉空間に大人数が集まった集団に感染者がいる場合に、クラスターが発生する可能性があるのだそうで。クラスター？Twitter上のオタクの集まりのこと？とか言ってる場合じゃなく、音楽ライブや同人誌即売会などが中止したり、無観客開催してネット生配信してたりしますね。</p>
+<p>無観客開催をネット生配信してくれるのは有難いけど、それって演者のモチベーション的には難しくないか？目の前の観客を震わせて生まれるグルーブは感じられるのだろうか。</p>
+<p>そんなこと僕が考えても仕方ないのに、どうにかできないか、何か提案できないか考えました。</p>
+<p>エンタメは現代人の生活必需品だから…。</p>
+<p>音楽でも、お笑いでも、演劇でもどれも人を救っているという価値がある。その価値を生む人々を飢えさせてはいけない。</p>
+<p>考えるうえで気にしたのは、<strong>①今あるものでできること、②フローを理解してもらえたら、より良いやり方が生まれそうなこと</strong>です。</p>
+<p>「コロナ対策しつつエンタメイベントを開催できそうな方法」、そんなものあるのか。</p>
+<p><img src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/199917/e5e12f29977f799e579329269ec6c857_354db21dba5b209c72f6761da0d385ed.png"></p>
+<p>本来のライブって、こういうことなんじゃないかなと思うんです。演者からは音と光が、観客からは熱が、どちらが先とかなく出しあった結果のトータル、箱全体。</p>
+<p>だから作り上げるためには、</p>
+<p><strong>演者：観客の熱が必要</strong></p>
+<p><strong>観客：音と光が必要</strong></p>
+<p>ついでに言うと、観客は音と光を吸収して(植物か)熱を発するのですが、その形式は「声を出す」「踊る」「身悶える」などが挙げられます。</p>
+<p>この行為を通してストレス発散にもつながり、ライブ後の爽快感に繋がるのではないかと僕の中で話題になっています。</p>
+<p>なので、観客にとっても熱を発する過程で行っている、「声を出す」「踊る」などは必要と考えます。</p>
+<p>では、例えば演者側が音と光をLIVE配信で届けてくれる場合、観客はどうにかして声を出したり踊るなどをして、演者に熱を伝えることはできないのでしょうか。</p>
+<p>踊る場合、それを演者に伝えるためには演者の視界を少しずつ占領していきますが、人って視界に入ってるもののほとんどを「見ない」って処理しているんですよね。情報量が多すぎるから。</p>
+<p>そうなると踊ってる映像を演者に届けると、気が散ると思います。</p>
+<p>それに対して、声だけ届ける場合は、ひとりひとりの声を聴き分けなくてもよいと考えれば、そこまで邪魔にならないんじゃないかと思います。作業用BGMとかあるしね。</p>
+<p>つまり、やりたいのはこういうことです。</p>
+<p><img src="/images/wordpress-123f58ce1cd1bb5d618f.png"></p>
+<p><strong>LIVE配信を視聴しながら、声だけ演者に届ければ、そこにライブが生まれるんじゃないか。</strong></p>
+<h3 id="youtubeで配信しながら観客の声を寄せ集めて会場に届けられるか試そう">YouTubeで配信しながら、観客の声を寄せ集めて会場に届けられるか試そう</h3>
+<p>みなさん、YouTubeは知ってますよね。動画をアップロードしたり、映像のライブ配信をすることができます。</p>
+<p>実はYouTubeでライブ配信を行うと、その映像がそのままYouTubeに動画として残っていて、あとでダウンロードして編集してからアップロードしたり、再度LIVE配信したりすることができます。</p>
+<p>なので一回の配信から、いくつかの販売チャネルを考えることができます。演者さん、おすすめです。</p>
+<p>YouTubeでライブ配信すること自体は、WebカメラつきPCがあればだれでも行えますし、チャンネル登録者が1000人いれば、スマートフォン1台でも配信できます。</p>
+<p>問題は観客の声を寄せ集める方法ですよね。</p>
+<p>僕も会社で会議通話をやったりしていますが、複数人の会議通話をやろうとしても、同時にしゃべれるのは一人だったりするんですよね…。どうにかして、複数人の発言を同時に聴けないか…。</p>
+<p>…いい方法見つけました。</p>
+<p><a href="/images/wordpress-329b7e9edf8f8c243e65.png"><img src="/images/wordpress-329b7e9edf8f8c243e65.png"><strong>‎Spoon (スプーン) - ラジオ・ライブ配信</strong>‎誰でも自由に「声」だけで配信・視聴ができる ラジオアプリSPOON！運命の声と繋がろう！ 平凡だった日常の話が面白いラジオになり、 素敵な声のDJへチャットを送ったり、コミュニケーションできる みんなで作るラジオ、SPOON これからは、あなたの声で自分を表現してみない？ SPOONが伝える新しい楽しみ。 スプナー(スプーンのユーザーのこと)があなたを待っているよ！ [SPOONは？] 1. ソーシャルラジオ？ - SPOONは、誰もが簡単に配信できる個人ラジオだよ。 - ライブ、録音など色んな種類のコンテンツを配信できるよ。 - たくさん配信して、自分だけのファンを作ろう！ 2.…apps.apple.com</a></p>
+<p>一億総発信時代、動画・写真だけじゃなく、実は個人のラジオ配信も、簡単に行えるようになっていたんですね。</p>
+<p>このSPOONというサービスのラジオ配信は、PCのブラウザで視聴することができます。</p>
+<p>ブラウザは複数のタブを開けるので、これを使って観客が声を配信してくれれば、PCのスピーカーから観客の声を演者に届けられる！</p>
+<p>演者YouTube配信⇒観客視聴しながら声を出してSPOON配信⇒多数のSPOON配信を同時に視聴するPCから会場スピーカーに観客の熱を出力</p>
+<p>ということができれば、ライブができるかもしれない！</p>
+<p>ただこれを「できるとおもいまーす、がんばってくださーい」と言うだけというのはさすがに無責任すぎる。</p>
+<p>ですからこの仕組みがちゃんと通るか試すため、配信を行う必要があるでしょう。</p>
+<p>しかし、僕が配信したのを友人に視聴してもらい、声でリアクションしてもらうのは正直恥ずかしい。</p>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">誰もがわかる、コールアンドレスポンスって何があるだろう</p>&mdash; 右ねじ (@Rightscrew) <a href="https://x.com/Rightscrew/status/1234367390139310080?ref_src=twsrc%5Etfw">March 2, 2020</a></blockquote>
+
+<script defer src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+<p>いろいろ相談してみた結果、<strong>ちゃんとした演者が配信するのを手伝わせてもらいつつ、このシステムを試させてもらえる</strong>ことになりました。</p>
+<p>配信で行ったのはこんな感じ。</p>
+<p><img src="/images/wordpress-78b3dedf177f70bdd557.png"></p>
+<p>演者さんには<a href="https://amzn.to/330KrhC" target="_blank">クラッシュアイスゲーム</a>のような、テーブルで行えるゲームをやってもらいます。</p>
+<p>それをLIVE配信し、視聴する方にSPOONで配信をしてもらいます。</p>
+<p>SPOON配信された音声はそのまま配信に乗せると恥ずかしいだろうと思ったので、エフェクトをかけて機械音っぽくしてスピーカーから出します。</p>
+<h3 id="テスト会場浅草アミューズメントバーcircle">テスト会場：浅草アミューズメントバー「Circle」</h3>
+<p><a href="https://www.circle-asakusa.com" target="_blank"><strong>Bar&amp;Cafe Circle｜浅草｜スポーツバー ダーツ カラオケ カフェ ランチ</strong>Bar&amp;Cafe Circle浅草は、夜はスポーツ観戦・ダーツ・カラオケが楽しめるバーとして、昼から夕方はランチもご提供するカフェとして営業しております。www.circle-asakusa.com</a></p>
+<p>今回場所を提供いただいたのは、浅草にあるバー、「Circle」さん。</p>
+<p>2~4人で遊べるゲームがたくさんあり、ダーツやカラオケまで楽しめてしまって終電を逃してしまうというお店です。</p>
+<p><img src="https://www.instagram.com/p/B9ebLNApomP/media?size=l"></p>
+<p>ここに</p>
+<p><img src="https://www.instagram.com/p/B9ebJZQpro2/media?size=l"></p>
+<p>配信用PCとSPOON視聴用PCを用意しました。</p>
+<p>SPOON視聴用PCから出力した声を加工するために、スピーカーとの間にRolandのVT-4という機材を挟みました。</p>
+<p><img src="https://www.instagram.com/p/B9ebH8wpT8-/media?size=l"></p>
+<iframe frameborder="0" marginheight="0" marginwidth="0" scrolling="no" src="//rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&amp;bc1=000000&amp;IS2=1&amp;bg1=FFFFFF&amp;fc1=000000&amp;lc1=0000FF&amp;t=rightscrew-22&amp;language=ja_JP&amp;o=9&amp;p=8&amp;l=as4&amp;m=amazon&amp;f=ifr&amp;ref=as_ss_li_til&amp;asins=B07JKLMDGX&amp;linkId=85411c7bb9c7e08ebf6a446331d201e1" style="width:120px;height:240px;"></iframe>
+<p>これを前日に購入しました。経済に貢献した。</p>
+<p>LIVE配信に参加してくれる人を募ろうと考えたため、事前に演者さんにこちらの画像をツイートしていただきました。</p>
+<p><img src="/images/wordpress-32546902397a64b7b45f.png"></p>
+<p><img src="/images/wordpress-086d7f33ec146d3002de.png"></p>
+<p>※FAN配信…事前にFAN登録ということをした人にだけ、ラジオを配信できる機能</p>
+<p>3/8(日)の15時にお店に到着し、準備をすること30分、一つのことに気が付きました。</p>
+<p>「FAN配信だと、1ブラウザで1放送しか視聴できない…。」</p>
+<p>観客の声はFAN配信ではなく、通常のライブ配信をしてもらう必要があるようです。</p>
+<p>今回参加してくださった皆様、次回は通常のライブ配信でご協力をお願いします！</p>
+<p>そして事前告知通り、16時から番組開始。</p>
+<p>Circleの店員さんと演者のゲーム対決で、3本先取したほうが勝利。演者が勝利した場合は、Circleさんから視聴者へ1杯無料サービスがいただけるという配信でした。</p>
+<p>ゲームを変えつつ、最終的に決着がついたころ、気づいたら45分ほど経っていました。</p>
+<p>ゲームも配信自体も、非常に楽しかったです。</p>
+<h3 id="タイムラグさえどうにかなればたのむ5g">タイムラグさえどうにかなれば…たのむ5G</h3>
+<p>実際に配信をやってみて思ったのは、LIVE配信を観てコメントしたのがSPOONで視聴できるまでに10秒ほどかかりました。こういう対決形式でやっているゲームだと、次の一手についてのアドバイスをもらうのに10秒、ひたすら待つのはちょっとしんどいかなと思います。</p>
+<p>ただ私たちにはまだチャンスがあります。</p>
+<p>ソフトバンクが先日発表していましたが、いよいよこの春から、各社が5G通信サービスを開始します。</p>
+<p>5G通信を利用できるようになると、「多数同時接続」「超高速・低遅延」な通信が行えるようになります。</p>
+<p><a href="https://www.youtube.com/watch?v=FH7L0kyl2GA" target="_blank">https://www.youtube.com/watch?v=FH7L0kyl2GA</a></p>
+<p>このシステムが、演者側も観客側も5G通信で繋がれば、もしかしたらアリになるかも…。</p>
+<p>現時点でも早い回線だと2~3秒早く届いたりもしましたので、5Gならほぼリアルでいけるんじゃないか…あると思います。</p>
+<p>コロナ自粛の流れの中でどうにかなるか(間に合うか)はわかりませんが、可能性は示せたのではないでしょうか。</p>
+<p>個人的には、「システムとしては通った」「コンテンツによっては致命的なラグ」という感情に挟まれてなんとも言えない気持ちなのですが、</p>
+<p>3万近く払ってVT-4を買ってしまったので、今はどちらかというとVT-4の活用法を考えていきたいと思ってます。もったいないから。</p>
+<p>もしボイスチェンジャーを使いたい！という方が知り合いの中にいましたら、ぜひお声がけください。格安でお貸しします。</p>
+<p>以上！変なことでした！</p>
+<p>・よかったらいいね、RTお願いします</p>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">コロナで自粛されるライブ、どうにかできないか考えてみた <a href="https://t.co/Coh8dq8083">https://t.co/Coh8dq8083</a></p>&mdash; 右ねじ (@Rightscrew) <a href="https://x.com/Rightscrew/status/1236663753329872896?ref_src=twsrc%5Etfw">March 8, 2020</a></blockquote>
+
+        
+      </section>
+
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">About</div>
+
+        <div class="prose dark:prose-invert">
+          <h2 id="rightscrew">Rightscrew</h2>
+<p>Rightscrewは、2011年に活動を開始した体験レポ・ガジェットレビューを行うマイクロメディアです。
+DELL社製PCの関連記事を累計21本執筆し、2020年に「デルアンバサダー 最優秀賞」受賞。</p>
+<h2 id="右ねじ">右ねじ</h2>
+<p>Rightscrew代表。学生時代より動画編集を得意とし、本業の傍らウェディングムービーなどを制作。
+幼少期に抱いていた美術に対するコンプレックスを克服してからは、
+イラストやデジタル油彩を中心に、LINEスタンプショップやSuzuriでグッズ化も行っている。</p>
+<p>資格取得が好きで、よく一夜漬けで試験にのぞみ、それもまた体験レポになる。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Skills</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="資格一覧">資格一覧</h3>
+<div class="box"><p><strong>IT IPA系</strong></p>
+<ul>
+<li>基本情報技術者</li>
+<li>応用情報技術者</li>
+<li>情報セキュリティマネジメント</li>
+<li>ITパスポート</li>
+</ul>
+<br>
+<p><strong>IT 実務系</strong></p>
+<ul>
+<li>AWS Certified Solutions Architect – Professional</li>
+<li>Ruby Association Certified Ruby Programmer Silver version 2.1</li>
+<li>Python3エンジニア認定データ分析試験</li>
+</ul>
+<br>
+<p><strong>商工会議所系</strong></p>
+<ul>
+<li>メンタルヘルス・マネジメント検定試験Ⅱ種（ラインケアコース）</li>
+<li>ビジネス実務法務検定試験2級</li>
+<li>日商簿記検定試験3級</li>
+<li>ビジネスマネジャー検定</li>
+</ul>
+<br>
+<p><strong>語学系</strong></p>
+<ul>
+<li>実用英語技能検定2級</li>
+<li>日本漢字能力検定準二級</li>
+</ul>
+</div>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">Portfolio</div>
+
+        <div class="prose dark:prose-invert">
+          <h3 id="works">Works</h3>
+<ul>
+<li><strong>DELLアンバサダー</strong>: 関連記事累計25本執筆, 「デルアンバサダー 最優秀賞」受賞 (2020年)</li>
+<li><strong>制作物</strong>:
+<ul>
+<li><a href="https://www.youtube.com/@%E5%8F%B3%E3%81%AD%E3%81%98" target="_blank"><strong>YouTube</strong></a> Vtuberの切り抜き中心</li>
+<li><a href="https://store.line.me/stickershop/author/251528/ja" target="_blank"><strong>LINEスタンプ</strong></a></li>
+<li><a href="https://suzuri.jp/Rightscrew" target="_blank"><strong>Suzuri</strong></a> グッズ販売 (イラスト・デジタル油彩)</li>
+<li><a href="https://www.instagram.com/smitho_00/" target="_blank"><strong>Instagram</strong></a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  <div>
+  
+  <p>
+    © 2020 - 2026 右ねじの法則 -それ、いいね。-
+  </p>
+  
+
+  
+  
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.
+    </span>
+  </p>
+  
+</div>
+
+  <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n', label: &#34;Select light mode&#34; },
+    { name: 'moon', status: 'y', label: &#34;Select dark mode&#34; },
+    { name: 'desktop', status: 'auto', label: &#34;Select system mode&#34; }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="icon.label"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+</footer>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-89D5XHLKNM"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-89D5XHLKNM');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>

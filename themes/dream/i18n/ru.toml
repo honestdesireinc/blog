@@ -7,18 +7,32 @@ caution = "Осторожно"
 
 home = "Главная"
 backToHome = "Вернуться на главную"
+pageNotFound = "Страница не найдена"
+pageNotFoundDescription = "Возможно, адрес указан неверно или страница была перемещена либо удалена."
 flip = "Перевернуть!"
 about = "О сайте"
 search = "Поиск"
 prevPage = "Предыдущая страница"
 nextPage = "Следующая страница"
+moreNavigationOptions = "Дополнительные параметры навигации"
+breadcrumb = "Хлебные крошки"
 
 archives = "Архивы"
 allCategories = "Все категории"
 allTags = "Все теги"
+categories = "Категории"
+tags = "Теги"
 
 updatedAt = "Обновлено"
 socialLinks = "Социальные сети"
+email = "Электронная почта"
+shareOn = "Поделиться в {{ .Platform }}"
+resetDiagramZoom = "Сбросить масштаб диаграммы"
+resetZoom = "Сбросить масштаб"
+footerPoweredBy = "Сайт создан на {{ .Hugo }} с темой {{ .Dream }}."
+selectLightMode = "Использовать светлый режим"
+selectDarkMode = "Использовать тёмный режим"
+selectSystemMode = "Использовать настройки системы"
 
 [minuteRead]
 one = " минута чтения"
@@ -27,19 +41,19 @@ many = " минут чтения"
 other = " минут чтения"
 
 [article]
-one = "1 статья"
+one = "{{ .Count }} статья"
 few = "{{ .Count }} статьи"
 many = "{{ .Count }} статей"
 other = "{{ .Count }} статьи"
 
 [category]
-one = "1 категория"
+one = "{{ .Count }} категория"
 few = "{{ .Count }} категории"
 many = "{{ .Count }} категорий"
 other = "{{ .Count }} категории"
 
 [tag]
-one = "1 тег"
+one = "{{ .Count }} тег"
 few = "{{ .Count }} тега"
 many = "{{ .Count }} тегов"
 other = "{{ .Count }} тега"
